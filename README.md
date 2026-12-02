@@ -6,19 +6,19 @@
 </p>
 
 <p align="center">
-  <img alt="Version" src="https://img.shields.io/badge/version-1.6.0-10B981?style=for-the-badge" />
+  <img alt="Version" src="https://img.shields.io/badge/version-2.0.0-10B981?style=for-the-badge" />
   <img alt="Android" src="https://img.shields.io/badge/Android-8.0%20--%2016%20(API%2026--36)-1F242B?style=for-the-badge" />
-  <img alt="APK Size" src="https://img.shields.io/badge/Signed%20APK-5.13%20MB-059669?style=for-the-badge" />
+  <img alt="APK Size" src="https://img.shields.io/badge/Signed%20APK-5.21%20MB-059669?style=for-the-badge" />
   <img alt="Edge Store" src="https://img.shields.io/badge/Microsoft%20Edge-Live%20in%20Store-0078D4?style=for-the-badge" />
   <img alt="Privacy" src="https://img.shields.io/badge/Developer%20Telemetry-0%20Bytes-0F172A?style=for-the-badge" />
   <img alt="Languages" src="https://img.shields.io/badge/Languages-10%20Built--In-334155?style=for-the-badge" />
 </p>
 
 <p align="center">
-  <img src="docs/assets/hero-showcase.png" alt="RAQİB v1.6.0 Android Interface Showcase" width="820" />
+  <img src="docs/assets/hero-showcase.png" alt="RAQİB v2.0.0 Android Interface Showcase" width="820" />
 </p>
 
-**RAQİB (الرقيب)** is an ultra-lightweight (`5.13 MB`), privacy-first visual protection browser for Android — plus official **Manifest V3 Browser Extensions for Microsoft Edge (Live on Microsoft Edge Add-ons Store!), Brave, and Firefox** — engineered for calm, distraction-free, and fast browsing.
+**RAQİB (الرقيب)** is an ultra-lightweight (`5.21 MB`), privacy-first visual protection browser for Android — plus official **Manifest V3 Browser Extensions for Microsoft Edge (Live on Microsoft Edge Add-ons Store!), Brave, and Firefox** — engineered for calm, distraction-free, and fast browsing.
 
 > **Official Distribution & Documentation Repository:** This public repository hosts the 10-language interactive showcase site (Vercel & GitHub Pages), official signed release APKs, desktop browser extensions, SHA-256 checksums, 10-language Privacy Policy, and cryptographic verification details. Source code is proprietary (`All Rights Reserved`).
 
@@ -28,7 +28,7 @@
 
 * **10-Language Showcase Website (Vercel):** https://raqib-browser.vercel.app/
 * **Microsoft Edge Add-ons Store (Live 1-Click Install):** https://microsoftedge.microsoft.com/addons/detail/raqi%CC%87b-%E2%80%94-halal-visual-shie/gkebimegcelcjcanaogpkabbpgdakbce
-* **Download Latest Release (`v1.6.0` — Signed Android APK + Extensions):** https://github.com/TalibTRB/raqib-browser/releases/latest
+* **Download Latest Release (`v2.0.0` — Signed Android APK + Extensions):** https://github.com/TalibTRB/raqib-browser/releases/latest
 * **10-Language Privacy Policy (HTTPS):** https://raqib-browser.vercel.app/privacy
 * **Security, Privacy & Network Transparency Policy:** [SECURITY.md](SECURITY.md)
 
@@ -72,7 +72,7 @@ Every official APK published on GitHub Releases is signed with our permanent 409
 Verify locally:
 ```bash
 sha256sum -c SHA256SUMS.txt
-apksigner verify --verbose --print-certs RAQIB-v1.6.0-signed-release.apk
+apksigner verify --verbose --print-certs RAQIB-v2.0.0-signed-release.apk
 ```
 
 ---
@@ -88,6 +88,11 @@ Both Manifest V3 packages include `t = 0 ms` Strict Visual Blur, Peek-to-Unblur 
 ---
 
 ## Changelog
+
+### `v2.0.0` (2026-12-02)
+* **3 Selectable Browser Profiles (Full • Kids & Family • Lite):** Choose your profile at first launch or switch anytime in *Settings → System*: **Adult Full Mode** (complete suite + Islamic tools), **Kids & Family Mode**, and **Lite Mode** (minimalist UI without Islamic reminders, Hatim, Zakat, or Hijri widgets while keeping Strict Visual Blur, Halal Shield, and AdBlock 100% active).
+* **PIN-Protected Stealth Kids & Family Engine:** Runs invisibly in the background with ZERO visible parental UI or restriction leaks in Settings, Menu, or calm stealth block pages — unlocked only by holding the **RAQİB Home logo for 3 seconds** or typing `@ebeveyn` / `@parent` / `@eltern` / `@walid` / `@orangtua` / `@ibubapa` / `@padres` / `@genitori` + a local PBKDF2-SHA256 PIN.
+* **Real End-to-End Family Enforcement:** Sleep curfew hours, daily total screen-time limit (+ quick bonus minutes), per-site `Allow` / `Block` / `Time Limit` rules, curated 7-category filter vs. Strict Allowlist Only mode, YouTube Safe lock, Strict SafeSearch, Incognito & Download locks, minimum Blur radius protection, and backup-scrubbed PINs.
 
 ### `v1.6.0` (2026-12-02)
 * **10 Built-In Languages & Native Polish:** Expanded from 5 to **10 full built-in languages** (`TR`, `EN`, `AR RTL`, `KU`, `DE`, `ID Bahasa Indonesia`, `MS Bahasa Melayu`, `ES Español`, `FR Français`, `IT Italiano`) with polished, natural German and multilingual terminology across the browser and showcase site.
