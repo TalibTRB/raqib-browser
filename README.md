@@ -6,30 +6,30 @@
 </p>
 
 <p align="center">
-  <img alt="Version" src="https://img.shields.io/badge/version-1.5.0-10B981?style=for-the-badge" />
+  <img alt="Version" src="https://img.shields.io/badge/version-1.6.0-10B981?style=for-the-badge" />
   <img alt="Android" src="https://img.shields.io/badge/Android-8.0%20--%2016%20(API%2026--36)-1F242B?style=for-the-badge" />
-  <img alt="APK Size" src="https://img.shields.io/badge/Signed%20APK-4.82%20MB-059669?style=for-the-badge" />
+  <img alt="APK Size" src="https://img.shields.io/badge/Signed%20APK-5.13%20MB-059669?style=for-the-badge" />
   <img alt="Edge Store" src="https://img.shields.io/badge/Microsoft%20Edge-Live%20in%20Store-0078D4?style=for-the-badge" />
   <img alt="Privacy" src="https://img.shields.io/badge/Developer%20Telemetry-0%20Bytes-0F172A?style=for-the-badge" />
-  <img alt="Languages" src="https://img.shields.io/badge/Languages-TR%20%7C%20EN%20%7C%20AR%20%7C%20KU%20%7C%20DE-334155?style=for-the-badge" />
+  <img alt="Languages" src="https://img.shields.io/badge/Languages-10%20Built--In-334155?style=for-the-badge" />
 </p>
 
 <p align="center">
-  <img src="docs/assets/hero-showcase.png" alt="RAQİB v1.5.0 Android Interface Showcase" width="820" />
+  <img src="docs/assets/hero-showcase.png" alt="RAQİB v1.6.0 Android Interface Showcase" width="820" />
 </p>
 
-**RAQİB (الرقيب)** is an ultra-lightweight (`4.82 MB`), privacy-first visual protection browser for Android — plus official **Manifest V3 Browser Extensions for Microsoft Edge (Live on Microsoft Edge Add-ons Store!), Brave, and Firefox** — engineered for calm, distraction-free, and fast browsing.
+**RAQİB (الرقيب)** is an ultra-lightweight (`5.13 MB`), privacy-first visual protection browser for Android — plus official **Manifest V3 Browser Extensions for Microsoft Edge (Live on Microsoft Edge Add-ons Store!), Brave, and Firefox** — engineered for calm, distraction-free, and fast browsing.
 
-> **Official Distribution & Documentation Repository:** This public repository hosts the 5-language interactive showcase site (Vercel & GitHub Pages), official signed release APKs, desktop browser extensions, SHA-256 checksums, 5-language Privacy Policy, and cryptographic verification details. Source code is proprietary (`All Rights Reserved`).
+> **Official Distribution & Documentation Repository:** This public repository hosts the 10-language interactive showcase site (Vercel & GitHub Pages), official signed release APKs, desktop browser extensions, SHA-256 checksums, 10-language Privacy Policy, and cryptographic verification details. Source code is proprietary (`All Rights Reserved`).
 
 ---
 
 ## Official Links
 
-* **5-Language Showcase Website (Vercel):** https://raqib-browser.vercel.app/
+* **10-Language Showcase Website (Vercel):** https://raqib-browser.vercel.app/
 * **Microsoft Edge Add-ons Store (Live 1-Click Install):** https://microsoftedge.microsoft.com/addons/detail/raqi%CC%87b-%E2%80%94-halal-visual-shie/gkebimegcelcjcanaogpkabbpgdakbce
-* **Download Latest Release (`v1.5.0` — Signed Android APK + Extensions):** https://github.com/TalibTRB/raqib-browser/releases/latest
-* **5-Language Privacy Policy (HTTPS):** https://raqib-browser.vercel.app/privacy
+* **Download Latest Release (`v1.6.0` — Signed Android APK + Extensions):** https://github.com/TalibTRB/raqib-browser/releases/latest
+* **10-Language Privacy Policy (HTTPS):** https://raqib-browser.vercel.app/privacy
 * **Security, Privacy & Network Transparency Policy:** [SECURITY.md](SECURITY.md)
 
 ---
@@ -48,7 +48,7 @@
   * **Screenshot Studio** (straight strip highlighter, censor box, crop, arrows, annotations) & **Auto-Fit Quote Card Studio**
   * **Reader Mode**, **Text-Only Mode**, **Dual Split View**, **Offline Notes**, **Internal PDF Viewer & Save as PDF**, **QR Scanner & Generator**, **Element Zapper**, and **Tab Workspaces**
   * **Uninterrupted Web Audio & Media3 Suite:** Background audio/lecture playback, Voice Boost, 5-Band WebAudio EQ, playback speed, customizable bottom toolbar, and a 7-step interactive first-launch guided tour (with long-press gesture shortcuts)
-* **100% On-Device Privacy & 5 Languages:** Zero accounts, zero analytics SDKs, hardware-backed Android Keystore (AES-GCM) encryption, `allowBackup=false`, built-in **Turkish (`tr`), English (`en`), Arabic (`ar` full RTL), Kurdish (`ku` Kurmancî), and German (`de`)**.
+* **100% On-Device Privacy & 10 Languages:** Zero accounts, zero analytics SDKs, hardware-backed Android Keystore (AES-GCM) encryption, `allowBackup=false`, built-in **Turkish (`tr`), English (`en`), Arabic (`ar` full RTL), Kurdish (`ku` Kurmancî), German (`de`), Indonesian (`id`), Malay (`ms`), Spanish (`es`), French (`fr`), and Italian (`it`)**.
 
 ---
 
@@ -72,7 +72,7 @@ Every official APK published on GitHub Releases is signed with our permanent 409
 Verify locally:
 ```bash
 sha256sum -c SHA256SUMS.txt
-apksigner verify --verbose --print-certs RAQIB-v1.5.0-signed-release.apk
+apksigner verify --verbose --print-certs RAQIB-v1.6.0-signed-release.apk
 ```
 
 ---
@@ -88,6 +88,12 @@ Both Manifest V3 packages include `t = 0 ms` Strict Visual Blur, Peek-to-Unblur 
 ---
 
 ## Changelog
+
+### `v1.6.0` (2026-12-02)
+* **10 Built-In Languages & Native Polish:** Expanded from 5 to **10 full built-in languages** (`TR`, `EN`, `AR RTL`, `KU`, `DE`, `ID Bahasa Indonesia`, `MS Bahasa Melayu`, `ES Español`, `FR Français`, `IT Italiano`) with polished, natural German and multilingual terminology across the browser and showcase site.
+* **Compact 5-Column Categorized Menu:** Tighter 5-column power menu with 1-tap category drawers (**All / General / Tools / Media / Islamic**) alongside the icon-only Dark/Light switch.
+* **Contextual Floating Media Dock:** Appears automatically when HTML5 video/audio is active or detected and expands into an omnibus drawer (Speed, Mute, Background Play, Audio-Only Focus, Voice Boost, 5-Band EQ, A-B Loop, Sleep Timer, Download/ExoPlayer).
+* **Same-Ecosystem Pop-ups, Download Flows & Session Persistence:** Fixed Family Link → YouTube controls & site download pop-ups cleanly, blocked cross-site pop-ups now offer an *"Open"* pill, persistent X.com/OAuth session cookies flush across lifecycle transitions, and *Settings → Data* separates **History Only**, **Cache Only**, and **Cookies & Sign-Ins**.
 
 ### `v1.5.0` (2026-11-27)
 * **Light-Speed Core Architecture:** Activated AGP Startup & Baseline Profiles (`startup-prof.txt`), Binary Trie v6 O(1) ad/tracker indexing, single-pass Halal Shield matching, WeakMap CSSOM + 2-phase FastDOM Visual Blur & Universal Dark Mode engines, zero-flash MRU tab switching, and GPU-accelerated UI gestures.

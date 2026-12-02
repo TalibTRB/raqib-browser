@@ -4,12 +4,13 @@
 
 | Version | Supported |
 | :--- | :--- |
-| `1.5.x` | Yes (Active Release — `v1.5.0`, `versionCode 39`) |
-| `1.4.x` | Security maintenance — please upgrade to `v1.5.0` |
-| `1.3.x` | Security maintenance — please upgrade to `v1.5.0` |
-| `1.2.x` | Security maintenance — please upgrade to `v1.5.0` |
-| `1.1.x` | Security maintenance — please upgrade to `v1.5.0` |
-| `1.0.x` | Security maintenance — please upgrade to `v1.5.0` |
+| `1.6.x` | Yes (Active Release — `v1.6.0`, `versionCode 40`) |
+| `1.5.x` | Security maintenance — please upgrade to `v1.6.0` |
+| `1.4.x` | Security maintenance — please upgrade to `v1.6.0` |
+| `1.3.x` | Security maintenance — please upgrade to `v1.6.0` |
+| `1.2.x` | Security maintenance — please upgrade to `v1.6.0` |
+| `1.1.x` | Security maintenance — please upgrade to `v1.6.0` |
+| `1.0.x` | Security maintenance — please upgrade to `v1.6.0` |
 | `< 1.0.0` | Pre-launch development builds (unsupported) |
 
 ## Official Release Signing Verification

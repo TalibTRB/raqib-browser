@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>RAQİB — Halal Visual Browser for Android (v1.5.0)</title>
-  <meta name="description" content="Ultra-lightweight (4.82 MB) privacy-first Android browser with t=0ms zero-flash strict visual blur, mandatory Halal Shield, fast Aho-Corasick AdBlock, native in-page translation, and 100% on-device privacy." />
+  <title>RAQİB — Halal Visual Browser for Android (v1.6.0)</title>
+  <meta name="description" content="Ultra-lightweight (5.13 MB) privacy-first Android browser with t=0ms zero-flash strict visual blur, mandatory Halal Shield, fast Aho-Corasick AdBlock, native in-page translation, and 100% on-device privacy." />
   <meta name="theme-color" content="#060A0F" />
   <link rel="icon" type="image/png" href="./assets/favicon.png" />
   <link rel="apple-touch-icon" href="./assets/raqib-icon.png" />
@@ -12,13 +12,13 @@
   <!-- OpenGraph / Social Preview (WhatsApp, Telegram, X, Vercel) -->
   <meta property="og:type" content="website" />
   <meta property="og:title" content="RAQİB — Halal Visual Browser for Android" />
-  <meta property="og:description" content="Zero-flash strict visual blur, fast ad & tracker shield, native in-page translation, and 100% on-device privacy in 5 languages (TR • EN • AR • KU • DE)." />
+  <meta property="og:description" content="Zero-flash strict visual blur, fast ad & tracker shield, native in-page translation, and 100% on-device privacy in 10 languages (TR • EN • AR • KU • DE • ID • MS • ES • FR • IT)." />
   <meta property="og:image" content="./assets/og-preview.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="RAQİB — Halal Visual Browser for Android" />
-  <meta name="twitter:description" content="Browse with purpose. Protect your gaze. 4.82 MB signed Android APK, zero telemetry." />
+  <meta name="twitter:description" content="Browse with purpose. Protect your gaze. 5.13 MB signed Android APK, 10 languages, zero telemetry." />
   <meta name="twitter:image" content="./assets/og-preview.png" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -135,10 +135,12 @@
 
     .lang-switcher {
       display: inline-flex;
+      flex-wrap: wrap;
+      justify-content: center;
       align-items: center;
       gap: 4px;
       padding: 4px;
-      border-radius: 999px;
+      border-radius: 18px;
       background: rgba(15, 23, 34, 0.92);
       border: 1px solid var(--border);
     }
@@ -803,7 +805,7 @@
       <a class="brand-link" href="#top">
         <img class="brand-icon" src="./assets/raqib-icon.png" alt="RAQİB Emblem" />
         <span class="brand-wordmark">RAQİB</span>
-        <span class="ver-chip">v1.5.0</span>
+        <span class="ver-chip">v1.6.0</span>
       </a>
       <nav class="nav-links" aria-label="Primary">
         <a href="#gallery" data-i18n="navGallery">Arayüz</a>
@@ -819,6 +821,11 @@
         <button class="lang-btn" data-lang="ar" onclick="setLang('ar')">العربية</button>
         <button class="lang-btn" data-lang="ku" onclick="setLang('ku')">KU</button>
         <button class="lang-btn" data-lang="de" onclick="setLang('de')">DE</button>
+        <button class="lang-btn" data-lang="id" onclick="setLang('id')">ID</button>
+        <button class="lang-btn" data-lang="ms" onclick="setLang('ms')">MS</button>
+        <button class="lang-btn" data-lang="es" onclick="setLang('es')">ES</button>
+        <button class="lang-btn" data-lang="fr" onclick="setLang('fr')">FR</button>
+        <button class="lang-btn" data-lang="it" onclick="setLang('it')">IT</button>
       </div>
     </div>
   </header>
@@ -828,16 +835,16 @@
     <section class="hero">
       <div class="hero-eyebrow">
         <span class="pulse-dot"></span>
-        <span data-i18n="heroBadge">v1.5.0 • 4.82 MB İmzalı APK • Android 8.0–16 • Sıfır Veri Toplama</span>
+        <span data-i18n="heroBadge">v1.6.0 • 5.13 MB İmzalı APK • Android 8.0–16 • Sıfır Veri Toplama</span>
       </div>
       <h1 data-i18n="heroTitle">Bilinçle gezin. Gözünü koru.</h1>
       <p class="hero-sub" data-i18n="heroSub">
-        RAQİB (الرقيب), interneti hızlı, huzurlu ve dikkat dağılmadan kullanmak için geliştirilmiş ultra hafif bir Android tarayıcısıdır. t=0ms anlık Katı Blur, zorunlu Helal Kalkan, Aho-Corasick reklam engelleyici ve yerel sayfa içi çeviri tek bir 4.82 MB uygulamada.
+        RAQİB (الرقيب), interneti hızlı, huzurlu ve dikkat dağılmadan kullanmak için geliştirilmiş ultra hafif bir Android tarayıcısıdır. t=0ms anlık Katı Blur, zorunlu Helal Kalkan, Aho-Corasick reklam engelleyici ve yerel sayfa içi çeviri tek bir 5.13 MB uygulamada.
       </p>
       <div class="cta-group">
-        <a class="btn btn-primary" data-dl-target="apk" href="https://github.com/TalibTRB/raqib-browser/releases/download/v1.5.0/RAQIB-v1.5.0-signed-release.apk">
+        <a class="btn btn-primary" data-dl-target="apk" href="https://github.com/TalibTRB/raqib-browser/releases/download/v1.6.0/RAQIB-v1.6.0-signed-release.apk">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-          <span data-i18n="ctaDownload">İmzalı APK İndir (v1.5.0)</span>
+          <span data-i18n="ctaDownload">İmzalı APK İndir (v1.6.0)</span>
         </a>
         <a class="btn btn-edge" href="https://microsoftedge.microsoft.com/addons/detail/raqi%CC%87b-%E2%80%94-halal-visual-shie/gkebimegcelcjcanaogpkabbpgdakbce" target="_blank" rel="noopener">
           <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
@@ -851,10 +858,10 @@
         </a>
       </div>
       <div class="hero-meta-note" data-i18n="heroMeta">
-        Kalıcı 4096-bit RSA imzalı • Hesap gerekmez • Reklam ve analiz SDK'sı yok • 5 Yerleşik Dil
+        Kalıcı 4096-bit RSA imzalı • Hesap gerekmez • Reklam ve analiz SDK'sı yok • 10 Yerleşik Dil
       </div>
       <div class="hero-visual-wrap">
-        <img class="hero-visual" src="./assets/hero-showcase.png" alt="RAQİB v1.5.0 Multi-Device Interface Preview" />
+        <img class="hero-visual" src="./assets/hero-showcase.png" alt="RAQİB v1.6.0 Multi-Device Interface Preview" />
       </div>
     </section>
 
@@ -865,7 +872,7 @@
         <div class="metric-label" data-i18n="m1">Sıfır Flaş Katı Görsel Blur</div>
       </div>
       <div class="metric-card">
-        <div class="metric-val">4.82 MB</div>
+        <div class="metric-val">5.13 MB</div>
         <div class="metric-label" data-i18n="m2">Tek-DEX R8 Optimize APK</div>
       </div>
       <div class="metric-card">
@@ -873,8 +880,8 @@
         <div class="metric-label" data-i18n="m3">Geliştirici Telemetrisi</div>
       </div>
       <div class="metric-card">
-        <div class="metric-val">5 Dil</div>
-        <div class="metric-label" data-i18n="m4">TR • EN • AR (RTL) • KU • DE</div>
+        <div class="metric-val">10 Dil</div>
+        <div class="metric-label" data-i18n="m4">TR • EN • AR (RTL) • KU • DE • ID • MS • ES • FR • IT</div>
       </div>
     </section>
 
@@ -883,7 +890,7 @@
       <div class="section-head">
         <span class="section-kicker" data-i18n="galKicker">GERÇEK ANDROID 16 ARAYÜZÜ</span>
         <h2 data-i18n="galTitle">Her pikseli sade, hızlı ve cam zarafetinde</h2>
-        <p data-i18n="galSub">RAQİB v1.5.0'ın gerçek Android 16 ekran görüntülerini incelemek için herhangi bir cihaza dokunun.</p>
+        <p data-i18n="galSub">RAQİB v1.6.0'ın gerçek Android 16 ekran görüntülerini incelemek için herhangi bir cihaza dokunun.</p>
       </div>
       <div id="galleryGrid" class="gallery-grid"></div>
     </section>
@@ -924,10 +931,10 @@
             <a class="btn btn-edge" href="https://microsoftedge.microsoft.com/addons/detail/raqi%CC%87b-%E2%80%94-halal-visual-shie/gkebimegcelcjcanaogpkabbpgdakbce" target="_blank" rel="noopener">
               <span data-i18n="ctaEdgeStore">Microsoft Edge'e Ekle (Canlı)</span>
             </a>
-            <a class="btn btn-glass" data-dl-target="ext-edge" href="https://github.com/TalibTRB/raqib-browser/releases/download/v1.5.0/RAQIB-Extension-v1.0.0-Edge-Brave.zip">
+            <a class="btn btn-glass" data-dl-target="ext-edge" href="https://github.com/TalibTRB/raqib-browser/releases/download/v1.6.0/RAQIB-Extension-v1.0.0-Edge-Brave.zip">
               <span>Brave / Edge (.zip)</span>
             </a>
-            <a class="btn btn-glass" data-dl-target="ext-firefox" href="https://github.com/TalibTRB/raqib-browser/releases/download/v1.5.0/RAQIB-Extension-v1.0.0-Firefox.zip">
+            <a class="btn btn-glass" data-dl-target="ext-firefox" href="https://github.com/TalibTRB/raqib-browser/releases/download/v1.6.0/RAQIB-Extension-v1.0.0-Firefox.zip">
               <span>Firefox (.zip)</span>
             </a>
           </div>
@@ -948,17 +955,17 @@
 
       <div id="download" class="split-panel">
         <div class="glass-panel">
-          <h3 data-i18n="dlTitle">Resmi İmzalı APK (v1.5.0) &amp; İmza Doğrulama</h3>
+          <h3 data-i18n="dlTitle">Resmi İmzalı APK (v1.6.0) &amp; İmza Doğrulama</h3>
           <p class="lead" data-i18n="dlLead">
             Doğrudan GitHub Releases üzerinden indirin ve aşağıdaki SHA-256 özetleriyle dosyanın değiştirilmediğini saniyeler içinde doğrulayın.
           </p>
 
           <div class="hash-box">
             <div class="hash-head">
-              <span class="hash-label">APK SHA-256 (RAQIB-v1.5.0-signed-release.apk • 4.82 MB)</span>
-              <button class="copy-btn" onclick="copyText(this, '31e0ec3d01999a633cbf70dd469793b9670e1ac86aeb291171d5efeb582c5637')" data-i18n="copyBtn">Kopyala</button>
+              <span class="hash-label">APK SHA-256 (RAQIB-v1.6.0-signed-release.apk • 5.13 MB)</span>
+              <button class="copy-btn" onclick="copyText(this, '6d5cd41992b2c4627442a1eaad56f65ad3b17a39f5d97008d6059606b0a56937')" data-i18n="copyBtn">Kopyala</button>
             </div>
-            <div class="hash-val">31e0ec3d01999a633cbf70dd469793b9670e1ac86aeb291171d5efeb582c5637</div>
+            <div class="hash-val">6d5cd41992b2c4627442a1eaad56f65ad3b17a39f5d97008d6059606b0a56937</div>
           </div>
 
           <div class="hash-box">
@@ -970,8 +977,8 @@
           </div>
 
           <div class="cta-group" style="justify-content: flex-start; margin-top: 18px; margin-bottom: 14px;">
-            <a class="btn btn-primary" data-dl-target="apk" href="https://github.com/TalibTRB/raqib-browser/releases/download/v1.5.0/RAQIB-v1.5.0-signed-release.apk">
-              <span data-i18n="ctaDownload">İmzalı APK İndir (v1.5.0)</span>
+            <a class="btn btn-primary" data-dl-target="apk" href="https://github.com/TalibTRB/raqib-browser/releases/download/v1.6.0/RAQIB-v1.6.0-signed-release.apk">
+              <span data-i18n="ctaDownload">İmzalı APK İndir (v1.6.0)</span>
             </a>
             <a class="btn btn-glass" href="https://github.com/TalibTRB/raqib-browser/blob/main/SECURITY.md" target="_blank" rel="noopener">
               <span data-i18n="secDocBtn">Güvenlik Politikası</span>
@@ -985,10 +992,10 @@
               <a class="btn btn-edge" href="https://microsoftedge.microsoft.com/addons/detail/raqi%CC%87b-%E2%80%94-halal-visual-shie/gkebimegcelcjcanaogpkabbpgdakbce" target="_blank" rel="noopener">
                 <span data-i18n="ctaEdgeStoreShort">Microsoft Edge Store (Canlı)</span>
               </a>
-              <a class="btn btn-glass" data-dl-target="ext-edge" href="https://github.com/TalibTRB/raqib-browser/releases/download/v1.5.0/RAQIB-Extension-v1.0.0-Edge-Brave.zip">
+              <a class="btn btn-glass" data-dl-target="ext-edge" href="https://github.com/TalibTRB/raqib-browser/releases/download/v1.6.0/RAQIB-Extension-v1.0.0-Edge-Brave.zip">
                 <span>Edge &amp; Brave (.zip • 48 KB)</span>
               </a>
-              <a class="btn btn-glass" data-dl-target="ext-firefox" href="https://github.com/TalibTRB/raqib-browser/releases/download/v1.5.0/RAQIB-Extension-v1.0.0-Firefox.zip">
+              <a class="btn btn-glass" data-dl-target="ext-firefox" href="https://github.com/TalibTRB/raqib-browser/releases/download/v1.6.0/RAQIB-Extension-v1.0.0-Firefox.zip">
                 <span>Firefox (.zip • 48 KB)</span>
               </a>
             </div>
@@ -1093,21 +1100,21 @@
     const I18N = {
       tr: {
         dir: 'ltr',
-        docTitle: 'RAQİB — Android İçin Helal Görsel Tarayıcı (v1.5.0)',
+        docTitle: 'RAQİB — Android İçin Helal Görsel Tarayıcı (v1.6.0)',
         navGallery: 'Arayüz', navFeatures: 'Özellikler', navDesktop: 'Masaüstü', navPrivacy: 'Gizlilik', navFaq: 'SSS', navDownload: 'İndir',
-        heroBadge: 'v1.5.0 • 4.82 MB İmzalı APK • Android 8.0–16 • 0 Byte Telemetri',
+        heroBadge: 'v1.6.0 • 5.13 MB İmzalı APK • Android 8.0–16 • Sıfır Veri Toplama',
         heroTitle: 'Bilinçle gezin. Gözünü koru.',
-        heroSub: 'RAQİB (الرقيب), mahremiyeti ön planda tutan, dikkat dağıtıcı unsurları azaltan ve t=0ms Katı Görsel Blur sunan ultra hafif (4.82 MB) Android tarayıcısı ve masaüstü eklentisidir.',
-        ctaDownload: 'İmzalı APK İndir (v1.5.0)',
+        heroSub: 'RAQİB (الرقيب), mahremiyeti ön planda tutan, dikkat dağıtıcı unsurları azaltan ve t=0ms Katı Görsel Blur sunan ultra hafif (5.13 MB) Android tarayıcısı ve masaüstü eklentisidir.',
+        ctaDownload: 'İmzalı APK İndir (v1.6.0)',
         ctaEdgeStore: 'Microsoft Edge\'e Ekle (Canlı)',
         ctaEdgeStoreShort: 'Microsoft Edge Store (Canlı)',
         ctaReleases: 'GitHub Releases & SHA-256',
         ctaPrivacy: 'Gizlilik Politikası',
-        heroMeta: 'Kalıcı 4096-bit RSA imzalı • Hesap gerekmez • 0 Byte geliştirici telemetrisi • 5 Yerleşik Dil',
-        m1: 'Sıfır Flaş Katı Görsel Blur', m2: 'Tek-DEX R8 Optimize APK', m3: 'Geliştirici Telemetrisi', m4: 'TR • EN • AR (RTL) • KU • DE',
+        heroMeta: 'Kalıcı 4096-bit RSA imzalı • Hesap gerekmez • 0 Byte geliştirici telemetrisi • 10 Yerleşik Dil',
+        m1: 'Sıfır Flaş Katı Görsel Blur', m2: 'Tek-DEX R8 Optimize APK', m3: 'Geliştirici Telemetrisi', m4: 'TR • EN • AR • KU • DE • ID • MS • ES • FR • IT',
         galKicker: 'GERÇEK ANDROID 16 ARAYÜZÜ',
         galTitle: 'Her pikseli sade, hızlı ve cam zarafetinde',
-        galSub: 'RAQİB v1.5.0\'ın gerçek Android 16 ekran görüntülerini tam boy incelemek için herhangi bir cihaza dokunun.',
+        galSub: 'RAQİB v1.6.0\'ın gerçek Android 16 ekran görüntülerini tam boy incelemek için herhangi bir cihaza dokunun.',
         shots: [
           ['Ana Ekran', 'Huzurlu Cam Ana Ekran', 'RAQİB arması, Hicrî takvim, hızlı koruma hapları (Blur, Kalkan, Odak, Hatim, Zekât) ve sabit alt çubuk.'],
           ['t = 0 ms Katı Blur', 'Canlı Web Görsel Koruması', 'Fotoğraflar, küçük resimler ve Shadow DOM medyaları daha ekrana çizilmeden anlık bulanıklaştırılır.'],
@@ -1156,7 +1163,7 @@
         secKicker: 'KRİPTOGRAFİK DOĞRULAMA & DAĞITIM',
         secTitle: '%100 Cihaz İçi Gizlilik ve Doğrulanabilir İmzalı Sürümler',
         secSub: 'Her resmi APK, kalıcı 4096-bit RSA anahtarıyla imzalanır ve SHA-256 parmak iziyle açıkça doğrulanabilir.',
-        dlTitle: 'Resmi İmzalı APK (v1.5.0) & İmza Doğrulama',
+        dlTitle: 'Resmi İmzalı APK (v1.6.0) & İmza Doğrulama',
         dlLead: 'Doğrudan GitHub Releases üzerinden indirin ve aşağıdaki SHA-256 özetleriyle dosyanın değiştirilmediğini saniyeler içinde doğrulayın.',
         certLabel: 'KALICI İMZA SERTİFİKASI SHA-256 (RSA 4096-BIT • v2+v3)',
         copyBtn: 'Kopyala', copiedBtn: 'Kopyalandı ✓',
@@ -1186,9 +1193,20 @@
         chgSub: 'Her yeni sürüm, gerçek saha geri bildirimleriyle test edilip aynı kalıcı RSA-4096 anahtarıyla imzalanır.',
         changelog: [
           {
-            ver: 'v1.5.0',
-            date: '27 Kasım 2026 • Güncel',
+            ver: 'v1.6.0',
+            date: '2 Aralık 2026 • Güncel',
             latest: true,
+            items: [
+              '10 Tam Dil Desteği ve Doğal Çeviri: Endonezce (Bahasa Indonesia), Malayca (Bahasa Melayu), İspanyolca, Fransızca ve İtalyanca eklendi; Almanca ve mevcut tüm diller bağlamına uygun akıcı dile yükseltildi.',
+              'Kompakt 5 Sütunlu Kategorili Menü: Genel, Araçlar, Medya ve İslami çekmece sekmeleriyle daha fazla araca daha az kaydırmayla anında erişim.',
+              'Bağlamsal Yüzer Medya Çubuğu: Video veya ses çalan/algılanan sitelerde açılır; tek dokunuşla Hız, Sessiz, Arkaplan, Sadece Ses, Ses Yükseltme, 5-Bant EQ, A-B Döngüsü, Uyku Zamanlayıcısı ve İndirme çekmecesine genişler.',
+              'Aynı ekosistem ve indirme pop-up sorunları (Google Family Link → YouTube ayarları vb.) ile X.com/OAuth oturum çerezlerinin kalıcılığı düzeltildi; Veri Temizliği Geçmiş / Önbellek / Çerezler olarak ayrıldı.'
+            ]
+          },
+          {
+            ver: 'v1.5.0',
+            date: '27 Kasım 2026',
+            latest: false,
             items: [
               'Işık Hızı Çekirdek (Faz 1) mimarisi: AGP Startup & Baseline profilleri, ikili (Binary Trie v6) O(1) reklam/izleyici motoru, WeakMap CSSOM + 2 aşamalı FastDOM Blur ve Karanlık Mod motorları, anında MRU sekme geçişi ve GPU akıcı arayüz geçişleriyle baştan sona hızlandırıldı.',
               'Hepsiburada alt ürün şeridi görselleri üzerindeki kaydırma kilitlenmesi (pan-x/pan-y kesişim kilidi) ve Hepsiburada, Trendyol, Google arama kutularında metin silindikten sonra klavyenin açılmaması sorunu tamamen çözüldü.',
@@ -1300,7 +1318,7 @@
           ['"0 Byte Telemetri" tam olarak ne demektir? Çeviri nasıl çalışır?', 'RAQİB geliştirici sunucularına gezinme geçmişi, kullanıcı kimliği veya analiz verisi göndermez. Yalnızca siz açıkça Çevir butonuna bastığınızda görünür/seçili metin HTTPS üzerinden çerezsiz ve kimliksiz olarak çeviri uç noktasına iletilir.'],
           ['Katı Blur zararsız bir görseli bulanıklaştırırsa nasıl görürüm?', 'Herhangi bir görselin üzerine parmağınızı basılı tutarak anlık netleştirebilirsiniz (Peek-to-Unblur); parmağınızı kaldırdığınızda anında yeniden bulanıklaşır. Güvenilir siteleri Blur panelinden tek dokunuşla istisnaya ekleyebilirsiniz.'],
           ['Yeni sürüme güncellerken verilerim silinir mi?', 'Hayır. Tüm resmi sürümler aynı kalıcı 4096-bit RSA anahtarıyla (SHA-256: F7:0D:88...) imzalandığı için mevcut sürümü silmeden doğrudan üzerine kurabilirsiniz; yer imleriniz, şifreleriniz ve ayarlarınız korunur.'],
-          ['APK neden sadece 4.82 MB? Güvenilirliğini nasıl doğrularım?', 'RAQİB şişkin üçüncü taraf reklam/analiz SDK\'ları yerine Android\'in yerleşik Chromium WebView motorunu ve R8 tek-DEX derlemesini kullanır. İndirdiğiniz APK\'nın SHA-256 özetini ve imzasını yukarıdaki parmak izleriyle doğrulayabilirsiniz.'],
+          ['APK neden sadece 5.13 MB? Güvenilirliğini nasıl doğrularım?', 'RAQİB şişkin üçüncü taraf reklam/analiz SDK\'ları yerine Android\'in yerleşik Chromium WebView motorunu ve R8 tek-DEX derlemesini kullanır. İndirdiğiniz APK\'nın SHA-256 özetini ve imzasını yukarıdaki parmak izleriyle doğrulayabilirsiniz.'],
           ['Bilgisayarıma (Microsoft Edge / Brave / Firefox) nasıl kurarım?', 'Microsoft Edge kullanıyorsanız yukarıdaki "Microsoft Edge\'e Ekle" butonuna tıklayıp resmi mağazadan 1 saniyede kurabilirsiniz. Brave ve Firefox için ilgili .zip paketleri GitHub Releases üzerinde hazırdır.'],
           ['İndirmeler listesinden bir kaydı silersem dosya telefonumdan silinir mi?', 'Hayır. v1.1.0 itibarıyla tamamlanmış bir indirmeyi RAQİB listelerinden kaldırdığınızda yalnızca geçmiş satırı silinir; dosyanız cihazınızın İndirilenler klasöründe güvende kalır.']
         ]
@@ -1308,21 +1326,21 @@
 
       en: {
         dir: 'ltr',
-        docTitle: 'RAQİB — Halal Visual Browser for Android (v1.5.0)',
+        docTitle: 'RAQİB — Halal Visual Browser for Android (v1.6.0)',
         navGallery: 'Interface', navFeatures: 'Features', navDesktop: 'Desktop', navPrivacy: 'Privacy', navFaq: 'FAQ', navDownload: 'Download',
-        heroBadge: 'v1.5.0 • 4.82 MB Signed APK • Android 8.0–16 • 0 Byte Telemetry',
+        heroBadge: 'v1.6.0 • 5.13 MB Signed APK • Android 8.0–16 • 0 Byte Telemetry',
         heroTitle: 'Browse with purpose. Protect your gaze.',
-        heroSub: 'RAQİB (الرقيب) is a privacy-first, distraction-free visual protection browser (4.82 MB Android APK) and desktop extension ecosystem with instant t=0ms Strict Visual Blur, Halal Shield, and AdBlock.',
-        ctaDownload: 'Download Signed APK (v1.5.0)',
+        heroSub: 'RAQİB (الرقيب) is a privacy-first, distraction-free visual protection browser (5.13 MB Android APK) and desktop extension ecosystem with instant t=0ms Strict Visual Blur, Halal Shield, and AdBlock.',
+        ctaDownload: 'Download Signed APK (v1.6.0)',
         ctaEdgeStore: 'Add to Microsoft Edge (Live)',
         ctaEdgeStoreShort: 'Microsoft Edge Store (Live)',
         ctaReleases: 'GitHub Releases & SHA-256',
         ctaPrivacy: 'Privacy Policy',
-        heroMeta: 'Permanent 4096-bit RSA signed • No account required • 0 Byte developer telemetry • 5 Built-in Languages',
-        m1: 'Zero-Flash Strict Visual Blur', m2: 'Single-DEX R8 Full-Mode APK', m3: 'Developer Telemetry Sent', m4: 'TR • EN • AR (RTL) • KU • DE',
+        heroMeta: 'Permanent 4096-bit RSA signed • No account required • 0 Byte developer telemetry • 10 Built-in Languages',
+        m1: 'Zero-Flash Strict Visual Blur', m2: 'Single-DEX R8 Full-Mode APK', m3: 'Developer Telemetry Sent', m4: 'TR • EN • AR • KU • DE • ID • MS • ES • FR • IT',
         galKicker: 'REAL ANDROID 16 INTERFACE',
         galTitle: 'Crafted for speed, serenity, and glass clarity',
-        galSub: 'Tap any device below to zoom into real high-DPI screenshots captured directly from RAQİB v1.5.0 on Android 16.',
+        galSub: 'Tap any device below to zoom into real high-DPI screenshots captured directly from RAQİB v1.6.0 on Android 16.',
         shots: [
           ['Home Screen', 'Serene Glassmorphism Home', 'Cinzel RAQİB emblem, Hijri calendar pill, instant protection chips (Blur, Shield, Focus, Hatim, Zakat), and fixed bottom bar.'],
           ['t = 0 ms Strict Blur', 'Live Web Visual Protection', 'Photos, thumbnails, avatars, CSS backgrounds, and Shadow DOM media blur before first paint with zero flash.'],
@@ -1371,7 +1389,7 @@
         secKicker: 'CRYPTOGRAPHIC VERIFICATION & DISTRIBUTION',
         secTitle: '100% On-Device Privacy & Verifiable Signed Releases',
         secSub: 'Every official APK is signed with our permanent 4096-bit RSA release key and openly verifiable via SHA-256.',
-        dlTitle: 'Official Signed APK (v1.5.0) & Verification',
+        dlTitle: 'Official Signed APK (v1.6.0) & Verification',
         dlLead: 'Download directly from GitHub Releases and verify integrity in seconds against the cryptographic fingerprints below.',
         certLabel: 'PERMANENT SIGNING CERTIFICATE SHA-256 (RSA 4096-BIT • v2+v3)',
         copyBtn: 'Copy', copiedBtn: 'Copied ✓',
@@ -1401,9 +1419,20 @@
         chgSub: 'Every release is verified on real Android 16 devices and signed with the exact same permanent RSA-4096 key.',
         changelog: [
           {
-            ver: 'v1.5.0',
-            date: 'Nov 27, 2026 • Latest',
+            ver: 'v1.6.0',
+            date: 'Dec 2, 2026 • Latest',
             latest: true,
+            items: [
+              '10 Built-In Languages & Native Polish: Added Indonesian, Malay, Spanish, French, and Italian alongside refined German and multilingual copy across the app and showcase site.',
+              'Compact 5-Column Categorized Menu: Tighter 5-column layout with 1-tap category drawers (All, General, Tools, Media, Islamic) right under the quick Dark/Light toggle.',
+              'Contextual Floating Media Dock: Appears automatically whenever HTML5 audio/video is active or detected and expands into an omnibus drawer (Speed, Mute, Background Play, Audio-Only Focus, Voice Boost, 5-Band EQ, A-B Loop, Sleep Timer, Download/Play).',
+              'Fixed Family Link → YouTube & download pop-up blocks, improved cross-site pop-up recovery pill, hardened X.com/OAuth session cookie persistence, and split History / Cache / Cookies data clearing.'
+            ]
+          },
+          {
+            ver: 'v1.5.0',
+            date: 'Nov 27, 2026',
+            latest: false,
             items: [
               'Light-Speed Core (Phase 1): Activated AGP Startup & Baseline Profiles, Binary Trie v6 O(1) ad/tracker indexing, WeakMap CSSOM + 2-phase FastDOM Visual Blur & Universal Dark Mode engines, warm zero-flash MRU tab switching, and GPU-accelerated UI gestures.',
               'Fixed nested carousel touch-action scroll lock over product images (e.g. Hepsiburada bottom product strips) and resolved WebView touch-focus IME bugs so the keyboard opens reliably on Hepsiburada, Trendyol, and Google search fields even after clearing text.',
@@ -1515,7 +1544,7 @@
           ['What does "0 Byte Developer Telemetry" mean? How does translation work?', 'RAQİB sends zero browsing history, device IDs, or analytics to any developer server. Only when you explicitly tap Translate does it send visible/selected text over HTTPS to the translation endpoint without cookies or accounts.'],
           ['How do I view a harmless image if Strict Blur hides it?', 'Press and hold any blurred image to peek cleanly (Peek-to-Unblur); release and it re-blurs instantly. You can also whitelist trusted sites in one tap from the Blur panel.'],
           ['Will updating to a newer version erase my bookmarks or passwords?', 'No. All official releases share our permanent 4096-bit RSA signing certificate (SHA-256: F7:0D:88...), so you can install right on top without uninstalling or losing data.'],
-          ['Why is the APK only 4.82 MB, and how can I verify its integrity?', 'RAQİB leverages Android\'s native Chromium WebView and R8 Single-DEX optimization with zero ad or analytics SDK bloat. You can verify both the APK SHA-256 and signing certificate above.'],
+          ['Why is the APK only 5.13 MB, and how can I verify its integrity?', 'RAQİB leverages Android\'s native Chromium WebView and R8 Single-DEX optimization with zero ad or analytics SDK bloat. You can verify both the APK SHA-256 and signing certificate above.'],
           ['How do I install the desktop extension on Edge, Brave, or Firefox?', 'On Microsoft Edge, simply click "Add to Microsoft Edge" above for 1-click official store installation. Signed/unpacked ZIP packages for Brave and Firefox are also available on GitHub Releases.'],
           ['Does removing an entry from RAQİB\'s Downloads list delete the file from my phone?', 'Never. Starting in v1.1.0, removing a completed download clears only the in-app history entry while keeping your downloaded file safely in phone storage.']
         ]
@@ -1523,21 +1552,21 @@
 
       ar: {
         dir: 'rtl',
-        docTitle: 'رقيب (RAQİB) — متصفح أندرويد حلال بتمويه بصري فوري (v1.5.0)',
+        docTitle: 'رقيب (RAQİB) — متصفح أندرويد حلال بتمويه بصري فوري (v1.6.0)',
         navGallery: 'الواجهة', navFeatures: 'المميزات', navDesktop: 'سطح المكتب', navPrivacy: 'الخصوصية', navFaq: 'الأسئلة', navDownload: 'التحميل',
-        heroBadge: 'v1.5.0 • حجم 4.82 MB موقّع • أندرويد 8.0–16 • 0 بايت تتبع',
+        heroBadge: 'v1.6.0 • حجم 5.13 MB موقّع • أندرويد 8.0–16 • 0 بايت تتبع',
         heroTitle: 'تصفّح بوعي. احفظ بصرك.',
-        heroSub: 'رقيب (RAQİB) متصفح أندرويد فائق الخفة (4.82 MB) وإضافة سطح مكتب مصمّمان لحفظ البصر والخصوصية وتقليل المشتتات مع تمويه بصري صارم t=0ms ودرع حلال ومانع إعلانات.',
-        ctaDownload: 'تحميل APK الموقّع (v1.5.0)',
+        heroSub: 'رقيب (RAQİB) متصفح أندرويد فائق الخفة (5.13 MB) وإضافة سطح مكتب مصمّمان لحفظ البصر والخصوصية وتقليل المشتتات مع تمويه بصري صارم t=0ms ودرع حلال ومانع إعلانات.',
+        ctaDownload: 'تحميل APK الموقّع (v1.6.0)',
         ctaEdgeStore: 'أضف إلى Microsoft Edge (مباشر)',
         ctaEdgeStoreShort: 'متجر Microsoft Edge (مباشر)',
         ctaReleases: 'إصدارات GitHub و SHA-256',
         ctaPrivacy: 'سياسة الخصوصية',
-        heroMeta: 'موقّع بمفتاح RSA دائم 4096-bit • بدون حساب • 0 بايت تتبع للمطور • 5 لغات مدمجة',
-        m1: 'تمويه بصري صارم بلا وميض', m2: 'حزمة APK فائقة الخفة R8', m3: 'بيانات تتبع للمطور', m4: 'العربية (RTL) • TR • EN • KU • DE',
+        heroMeta: 'موقّع بمفتاح RSA دائم 4096-bit • بدون حساب • 0 بايت تتبع للمطور • 10 لغات مدمجة',
+        m1: 'تمويه بصري صارم بلا وميض', m2: 'حزمة APK فائقة الخفة R8', m3: 'بيانات تتبع للمطور', m4: 'العربية (RTL) • TR • EN • KU • DE • ID • MS • ES • FR • IT',
         galKicker: 'واجهة أندرويد 16 الحقيقية',
         galTitle: 'تصميم زجاجي هادئ وسريع في كل تفصيل',
-        galSub: 'انقر على أي شاشة لتكبير لقطات حقيقية عالية الدقة مأخوذة مباشرة من إصدار رقيب v1.5.0 على أندرويد 16.',
+        galSub: 'انقر على أي شاشة لتكبير لقطات حقيقية عالية الدقة مأخوذة مباشرة من إصدار رقيب v1.6.0 على أندرويد 16.',
         shots: [
           ['الصفحة الرئيسية', 'واجهة زجاجية نقية', 'شعار رقيب، التقويم الهجري، أزرار الحماية السريعة (التمويه، الدرع، التركيز، الختمة، الزكاة) وشريط سفلي ثابت.'],
           ['تمويه فوري t=0ms', 'حماية بصرية مباشرة للويب', 'يموّه الصور والصور المصغّرة وخلفيات CSS ووسائط Shadow DOM قبل ظهورها على الشاشة بلا أي وميض.'],
@@ -1586,7 +1615,7 @@
         secKicker: 'التحقق التشفيري والتوزيع الرسمي',
         secTitle: 'خصوصية محلية 100% وإصدارات موقّعة قابلة للتحقق',
         secSub: 'كل ملف APK رسمي موقّع بمفتاح RSA دائم (4096-bit) ويمكن التحقق من سلامته فوراً عبر بصمة SHA-256.',
-        dlTitle: 'تحميل APK الرسمي الموقّع (v1.5.0) والتحقق',
+        dlTitle: 'تحميل APK الرسمي الموقّع (v1.6.0) والتحقق',
         dlLead: 'حمّل مباشرة من GitHub Releases وتأكد من مطابقة البصمات التشفيرية التالية لضمان أصالة الملف:',
         certLabel: 'بصمة شهادة التوقيع الدائمة SHA-256 (RSA 4096-BIT • v2+v3)',
         copyBtn: 'نسخ', copiedBtn: 'تم النسخ ✓',
@@ -1616,9 +1645,20 @@
         chgSub: 'يُختبر كل إصدار على أجهزة أندرويد 16 حقيقية ويُوقّع بنفس مفتاح RSA-4096 الدائم.',
         changelog: [
           {
-            ver: 'v1.5.0',
-            date: '27 نوفمبر 2026 • الأحدث',
+            ver: 'v1.6.0',
+            date: '2 ديسمبر 2026 • الأحدث',
             latest: true,
+            items: [
+              'دعم 10 لغات كاملة: إضافة الإندونيسية والماليزية والإسبانية والفرنسية والإيطالية مع تنقيح الصياغة الألمانية ومتعددة اللغات عبر التطبيق والموقع.',
+              'قائمة متصفح مدمجة من 5 أعمدة بأدراج مصنّفة (الكل، عام، الأدوات، الوسائط، إسلامي) مع زر التبديل السريع للوضع الداكن والفاتح.',
+              'شريط الوسائط العائم السياقي: يظهر تلقائياً عند تشغيل أو اكتشاف صوت/فيديو ويتوسع إلى لوحة تحكم شاملة (السرعة، الكتم، الخلفية، صوت فقط، تعزيز الصوت، EQ، تكرار A-B، مؤقت النوم، التنزيل).',
+              'إصلاح نوافذ الإعدادات المرتبطة والتنزيلات (مثل إعدادات يوتيوب داخل Google Family Link) وتعزيز بقاء تسجيل الدخول في X.com مع فصل مسح السجل والذاكرة المؤقتة والكوكيز.'
+            ]
+          },
+          {
+            ver: 'v1.5.0',
+            date: '27 نوفمبر 2026',
+            latest: false,
             items: [
               'نواة سرعة الضوء (المرحلة 1): تفعيل ملفات Startup & Baseline Profiles، وترقية مانع الإعلانات إلى Binary Trie v6، ومحركي التمويه والوضع الداكن بتقنية FastDOM وWeakMap، مع تبديل تبويبات فوري بلا وميض وإيماءات مسرّعة بالرسوميات.',
               'حل قفل التمرير فوق صور شرائط المنتجات (مثل Hepsiburada) ومعالجة عدم ظهور لوحة المفاتيح بعد مسح نص البحث في مواقع Hepsiburada وTrendyol وGoogle.',
@@ -1730,7 +1770,7 @@
           ['ماذا يعني «0 بايت تتبع للمطور»؟ وكيف تعمل الترجمة؟', 'لا يرسل رقيب سجل تصفحك أو هويتك لأي خادم خاص بالمطور. وعندما تضغط أنت على زر الترجمة فقط، تُرسل الفقرة المحددة عبر HTTPS دون كوكيز أو حسابات.'],
           ['كيف أرى صورة مباحة إذا تم تمويهها؟', 'اضغط مطولاً على أي صورة لتوضيحها لحظياً (Peek-to-Unblur)، وتعود للتمويه فور رفع إصبعك. كما يمكنك استثناء المواقع الموثوقة بنقرة واحدة من لوحة التمويه.'],
           ['هل تُحذف بياناتي عند التحديث إلى إصدار أحدث؟', 'لا أبداً. جميع الإصدارات الرسمية موقّعة بنفس شهادة RSA-4096 الدائمة (F7:0D:88...)، لذا يمكنك التثبيت فوق النسخة السابقة مباشرة مع بقاء جميع بياناتك.'],
-          ['لماذا حجم ملف APK هو 4.82 MB فقط؟', 'لأن رقيب يعتمد على محرك Chromium WebView الأصلي في أندرويد مع تحسين R8 دون أي حزم إعلانات أو تتبع ثقيلة، ويمكنك التحقق من بصمة SHA-256 أعلاه.'],
+          ['لماذا حجم ملف APK هو 5.13 MB فقط؟', 'لأن رقيب يعتمد على محرك Chromium WebView الأصلي في أندرويد مع تحسين R8 دون أي حزم إعلانات أو تتبع ثقيلة، ويمكنك التحقق من بصمة SHA-256 أعلاه.'],
           ['كيف أثبّت إضافة سطح المكتب على Edge أو Brave أو Firefox؟', 'لمتصفح Microsoft Edge اضغط زر «أضف إلى Microsoft Edge» أعلاه للتثبيت الرسمي بنقرة واحدة. وتتوفر حزم ZIP لـ Brave و Firefox عبر GitHub Releases.'],
           ['إذا حذفت ملفاً من قائمة التنزيلات، هل يُحذف من هاتفي؟', 'لا. ابتداءً من v1.1.0 يؤدي حذف التنزيلات المكتملة إلى إزالتها من القائمة فقط مع بقاء الملف محفوظاً بالكامل في ذاكرة الهاتف.']
         ]
@@ -1738,21 +1778,21 @@
 
       ku: {
         dir: 'ltr',
-        docTitle: 'RAQÎB — Geroka Helal û Dîtbarî ji bo Android (v1.5.0)',
+        docTitle: 'RAQÎB — Geroka Helal û Dîtbarî ji bo Android (v1.6.0)',
         navGallery: 'Rûkar', navFeatures: 'Taybetmendî', navDesktop: 'Sermase', navPrivacy: 'Nepenî', navFaq: 'Pirs', navDownload: 'Daxistin',
-        heroBadge: 'v1.5.0 • 4.82 MB APK ya Îmzekirî • Android 8.0–16 • 0 Byte Telemetrî',
+        heroBadge: 'v1.6.0 • 5.13 MB APK ya Îmzekirî • Android 8.0–16 • 0 Byte Telemetrî',
         heroTitle: 'Bi hişmendî bigere. Çavê xwe biparêze.',
-        heroSub: 'RAQÎB (الرقيب) gerokeke Androidê ya pir sivik (4.82 MB) û pêveka sermaseyê ye ji bo gera paqij, parastina çav bi Şêlûkirina Hişk t=0ms û Mertalê Helal.',
-        ctaDownload: 'APK ya Îmzekirî Daxe (v1.5.0)',
+        heroSub: 'RAQÎB (الرقيب) gerokeke Androidê ya pir sivik (5.13 MB) û pêveka sermaseyê ye ji bo gera paqij, parastina çav bi Şêlûkirina Hişk t=0ms û Mertalê Helal.',
+        ctaDownload: 'APK ya Îmzekirî Daxe (v1.6.0)',
         ctaEdgeStore: 'Li Microsoft Edge Zêde Bike (Zindî)',
         ctaEdgeStoreShort: 'Microsoft Edge Store (Zindî)',
         ctaReleases: 'GitHub Releases & SHA-256',
         ctaPrivacy: 'Siyaseta Nepeniyê',
-        heroMeta: 'Bi mifteya RSA 4096-bit îmzekirî • Hesab ne hewce ye • 0 Byte telemetriya pêşdebiran • 5 Ziman',
-        m1: 'Şêlûkirina Hişk a Yekser', m2: 'APK ya Sivik a R8', m3: 'Telemetriya Pêşdebiran', m4: 'TR • EN • AR (RTL) • KU • DE',
+        heroMeta: 'Bi mifteya RSA 4096-bit îmzekirî • Hesab ne hewce ye • 0 Byte telemetriya pêşdebiran • 10 Ziman',
+        m1: 'Şêlûkirina Hişk a Yekser', m2: 'APK ya Sivik a R8', m3: 'Telemetriya Pêşdebiran', m4: 'TR • EN • AR • KU • DE • ID • MS • ES • FR • IT',
         galKicker: 'RÛKARA RASTÎN A ANDROID 16',
         galTitle: 'Sade, bilez û bi bedewiya şûşeyê',
-        galSub: 'Ji bo dîtina dîmenên rastîn ên RAQÎB v1.5.0 li ser Android 16 li ser her ekranê bitikîne.',
+        galSub: 'Ji bo dîtina dîmenên rastîn ên RAQÎB v1.6.0 li ser Android 16 li ser her ekranê bitikîne.',
         shots: [
           ['Rûpela Sereke', 'Rûpela Sereke ya Paqij', 'Armaya RAQÎB, salnameya Hicrî, bişkokên parastina bilez (Blur, Mertal, Fokus, Xetm, Zekat) û şerîta jêrîn.'],
           ['t = 0 ms Blur', 'Parastina Dîtbarî ya Zindî', 'Hemû wêne, vîdyo û medyaya Shadow DOM berî xuyabûnê yekser şêlû dibin.'],
@@ -1801,7 +1841,7 @@
         secKicker: 'PEJIRANDINA KRÎPTOGRAFÎK Û BELAVKIRIN',
         secTitle: 'Nepeniya %100 li ser Amûrê û Guhertoyên Îmzekirî',
         secSub: 'Her APK ya fermî bi mifteya RSA 4096-bit tê îmzekirin û bi SHA-256 tê kontrolkirin.',
-        dlTitle: 'APK ya Fermî ya Îmzekirî (v1.5.0) & Kontrol',
+        dlTitle: 'APK ya Fermî ya Îmzekirî (v1.6.0) & Kontrol',
         dlLead: 'Rasterast ji GitHub Releases daxe û bi şopên SHA-256 ên jêrîn ewlehiya pelê piştrast bike:',
         certLabel: 'SERTÎFÎKAYA ÎMZEYA DAÎMÎ SHA-256 (RSA 4096-BIT • v2+v3)',
         copyBtn: 'Kopî bike', copiedBtn: 'Hat kopîkirin ✓',
@@ -1831,9 +1871,20 @@
         chgSub: 'Her guhertoya nû li ser Android 16 tê testkirin û bi heman mifteya RSA-4096 tê îmzekirin.',
         changelog: [
           {
-            ver: 'v1.5.0',
-            date: '27 Mijdar 2026 • Herî Nû',
+            ver: 'v1.6.0',
+            date: '2 Kanûn 2026 • Herî Nû',
             latest: true,
+            items: [
+              '10 Zimanên Temam: Endonezî, Malezî, Îspanî, Fransî û Îtalî hatin zêdekirin û zimanê Almanî û yên heyî hatin xweşkirin.',
+              'Menuya 5-Stûnî ya Bi Kategorî: Giştî, Amûr, Medya û Îslamî bi gihîştina bilez û bişkoka îkonî ya Moda Tarî/Ronî.',
+              'Pencereya Medyayê ya Herikbar: Li ser malperên vîdyo/MP3 vedibe û bi yek tikandinê hemû kontrolan (Lez, Bêdeng, Paşxane, Tenê Deng, EQ, A-B Loop, Demjimêr, Daxistin) vedike.',
+              'Çareseriya pencereyên Family Link → YouTube û daxistinên astengkirî, domdariya têketina X.com/OAuth û veqetandina paqijkirina Dîrok / Pêşbîr / Çerezan.'
+            ]
+          },
+          {
+            ver: 'v1.5.0',
+            date: '27 Mijdar 2026',
+            latest: false,
             items: [
               'Mîmariya Bingehîn a Leza Ronahiyê (Qonaxa 1): Profîlên Startup & Baseline yên AGP, astengkerê reklaman Binary Trie v6, motorên FastDOM/WeakMap ên Şêlûkirin û Moda Tarî, guhertina taban a tavilê û tevgerên bi lezkirina GPU.',
               'Kilîtbûna şemitandinê ya li ser wêneyên karûsela berheman (mîna Hepsiburada) û pirsgirêka venebûna klavyeyê piştî jêbirina nivîsa lêgerînê li Hepsiburada, Trendyol û Google bi tevahî hatin çareserkirin.',
@@ -1945,7 +1996,7 @@
           ['"0 Byte Telemetrî" tê çi wateyê? Werger çawa dixebite?', 'RAQÎB tu dîrok an daneya bikarhêner naşîne servera pêşdebiran. Tenê dema tu bixwe li bişkoka Wergerê bitikînî, nivîsa hilbijartî bê çerez û bê hesab bi HTTPS tê wergerandin.'],
           ['Heke Şêlûkirina Hişk wêneyekî bêzerar şêlû bike ez çawa bibînim?', 'Tiliya xwe li ser wêneyê bigire da yekser zelal bibe (Peek-to-Unblur); dema tiliya xwe rakî dîsa şêlû dibe. Malperên bawerpêkirî dikarî bi yek tikandinê bixî lîsteya spî.'],
           ['Dema ez nû bikim guhertoyeke nûtir daneyên min jê diçin?', 'Na. Hemû guhertoyên fermî bi heman sertîfîkaya RSA-4096 (F7:0D:88...) hatine îmzekirin; bêyî jêbirinê rasterast li ser saz bike.'],
-          ['Çima mezinahiya APK tenê 4.82 MB e?', 'RAQÎB motora Chromium WebView a Androidê û optîmîzasyona R8 bi kar tîne bêyî SDK-yên reklam an şopandinê.'],
+          ['Çima mezinahiya APK tenê 5.13 MB e?', 'RAQÎB motora Chromium WebView a Androidê û optîmîzasyona R8 bi kar tîne bêyî SDK-yên reklam an şopandinê.'],
           ['Ez çawa li ser kompîterê (Edge / Brave / Firefox) saz bikim?', 'Ji bo Microsoft Edge li bişkoka "Li Microsoft Edge Zêde Bike" bitikîne û ji dikana fermî saz bike. Ji bo Brave û Firefox pakêtên ZIP li GitHub Releases amade ne.'],
           ['Heke ez pelekê ji lîsteya dakêşanan jê bibim ji telefonê jî jê diçe?', 'Na. Ji v1.1.0 pê ve tenê rêza lîsteyê tê rakirin; pelê te li ser bîra telefonê parastî dimîne.']
         ]
@@ -1953,25 +2004,25 @@
 
       de: {
         dir: 'ltr',
-        docTitle: 'RAQİB — Halal-Visuell-Browser für Android (v1.5.0)',
+        docTitle: 'RAQİB — Halal-Visuell-Browser für Android (v1.6.0)',
         navGallery: 'Oberfläche', navFeatures: 'Funktionen', navDesktop: 'Desktop', navPrivacy: 'Datenschutz', navFaq: 'FAQ', navDownload: 'Download',
-        heroBadge: 'v1.5.0 • 4,82 MB Signierte APK • Android 8.0–16 • 0 Byte Telemetrie',
+        heroBadge: 'v1.6.0 • 5,13 MB Signierte APK • Android 8.0–16 • 0 Byte Telemetrie',
         heroTitle: 'Bewusst surfen. Deinen Blick schützen.',
-        heroSub: 'RAQİB (الرقيب) ist ein ultraleichter (4,82 MB), datenschutzorientierter Android-Browser und Desktop-Add-on-Ökosystem mit sofortigem t=0ms Strengem Bild-Blur, Halal-Schild und Werbeblocker.',
-        ctaDownload: 'Signierte APK laden (v1.5.0)',
+        heroSub: 'RAQİB (الرقيب) ist ein ultraleichter (5,13 MB), datenschutzorientierter Android-Browser und Desktop-Add-on-Ökosystem mit sofortigem t=0ms Strengem Bild-Blur, Halal-Schild und Werbeblocker.',
+        ctaDownload: 'Signierte APK laden (v1.6.0)',
         ctaEdgeStore: 'Zu Microsoft Edge hinzufügen (Live)',
         ctaEdgeStoreShort: 'Microsoft Edge Store (Live)',
         ctaReleases: 'GitHub Releases & SHA-256',
         ctaPrivacy: 'Datenschutzerklärung',
-        heroMeta: 'Dauerhaft 4096-Bit-RSA signiert • Kein Konto nötig • 0 Byte Entwickler-Telemetrie • 5 Sprachen',
-        m1: 'Zero-Flash Strenger Bild-Blur', m2: 'Single-DEX R8-optimierte APK', m3: 'Entwickler-Telemetrie', m4: 'TR • EN • AR (RTL) • KU • DE',
+        heroMeta: 'Dauerhaft 4096-Bit-RSA signiert • Kein Konto nötig • 0 Byte Entwickler-Telemetrie • 10 Sprachen',
+        m1: 'Zero-Flash Strenger Bild-Blur', m2: 'Single-DEX R8-optimierte APK', m3: 'Entwickler-Telemetrie', m4: 'TR • EN • AR • KU • DE • ID • MS • ES • FR • IT',
         galKicker: 'ECHTE ANDROID-16-OBERFLÄCHE',
         galTitle: 'Klar, blitzschnell und in moderner Glas-Ästhetik',
-        galSub: 'Tippen Sie auf ein Gerät, um echte, hochauflösende Android-16-Screenshots von RAQİB v1.5.0 im Detail zu betrachten.',
+        galSub: 'Tippen Sie auf ein Gerät, um echte, hochauflösende Android-16-Screenshots von RAQİB v1.6.0 im Detail zu betrachten.',
         shots: [
           ['Startseite', 'Ruhige Glassmorphism-Startseite', 'Cinzel-RAQİB-Logo, Hidschri-Kalender, Schnellschutz-Chips (Blur, Schild, Fokus, Khatm, Zakat) und feste Leiste.'],
           ['t = 0 ms Blur', 'Sofortiger Live-Bildschutz', 'Fotos, Vorschaubilder, CSS-Hintergründe und Shadow-DOM-Medien werden vor dem ersten Frame verzögerungsfrei geblurt.'],
-          ['Blur-Steuerung', 'Präzises Blur-Kontrollpanel', '0–40 px Unschärfe, Halten zum kurzen Aufklaren (Peek-to-Unblur) und eigene Seiten-Whitelist/-Blacklist.'],
+          ['Blur-Steuerung', 'Präzises Blur-Kontrollpanel', '0–40 px Blur-Stärke, Halten zum kurzen Aufklaren (Peek-to-Unblur) und eigene Seiten-Whitelist/-Blacklist.'],
           ['40+ Werkzeuge', 'Anpassbares Power-Menü', 'Screenshot-Studio, Zitatkarten, In-Page-Übersetzung, Split View, Audio-EQ, Lesemodus, PDF & QR auf einen Tipp.'],
           ['Studio', 'Auto-Fit Zitatkarten-Studio', 'Jeder Text passt sich automatisch perfekt in 5 elegante Themen und 3 Formate (4:5, 1:1, 9:16) ein – ohne Überlauf.'],
           ['Dunkelmodus', 'Einheitlicher Dunkel- & Hellmodus', 'Synchronisiert sich mit dem Systemmodus für tiefes Obsidian-Dunkel und gestochen scharfe weiße Schrift.']
@@ -2016,7 +2067,7 @@
         secKicker: 'KRYPTOGRAFISCHE PRÜFUNG & VERTEILUNG',
         secTitle: '100 % Lokaler Datenschutz & Prüfbare Signierte Releases',
         secSub: 'Jede offizielle APK wird mit unserem dauerhaften 4096-Bit-RSA-Schlüssel signiert und ist per SHA-256 frei überprüfbar.',
-        dlTitle: 'Offizielle Signierte APK (v1.5.0) & Signaturprüfung',
+        dlTitle: 'Offizielle Signierte APK (v1.6.0) & Signaturprüfung',
         dlLead: 'Laden Sie die APK direkt über GitHub Releases herunter und prüfen Sie die Integrität in Sekunden anhand dieser Prüfsummen:',
         certLabel: 'DAUERHAFTES SIGNATURZERTIFIKAT SHA-256 (RSA 4096-BIT • v2+v3)',
         copyBtn: 'Kopieren', copiedBtn: 'Kopiert ✓',
@@ -2046,9 +2097,20 @@
         chgSub: 'Jedes Release wird auf Android 16 geprüft und mit demselben dauerhaften RSA-4096-Schlüssel signiert.',
         changelog: [
           {
-            ver: 'v1.5.0',
-            date: '27. Nov. 2026 • Aktuell',
+            ver: 'v1.6.0',
+            date: '2. Dez. 2026 • Aktuell',
             latest: true,
+            items: [
+              '10 Sprachen & natürlicher Feinschliff: Indonesisch, Malaiisch, Spanisch, Französisch und Italienisch neu ergänzt; deutsche und mehrsprachige Texte (u. a. durchgängiges „Blur“ statt „Bildunschärfe“) komplett überarbeitet.',
+              'Kompaktes 5-Spalten-Menü mit Kategorie-Tabs (Alle, Allgemein, Werkzeuge, Medien, Islamisch) für noch schnelleren Direktzugriff.',
+              'Kontextabhängiges schwebendes Medien-Dock: Erscheint automatisch bei erkannten oder laufenden Audio-/Videostreams und öffnet ein komplettes Steuerpanel (Tempo, Stumm, Hintergrund, Nur-Audio, Sprachverstärkung, 5-Band-EQ, A-B-Schleife, Sleep-Timer, Download).',
+              'Pop-up- & Login-Fixes: Google Family Link → YouTube-Einstellungen und Download-Pop-ups funktionieren zuverlässig, persistente Cookies (z. B. X.com & OAuth) bleiben erhalten und die Datenbereinigung trennt Verlauf, Cache und Cookies sauber.'
+            ]
+          },
+          {
+            ver: 'v1.5.0',
+            date: '27. Nov. 2026',
+            latest: false,
             items: [
               'Light-Speed-Core (Phase 1): AGP Startup- & Baseline-Profile aktiviert, Binary-Trie-v6-Werbeblocker mit O(1)-Index, WeakMap-CSSOM- & 2-Phasen-FastDOM-Blur-/Dunkelmodus, blitzschneller MRU-Tabwechsel ohne Flackern und GPU-beschleunigte Gesten.',
               'Verschachtelte Karussell-Scroll-Blockaden über Produktbildern (z. B. Hepsiburada) gelöst sowie Fokus-/IME-Fehler behoben, sodass sich die Tastatur in Suchfeldern von Hepsiburada, Trendyol und Google nach dem Löschen sofort öffnet.',
@@ -2158,13 +2220,1138 @@
         faqSub: 'Klare Antworten zu Datenschutz, Signaturprüfung, Bild-Blur und Desktop-Installation.',
         faqs: [
           ['Was bedeutet „0 Byte Entwickler-Telemetrie“? Wie funktioniert die Übersetzung?', 'RAQİB übermittelt weder Verlauf noch Geräte-IDs oder Analysedaten an Entwicklerserver. Nur wenn Sie aktiv auf „Übersetzen“ tippen, wird der gewählte Text ohne Cookies oder Konto per HTTPS übersetzt.'],
-          ['Wie sehe ich ein harmloses Bild trotz Strengem Blur?', 'Halten Sie den Finger kurz auf das Bild (Peek-to-Unblur) – beim Loslassen wird es sofort wieder unscharf. Vertrauenswürdige Seiten können mit einem Tipp auf die Whitelist gesetzt werden.'],
+          ['Wie sehe ich ein harmloses Bild trotz Strengem Blur?', 'Halten Sie den Finger kurz auf das Bild (Peek-to-Unblur) – beim Loslassen wird es sofort wieder geblurt. Vertrauenswürdige Seiten können mit einem Tipp auf die Whitelist gesetzt werden.'],
           ['Gehen meine Daten beim Update auf eine neuere Version verloren?', 'Nein. Alle offiziellen Releases nutzen dasselbe dauerhafte RSA-4096-Zertifikat (F7:0D:88...) und lassen sich direkt über die vorhandene Installation aktualisieren.'],
-          ['Warum ist die APK nur 4,82 MB groß und wie prüfe ich sie?', 'RAQİB nutzt Androids natives Chromium-WebView plus R8-Optimierung ohne Tracking-SDK-Ballast. SHA-256-Prüfsumme und Signaturzertifikat lassen sich oben jederzeit überprüfen.'],
+          ['Warum ist die APK nur 5,13 MB groß und wie prüfe ich sie?', 'RAQİB nutzt Androids natives Chromium-WebView plus R8-Optimierung ohne Tracking-SDK-Ballast. SHA-256-Prüfsumme und Signaturzertifikat lassen sich oben jederzeit überprüfen.'],
           ['Wie installiere ich die Desktop-Erweiterung für Edge, Brave oder Firefox?', 'Für Microsoft Edge einfach oben auf „Zu Microsoft Edge hinzufügen“ klicken. ZIP-Pakete für Brave und Firefox stehen zusätzlich auf GitHub Releases bereit.'],
           ['Löscht das Entfernen aus der Download-Liste die Datei auf meinem Handy?', 'Niemals. Ab v1.1.0 entfernt das Löschen abgeschlossener Einträge ausschließlich den Verlaufseintrag – die Datei bleibt sicher auf Ihrem Gerät.']
         ]
-      }
+      },
+      id: {
+        dir: 'ltr',
+        docTitle: 'RAQİB — Peramban Visual Halal untuk Android (v1.6.0)',
+        navGallery: 'Antarmuka', navFeatures: 'Fitur', navDesktop: 'Desktop', navPrivacy: 'Privasi', navFaq: 'FAQ', navDownload: 'Unduh',
+        heroBadge: 'v1.6.0 • APK Tertandatangani 5.13 MB • Android 8.0–16 • Telemetri 0 Byte',
+        heroTitle: 'Jelajahi dengan tujuan. Jaga pandangan Anda.',
+        heroSub: 'RAQİB (الرقيب) adalah peramban perlindungan visual yang mengutamakan privasi dan bebas gangguan (APK Android 5.13 MB) serta ekosistem ekstensi desktop dengan Strict Visual Blur instan t=0ms, Halal Shield, dan AdBlock.',
+        ctaDownload: 'Unduh APK Tertandatangani (v1.6.0)',
+        ctaEdgeStore: 'Tambahkan ke Microsoft Edge (Aktif)',
+        ctaEdgeStoreShort: 'Microsoft Edge Store (Aktif)',
+        ctaReleases: 'Rilis GitHub & SHA-256',
+        ctaPrivacy: 'Kebijakan Privasi',
+        heroMeta: 'Tertandatangani RSA 4096-bit permanen • Tanpa akun • Telemetri pengembang 0 Byte • 10 Bahasa Bawaan',
+        m1: 'Strict Visual Blur Tanpa Kedipan', m2: 'APK Single-DEX Mode Penuh R8', m3: 'Telemetri Pengembang Terkirim', m4: 'TR • EN • AR • KU • DE • ID • MS • ES • FR • IT',
+        galKicker: 'ANTARMUKA ANDROID 16 ASLI',
+        galTitle: 'Dirancang untuk kecepatan, ketenangan, dan kejernihan kaca',
+        galSub: 'Ketuk perangkat di bawah untuk memperbesar tangkapan layar DPI tinggi asli yang diambil langsung dari RAQİB v1.6.0 di Android 16.',
+        shots: [
+          ['Layar Beranda', 'Beranda Glassmorphism yang Tenang', 'Emblem Cinzel RAQİB, pil kalender Hijriah, chip perlindungan instan (Blur, Perisai, Fokus, Khatam, Zakat), dan bilah bawah tetap.'],
+          ['Strict Blur t = 0 ms', 'Perlindungan Visual Web Langsung', 'Foto, thumbnail, avatar, latar belakang CSS, dan media Shadow DOM langsung diburamkan sebelum gambar pertama tampil tanpa kedipan.'],
+          ['Kontrol Blur', 'Panel Blur Visual Presisi', 'Atur intensitas 0–40 px secara halus, tahan untuk mengintip tanpa blur, gaya visual, dan aturan daftar putih/hitam per situs secara instan.'],
+          ['40+ Alat', 'Menu Cepat yang Dapat Disesuaikan', 'Studio Tangkapan Layar, Kartu Kutipan, Terjemahan Dalam Halaman, Tampilan Terpisah, EQ Audio, Mode Baca, PDF, dan alat QR dalam satu panel.'],
+          ['Studio', 'Studio Kartu Kutipan Pas Otomatis', 'Ubah kutipan apa pun menjadi kartu kaligrafi tajam (5 tema, 4:5 / 1:1 / 9:16) dengan penyesuaian ukuran otomatis cerdas yang tidak pernah meluap.'],
+          ['Mode Gelap', 'Sinkronisasi Gelap & Terang Terpadu', 'Menyelaraskan otomatis dengan mode gelap sistem, memadukan permukaan obsidian dengan tipografi tinta kontras yang tajam.']
+        ],
+        featKicker: 'KAPABILITAS LENGKAP',
+        featTitle: 'Setiap alat perlindungan dan belajar dalam satu peramban ultra-ringan',
+        featSub: 'Kesantunan visual, pertahanan iklan & pelacak tingkat jaringan, terjemahan dalam halaman, dan alat produktivitas yang dirancang untuk kecepatan murni.',
+        pillars: [
+          {
+            title: '1. Perlindungan Visual & Moral',
+            items: [
+              ['blur', 'Strict Blur Tanpa Kedipan t = 0 ms', 'CSS awal dokumen dan stylesheet Constructable Shadow DOM memburamkan foto, bingkai gambar, grafik kanvas, thumbnail video, avatar, dan foto latar belakang CSS saat render berlangsung sambil menjaga lencana vektor yang aman (seperti tanda centang terverifikasi) tetap tajam. Tahan gambar apa saja untuk Mengintip Tanpa Blur secara instan.'],
+              ['shield', 'Halal Shield Wajib & Penjelajahan Aman', 'Pemblokiran tingkat jaringan permanen untuk domain eksplisit, perjudian, dan berbahaya. Termasuk penegakan SafeSearch, peringatan phishing Homograf IDN, anti-cryptojacking, dan pemeriksaan unduhan berbahaya.'],
+              ['bolt', 'Perisai Iklan, Pelacak & Gangguan Aho-Corasick', 'Trie biner terkompilasi (muat < 8 ms) memblokir jaringan iklan, pelacak pihak ketiga, pop-up persetujuan cookie, dan bilah ajakan aplikasi sambil otomatis menghapus parameter pelacakan URL.']
+            ]
+          },
+          {
+            title: '2. Kecepatan, Terjemahan & Sesi Bersih',
+            items: [
+              ['translate', 'Mesin Terjemahan DOM Dalam Halaman Asli', 'Menerjemahkan halaman asing langsung di tempat melalui jembatan Kotlin asli — kebal terhadap CSP halaman dan tidak pernah merusak login lewat proxy eksternal. Beralih antara Asli ↔ Terjemahan dalam satu ketukan.'],
+              ['guest', 'Sesi Tamu Bersih', 'Chromium MULTI_PROFILE terisolasi untuk login kedua, keluarga, atau kerja—atau pencarian netral—dengan nol riwayat, nol cache, FLAG_SECURE perangkat keras, serta Strict Blur + Halal Shield yang selalu aktif.'],
+              ['moon', 'Sinkronisasi Polaritas Gelap & Terang Terpadu', 'Mengikuti mode gelap sistem secara otomatis dan menyelaraskan antarmuka peramban, panel, dan situs web secara bersih antara Gelap Obsidian (tinta putih) dan Terang (tinta hitam) tanpa mengganggu filter blur.']
+            ]
+          },
+          {
+            title: '3. Paket Kajian, Baca & Produktivitas',
+            items: [
+              ['search', 'Pencarian Dalam Situs Pro & Pintasan Cepat', 'Pencarian dalam halaman yang toleran terhadap diakritik dengan daftar lompat instan, chip pencarian cepat Omnibox (Google, YouTube, Turath, Tafsir, Hadis, Almaany), pintasan !t / !tf / !h / !a / !yt, serta kalkulator/konverter unit/zona waktu offline.'],
+              ['quote', 'Studio Tangkapan Layar & Kartu Kutipan Pas Otomatis', 'Anotasi tangkapan dengan stabilo garis lurus, kotak sensor, potong, panah, dan catatan—atau desain Kartu Kutipan siap bagikan yang otomatis menyesuaikan teks sepanjang apa pun dengan rapi di dalam bingkai.'],
+              ['book', 'Mode Baca, Tampilan Terpisah, PDF & Alat QR', 'Mode Baca bebas gangguan, Mode Khusus Teks, Tampilan Terpisah 50/50 ganda, Penghapus Elemen, Catatan Offline, Penampil PDF Internal & Simpan sebagai PDF, Ruang Kerja Tab, serta Pemindai & Generator QR bawaan.']
+            ]
+          },
+          {
+            title: '4. Alat Hijriah, Studio Audio & Ergonomi',
+            items: [
+              ['hijri', 'Kalender Hijriah, Khatam, Zakat & Istighfar', 'Agenda Hijriah 100% offline, Pelacak Khatam Al-Qur\'an, Kalkulator Zakat & Konverter Tanggal Hijriah-Masehi, serta pengingat "Astaghfirullah" berbahasa Arab opsional yang tidak mengganggu dengan interval & durasi kustom.'],
+              ['audio', 'Audio Web Tanpa Henti & Studio Media3', 'Pemutaran audio HTML5 & kajian di latar belakang tanpa putus saat berpindah aplikasi atau mengunci layar, dilengkapi kontrol kecepatan putar, Penguat Suara, dan Equalizer WebAudio 5-Band.'],
+              ['sliders', 'Bilah Alat Kustom, Pemilih Galeri & Pembaruan', 'Atur ulang pintasan bawah dan 40+ alat kapan saja dengan aksi cepat tekan-lama. Unggahan media langsung membuka pemilih Galeri & Album asli Android, dan Pengaturan menyediakan tombol Periksa Pembaruan opsional.']
+            ]
+          }
+        ],
+        secKicker: 'VERIFIKASI KRIPTOGRAFI & DISTRIBUSI',
+        secTitle: 'Privasi 100% di Perangkat & Rilis Tertandatangani yang Dapat Diverifikasi',
+        secSub: 'Setiap APK resmi ditandatangani dengan kunci rilis RSA 4096-bit permanen kami dan dapat diverifikasi secara terbuka melalui SHA-256.',
+        dlTitle: 'APK Resmi Tertandatangani (v1.6.0) & Verifikasi',
+        dlLead: 'Unduh langsung dari GitHub Releases dan verifikasi integritasnya dalam hitungan detik terhadap sidik jari kriptografi di bawah ini.',
+        certLabel: 'SERTIFIKAT PENANDATANGANAN PERMANEN SHA-256 (RSA 4096-BIT • v2+v3)',
+        copyBtn: 'Salin', copiedBtn: 'Disalin ✓',
+        secDocBtn: 'Kebijakan Keamanan',
+        obtTitle: 'Pembaruan Android Otomatis melalui Obtainium',
+        obtLead: 'Terima pembaruan resmi RAQİB yang tertandatangani langsung dari GitHub Releases tanpa memerlukan toko aplikasi:',
+        obtS1: 'Buka aplikasi sumber terbuka <strong>Obtainium</strong> di Android → <strong>Add App</strong>.',
+        obtS2: 'Tempel URL repositori: <code>https://github.com/TalibTRB/raqib-browser</code>',
+        obtS3: 'Obtainium melacak rilis tertandatangani terbaru secara otomatis dan memverifikasi kesinambungan kunci RSA.',
+        privTitle: 'Privasi Transparan & Arsitektur Telemetri 0 Byte',
+        priv1: 'Telemetri pengembang 0 Byte: tanpa akun, nol SDK analitik, nol SDK iklan, nol server pengembang.',
+        priv2: 'Kredensial tersimpan dienkripsi secara lokal melalui perangkat keras Android Keystore (AES-256-GCM).',
+        priv3: 'Pencadangan otomatis cloud dinonaktifkan (allowBackup=false); aktivitas penjelajahan Anda tetap sepenuhnya di ponsel Anda.',
+        priv4: 'Fitur opsional yang dipicu pengguna (Terjemahan Dalam Halaman / Teks Terpilih, DoH, Periksa Pembaruan) terhubung langsung ke layanan masing-masing melalui HTTPS tanpa cookie atau ID pengguna.',
+        deskKicker: 'EKSTENSI PERAMBAN DESKTOP • MV3',
+        deskTitle: 'Perlindungan Visual yang Sama Kini di Desktop Anda',
+        deskSub: 'Tetap gunakan peramban desktop favorit Anda dan tambahkan Strict Visual Blur t=0ms, intip Alt+Hover, Perisai Fokus YouTube, dan 401 aturan perlindungan offline dalam satu klik.',
+        deskStoreBadge: 'Tersedia di Microsoft Edge Add-ons Store',
+        deskCardTitle: 'RAQİB — Halal Visual Shield (Edge • Brave • Firefox)',
+        deskCardLead: 'Pengaya Manifest V3 ultra-ringan dengan 152 aturan Halal Shield & SafeSearch, 249 aturan Iklan & Pelacak, pemblokir YouTube Shorts/rekomendasi, dan 5 bahasa bawaan.',
+        deskPt1: 'Instalasi resmi 1-klik & pembaruan otomatis dari Microsoft Edge Add-ons Store.',
+        deskPt2: 'Intip Tanpa Blur instan dengan Alt+Hover atau tekan & tahan, serta tombol cepat Alt+B.',
+        deskPt3: 'Telemetri 0 Byte, nol kode jarak jauh, 100% aturan declarativeNetRequest lokal.',
+        dlExtHeader: 'Ekstensi Peramban Desktop (MV3 • 5 Bahasa • Telemetri 0 Byte)',
+        chgKicker: 'RIWAYAT RILIS',
+        chgTitle: 'Catatan Perubahan Transparan',
+        chgSub: 'Setiap rilis diverifikasi pada perangkat Android 16 asli dan ditandatangani dengan kunci RSA-4096 permanen yang sama persis.',
+        changelog: [
+          {
+            ver: 'v1.6.0',
+            date: '2 Des 2026 • Terbaru',
+            latest: true,
+            items: [
+              'Ekspansi 10 bahasa lengkap (TR, EN, AR, KU, DE, ID, MS, ES, FR, IT) dengan penyempurnaan bahasa Jerman & multibahasa di seluruh antarmuka.',
+              'Menu Peramban 5 kolom yang ringkas dengan laci kategori (Semua / Umum / Alat / Media / Islami) untuk akses lebih cepat.',
+              'Dock Media Mengambang Kontekstual yang muncul otomatis saat video atau audio diputar atau terdeteksi dengan laci kontrol lengkap (Kecepatan, Bisu, Putar Latar Belakang, Fokus Hanya Audio, Penguat Suara, EQ 5-Band, Loop A-B, Timer Tidur, dan Unduh).',
+              'Perbaikan pop-up satu ekosistem & unduhan (termasuk kontrol Family Link → YouTube) serta cookie sesi persisten (X.com & OAuth) dengan pembersihan terpisah untuk Riwayat / Cache / Cookie.'
+            ]
+          },
+          {
+            ver: 'v1.5.0',
+            date: '27 Nov 2026',
+            latest: false,
+            items: [
+              'Inti Kecepatan Cahaya (Fase 1): Mengaktifkan AGP Startup & Baseline Profiles, pengindeksan iklan/pelacak Binary Trie v6 O(1), mesin WeakMap CSSOM + FastDOM 2-fase untuk Visual Blur & Mode Gelap Universal, perpindahan tab MRU hangat tanpa kedipan, serta gestur UI berakselerasi GPU.',
+              'Memperbaiki penguncian gulir touch-action pada carousel bertingkat di atas gambar produk dan menyelesaikan bug fokus sentuh IME WebView agar papan ketik terbuka andal di kolom pencarian bahkan setelah teks dihapus.',
+              'Menambahkan "Buka di tab latar belakang" (serta pintasan Salin & Bagikan tautan) ke menu tekan-lama tautan di seluruh bahasa bawaan.'
+            ]
+          },
+          {
+            ver: 'v1.4.2',
+            date: '27 Nov 2026',
+            latest: false,
+            items: [
+              'Mengalihkan Mode Gelap YouTube ke jalur gelap asli yang cepat tanpa kedipan overlay gelap, pemutaran video lebih cepat, dan transisi Berikutnya manual satu ketukan sambil menjaga pemblokiran iklan, kunci pasca-selesai, dan blur tetap aktif 100%.',
+              'Menambahkan tombol Mode Gelap / Terang 1-ketuk khusus ikon di bagian atas Menu Peramban yang menjaga antarmuka peramban, bilah sistem, semua tab, Tampilan Terpisah, Pratinjau Tautan, dan situs web tetap sinkron dengan mulus.',
+              'Menghilangkan kedipan daftar saran Omnibox saat mengetik sehingga saran pencarian Google diperbarui rapi di tempat huruf demi huruf.'
+            ]
+          },
+          {
+            ver: 'v1.4.1',
+            date: '27 Nov 2026',
+            latest: false,
+            items: [
+              'Meningkatkan perenderan situs web Gelap & Terang dengan perlindungan kontras penuh di seluruh tombol, tab, pil, gradien, dan situs SPA dinamis.',
+              'Mengaktifkan pemutaran jernih 1-ketuk pada kartu video YouTube yang sengaja diketuk sambil tetap memburamkan iklan, pratinjau, putar otomatis, dan opsi blur video ketat.',
+              'Menambahkan pelengkapan otomatis pencarian Google khusus teks yang cepat di tab normal (selalu nonaktif di Sesi Tamu Bersih, dapat diatur di Pengaturan) dan menyederhanakan peluncuran awal menjadi 2 layar.'
+            ]
+          },
+          {
+            ver: 'v1.4.0',
+            date: '27 Nov 2026',
+            latest: false,
+            items: [
+              'Penguatan platform Gelombang 2 mendalam di seluruh Kunci Aplikasi, Brankas Kata Sandi, verifikasi pratinjau QR, isolasi Sesi Tamu Bersih, dan perisai privasi menyeluruh.',
+              'Peningkatan kelancaran & performa besar-besaran: perenderan UI lebih cepat, penyimpanan Room v3 terindeks, jejak memori tab/artikel lebih ringan, serta perlindungan YouTube & iklan/pelacak yang lebih kuat.',
+              'Menyempurnakan sambutan multibahasa dan penyajian er-Rakîb (الرَّقِيب), serta memperluas Izin Situs, alat Hijriah terlokalisasi, dan konfirmasi keamanan.'
+            ]
+          },
+          {
+            ver: 'v1.3.0',
+            date: '26 Nov 2026',
+            latest: false,
+            items: [
+              'Penguatan keamanan komprehensif di seluruh penguraian URL, isolasi jembatan, perlindungan kunci PIN, dan verifikasi checksum rilis.',
+              'Meningkatkan blur visual terhadap manipulasi, menjaga video putar otomatis tetap buram, dan menambahkan tombol ketat baru "Tetap Buramkan Video yang Diputar".',
+              'Mengurangi penggunaan memori pemblokir iklan serta meningkatkan pemblokiran pop-up, penanganan unduhan, dan efisiensi baterai latar belakang.'
+            ]
+          },
+          {
+            ver: 'v1.2.0',
+            date: '26 Nov 2026',
+            latest: false,
+            items: [
+              'Memperkuat pemblokiran iklan YouTube, perlindungan pemutaran pasca-video, dan konsistensi Wi-Fi/seluler.',
+              'Membangun ulang Simpan halaman penuh sebagai PDF untuk artikel panjang serta menyempurnakan kontrol kecepatan dan suara pembaca audio.',
+              'Menyederhanakan pencarian menu, memperbarui pintasan layar beranda dengan ikon kaca 3D, dan menonaktifkan tombol gulir cepat secara bawaan.'
+            ]
+          },
+          {
+            ver: 'v1.1.6',
+            date: '26 Nov 2026',
+            latest: false,
+            items: [
+              'Menambahkan peringatan pembaruan otomatis opsional di dalam aplikasi saat rilis baru tersedia (dapat diatur di Pengaturan).',
+              'Meningkatkan terjemahan dalam halaman dan teks terpilih dengan mode baca dwibahasa dan dukungan AI/DeepL terenkripsi opsional.',
+              'Menambahkan Panduan Pengaturan API bawaan, penemuan model aktif langsung, pemecahan masalah galat, dan pemberitahuan akurasi yang jelas.',
+              'Stabilitas umum dan penyempurnaan antarmuka di seluruh bahasa.'
+            ]
+          },
+          {
+            ver: 'v1.1.2',
+            date: '26 Nov 2026',
+            latest: false,
+            items: [
+              'Meningkatkan kompatibilitas Masuk dengan Google dan login 2FA di berbagai aplikasi web.',
+              'Memperbaiki visibilitas folder Unduhan publik untuk PDF dan berkas yang disimpan.',
+              'Menambahkan zoom, geser halaman, dan penggeser halaman cepat ke penampil PDF bawaan.'
+            ]
+          },
+          {
+            ver: 'v1.1.1',
+            date: '26 Nov 2026',
+            latest: false,
+            items: [
+              'Meningkatkan pemasangan pembaruan APK dalam aplikasi dan notifikasi unduhan yang dapat diketuk.',
+              'Optimalisasi luas untuk performa, memori, dan efisiensi baterai.'
+            ]
+          },
+          {
+            ver: 'v1.1.0',
+            date: '26 Nov 2026',
+            latest: false,
+            items: [
+              'Terjemahan teks terpilih dalam halaman, Mode Baca yang ditingkatkan dengan RTL otomatis, dan pembacaan audio.',
+              'Memperbarui Brankas Kata Sandi, alat penyorot PDF, dan pengelolaan daftar unduhan non-destruktif.'
+            ]
+          },
+          {
+            ver: 'v1.0.0',
+            date: '25 Nov 2026 • Stabil Awal',
+            latest: false,
+            items: [
+              'Rilis Android tertandatangani pertama, audio latar belakang tanpa henti, dan ekstensi peramban desktop resmi.'
+            ]
+          }
+        ],
+        faqKicker: 'PERTANYAAN YANG SERING DIAJUKAN',
+        faqTitle: 'Kepercayaan, Verifikasi & Penggunaan Harian',
+        faqSub: 'Jawaban jelas tentang batas privasi, verifikasi kriptografi, Strict Blur, dan pengaturan desktop.',
+        faqs: [
+          ['Apa arti "Telemetri Pengembang 0 Byte"? Bagaimana cara kerja terjemahan?', 'RAQİB mengirim nol riwayat penjelajahan, ID perangkat, atau analitik ke server pengembang mana pun. Hanya saat Anda mengetuk Terjemahkan secara eksplisit, teks yang terlihat/dipilih dikirim melalui HTTPS ke titik akhir terjemahan tanpa cookie atau akun.'],
+          ['Bagaimana cara melihat gambar yang aman jika Strict Blur menyembunyikannya?', 'Tekan dan tahan gambar yang buram untuk mengintip dengan jelas (Intip Tanpa Blur); lepaskan dan gambar akan kembali buram seketika. Anda juga dapat memasukkan situs tepercaya ke daftar putih dalam satu ketukan dari panel Blur.'],
+          ['Apakah memperbarui ke versi lebih baru akan menghapus marka buku atau kata sandi saya?', 'Tidak. Semua rilis resmi menggunakan sertifikat penandatanganan RSA 4096-bit permanen yang sama (SHA-256: F7:0D:88...), sehingga Anda dapat langsung memasang di atas versi lama tanpa mencopot pemasangan atau kehilangan data.'],
+          ['Mengapa ukuran APK hanya 5.13 MB, dan bagaimana cara memverifikasi integritasnya?', 'RAQİB memanfaatkan WebView Chromium bawaan Android dan optimalisasi R8 Single-DEX tanpa beban SDK iklan atau analitik. Anda dapat memverifikasi SHA-256 APK maupun sertifikat penandatanganan di atas.'],
+          ['Bagaimana cara memasang ekstensi desktop di Edge, Brave, atau Firefox?', 'Di Microsoft Edge, cukup klik "Tambahkan ke Microsoft Edge" di atas untuk instalasi 1-klik dari toko resmi. Paket ZIP tertandatangani/unpacked untuk Brave dan Firefox juga tersedia di GitHub Releases.'],
+          ['Apakah menghapus entri dari daftar Unduhan RAQİB akan menghapus berkas dari ponsel saya?', 'Tidak pernah. Mulai versi v1.1.0, menghapus unduhan yang selesai hanya membersihkan entri riwayat di dalam aplikasi sambil tetap menjaga berkas unduhan Anda dengan aman di penyimpanan ponsel.']
+        ]
+      },
+      ms: {
+        dir: 'ltr',
+        docTitle: 'RAQİB — Pelayar Visual Halal untuk Android (v1.6.0)',
+        navGallery: 'Antara Muka', navFeatures: 'Ciri-ciri', navDesktop: 'Desktop', navPrivacy: 'Privasi', navFaq: 'Soalan Lazim', navDownload: 'Muat Turun',
+        heroBadge: 'v1.6.0 • APK Ditandatangani 5.13 MB • Android 8.0–16 • 0 Bait Telemetri',
+        heroTitle: 'Layari dengan matlamat. Pelihara pandangan anda.',
+        heroSub: 'RAQİB (الرقيب) ialah pelayar perlindungan visual yang mengutamakan privasi dan bebas gangguan (APK Android 5.13 MB) serta ekosistem sambungan desktop dengan Kabur Visual Ketat t=0ms serta-merta, Perisai Halal dan AdBlock.',
+        ctaDownload: 'Muat Turun APK Ditandatangani (v1.6.0)',
+        ctaEdgeStore: 'Tambah ke Microsoft Edge (Langsung)',
+        ctaEdgeStoreShort: 'Microsoft Edge Store (Langsung)',
+        ctaReleases: 'Keluaran GitHub & SHA-256',
+        ctaPrivacy: 'Dasar Privasi',
+        heroMeta: 'Ditandatangani RSA 4096-bit kekal • Tiada akaun diperlukan • 0 Bait telemetri pembangun • 10 Bahasa Terbina',
+        m1: 'Kabur Visual Ketat Sifar-Kilat', m2: 'APK Mod Penuh R8 DEX-Tunggal', m3: 'Telemetri Pembangun Dihantar', m4: 'TR • EN • AR • KU • DE • ID • MS • ES • FR • IT',
+        galKicker: 'ANTARA MUKA ANDROID 16 SEBENAR',
+        galTitle: 'Direka untuk kelajuan, ketenangan dan kejernihan kaca',
+        galSub: 'Ketik mana-mana peranti di bawah untuk mengezum tangkapan skrin DPI tinggi sebenar yang dirakam terus daripada RAQİB v1.6.0 pada Android 16.',
+        shots: [
+          ['Skrin Utama', 'Laman Utama Glassmorphism Tenang', 'Lambang Cinzel RAQİB, pil kalendar Hijrah, cip perlindungan segera (Kabur, Perisai, Fokus, Khatam, Zakat) dan bar bawah tetap.'],
+          ['Kabur Ketat t = 0 ms', 'Perlindungan Visual Web Langsung', 'Foto, lakaran kecil, avatar, latar belakang CSS dan media Shadow DOM dikaburkan sebelum paparan pertama dengan sifar kilat.'],
+          ['Kawalan Kabur', 'Panel Kabur Visual Tepat', 'Laraskan keamatan 0–40 px secara terperinci, tahan untuk mengintai nyahkabur, gaya visual serta peraturan senarai putih/senarai hitam mengikut laman dengan serta-merta.'],
+          ['40+ Alat', 'Menu Kuasa Boleh Suai', 'Studio Tangkapan Skrin, Kad Petikan, Terjemahan Dalam Halaman, Paparan Pisah, EQ Audio, Mod Pembaca, PDF dan alat QR dalam satu helaian.'],
+          ['Studio', 'Studio Kad Petikan Suaian Auto', 'Tukarkan sebarang petikan menjadi kad kaligrafi yang tajam (5 tema, 4:5 / 1:1 / 9:16) dengan penskalaan auto pintar yang tidak pernah melimpah.'],
+          ['Mod Gelap', 'Penyegerakan Gelap & Cerah Bersepadu', 'Menyelaras secara automatik dengan mod gelap sistem, menggandingkan permukaan obsidian dengan tipografi dakwat negatif yang jelas.']
+        ],
+        featKicker: 'KEUPAYAAN LENGKAP',
+        featTitle: 'Setiap alat perlindungan dan pembelajaran dalam satu pelayar ultra-ringan',
+        featSub: 'Kesopanan visual, pertahanan iklan & penjejak lapisan rangkaian, terjemahan dalam halaman dan alat produktiviti yang direka untuk kelajuan tulen.',
+        pillars: [
+          {
+            title: '1. Perlindungan Visual & Moral',
+            items: [
+              ['blur', 'Kabur Ketat Sifar-Kilat t = 0 ms', 'CSS permulaan dokumen dan helaian gaya Shadow DOM boleh bina mengaburkan foto, bingkai gambar, grafik kanvas, lakaran kecil video, avatar dan foto latar belakang CSS semasa pemaparan sambil mengekalkan lencana vektor tidak berbahaya (seperti tanda semak disahkan) dalam keadaan jelas. Tahan mana-mana imej untuk Intai-untuk-Nyahkabur serta-merta.'],
+              ['shield', 'Perisai Halal Wajib & Pelayaran Selamat', 'Penyekatan lapisan rangkaian kekal untuk domain lucah, perjudian dan berniat jahat. Merangkumi penguatkuasaan SafeSearch, amaran pancingan data Homograf IDN, anti-perlombongan kripto dan semakan muat turun berbahaya.'],
+              ['bolt', 'Perisai Iklan, Penjejak & Gangguan Aho-Corasick', 'Trie binari terkompil (muatan < 8 ms) menyekat rangkaian iklan, penjejak pihak ketiga, pop-up persetujuan kuki dan bar desakan aplikasi sambil menanggalkan parameter penjejakan URL secara automatik.']
+            ]
+          },
+          {
+            title: '2. Kelajuan, Terjemahan & Sesi Bersih',
+            items: [
+              ['translate', 'Enjin Terjemahan DOM Dalam Halaman Asli', 'Menterjemah halaman asing secara langsung di tempatnya melalui jambatan Kotlin asli — kalis terhadap CSP halaman dan tidak pernah merosakkan log masuk melalui proksi luaran. Tukar antara Asal ↔ Diterjemah dengan satu ketikan.'],
+              ['guest', 'Sesi Tetamu Bersih', 'MULTI_PROFILE Chromium terasing untuk log masuk ke-2, keluarga atau kerja — atau carian bebas berat sebelah — dengan sifar sejarah, sifar cache, FLAG_SECURE perkakasan serta Kabur Ketat + Perisai Halal yang sentiasa aktif.'],
+              ['moon', 'Penyegerakan Polariti Gelap & Cerah Bersepadu', 'Mengikuti mod gelap sistem secara automatik serta menyelaraskan antara muka pelayar, helaian dan laman web dengan kemas antara Gelap Obsidian (dakwat putih) dan Cerah (dakwat hitam) tanpa mengganggu penapis kabur.']
+            ]
+          },
+          {
+            title: '3. Suite Ilmuwan, Bacaan & Produktiviti',
+            items: [
+              ['search', 'Carian Dalam Laman Pro & Pintasan Pantas (Bangs)', 'Carian dalam halaman yang bertoleransi terhadap baris diakritik dengan senarai lompatan segera, cip carian pantas Omnibox (Google, YouTube, Turath, Tafsir, Hadith, Almaany), pintasan !t / !tf / !h / !a / !yt serta penyelesai kalkulator/unit/zon masa luar talian.'],
+              ['quote', 'Studio Tangkapan Skrin & Kad Petikan Suaian Auto', 'Anotasikan tangkapan dengan penyerlah jalur lurus, kotak tapisan, pangkas, anak panah dan nota — atau reka Kad Petikan boleh kongsi yang melaraskan teks pelbagai panjang secara automatik dengan kemas di dalam bingkai.'],
+              ['book', 'Mod Pembaca, Paparan Pisah, Alat PDF & QR', 'Mod Pembaca bebas serabut, Mod Teks Sahaja, Paparan Pisah 50/50 Berganda, Pembuang Elemen, Nota Luar Talian, Pemapar PDF Dalaman & Simpan sebagai PDF, Ruang Kerja Tab, serta Pengimbas & Penjana QR terbina.']
+            ]
+          },
+          {
+            title: '4. Alat Hijrah, Studio Audio & Ergonomik',
+            items: [
+              ['hijri', 'Kalendar Hijrah, Khatam, Zakat & Istighfar', 'Agenda Hijrah 100% luar talian, Penjejak Khatam al-Qur\'an, Penukar Zakat & Tarikh Hijrah-Masihi, serta peringatan bahasa Arab "Astaghfirullah" tidak mengganggu secara pilihan dengan selang & tempoh tersuai.'],
+              ['audio', 'Audio Web & Studio Media3 Tanpa Gangguan', 'Main balik audio HTML5 dan syarahan di latar belakang dengan lancar semasa menukar aplikasi atau mengunci skrin, digandingkan dengan kawalan kelajuan main balik, Penggalak Suara dan EQ WebAudio 5-Jalur.'],
+              ['sliders', 'Bar Alat Tersuai, Pemilih Galeri & Kemas Kini', 'Susun semula pintasan bawah dan 40+ alat pada bila-bila masa dengan tindakan kuasa tekan lama. Muat naik media membuka pemilih Galeri & Album asli Android secara terus, dan Tetapan menyertakan butang Semak Kemas Kini secara pilihan.']
+            ]
+          }
+        ],
+        secKicker: 'PENGESAHAN KRIPTOGRAFI & PENGEDARAN',
+        secTitle: 'Privasi Pada Peranti 100% & Keluaran Ditandatangani Boleh Disahkan',
+        secSub: 'Setiap APK rasmi ditandatangani dengan kunci keluaran RSA 4096-bit kekal kami dan boleh disahkan secara terbuka melalui SHA-256.',
+        dlTitle: 'APK Rasmi Ditandatangani (v1.6.0) & Pengesahan',
+        dlLead: 'Muat turun terus daripada GitHub Releases dan sahkan integriti dalam beberapa saat berpandukan cap jari kriptografi di bawah.',
+        certLabel: 'SIJIL TANDATANGAN KEKAL SHA-256 (RSA 4096-BIT • v2+v3)',
+        copyBtn: 'Salin', copiedBtn: 'Disalin ✓',
+        secDocBtn: 'Dasar Keselamatan',
+        obtTitle: 'Kemas Kini Android Automatik melalui Obtainium',
+        obtLead: 'Terima kemas kini rasmi RAQİB yang ditandatangani terus daripada GitHub Releases tanpa memerlukan gedung aplikasi:',
+        obtS1: 'Buka aplikasi sumber terbuka <strong>Obtainium</strong> pada Android → <strong>Add App</strong>.',
+        obtS2: 'Tampalkan URL repositori: <code>https://github.com/TalibTRB/raqib-browser</code>',
+        obtS3: 'Obtainium menjejaki keluaran baharu yang ditandatangani secara automatik dan mengesahkan kesinambungan kunci RSA.',
+        privTitle: 'Seni Bina Privasi Telus & 0 Bait Telemetri',
+        priv1: '0 Bait telemetri pembangun: tiada akaun, sifar SDK analitik, sifar SDK iklan, sifar pelayan pembangun.',
+        priv2: 'Kelayakan yang disimpan disulitkan secara setempat melalui perkakasan Android Keystore (AES-256-GCM).',
+        priv3: 'Sandaran auto awan dinyahdayakan (allowBackup=false); pelayaran anda kekal sepenuhnya dalam telefon anda.',
+        priv4: 'Ciri pilihan yang dicetuskan pengguna (Terjemahan Dalam Halaman / Teks Terpilih, DoH, Semakan Kemas Kini) bersambung terus ke perkhidmatan masing-masing melalui HTTPS tanpa kuki atau ID pengguna.',
+        deskKicker: 'SAMBUNGAN PELAYAR DESKTOP • MV3',
+        deskTitle: 'Perlindungan Visual yang Sama Kini pada Desktop Anda',
+        deskSub: 'Kekalkan pelayar desktop kegemaran anda dan tambah Kabur Visual Ketat t=0ms, intai Alt+Hover, Perisai Fokus YouTube serta 401 peraturan perlindungan luar talian dengan satu klik.',
+        deskStoreBadge: 'Tersedia di Microsoft Edge Add-ons Store',
+        deskCardTitle: 'RAQİB — Perisai Visual Halal (Edge • Brave • Firefox)',
+        deskCardLead: 'Alat tambah Manifest V3 ultra-ringan dengan 152 peraturan Perisai Halal & SafeSearch, 249 peraturan Iklan & Penjejak, penyekat YouTube Shorts/cadangan serta 5 bahasa terbina.',
+        deskPt1: 'Pemasangan rasmi 1-klik & kemas kini automatik daripada Microsoft Edge Add-ons Store.',
+        deskPt2: 'Intai-untuk-Nyahkabur serta-merta dengan Alt+Hover atau tekan & tahan, serta togol pantas Alt+B.',
+        deskPt3: '0 Bait telemetri, sifar kod jarak jauh, 100% peraturan declarativeNetRequest setempat.',
+        dlExtHeader: 'Sambungan Pelayar Desktop (MV3 • 5 Bahasa • 0 Bait Telemetri)',
+        chgKicker: 'SEJARAH KELUARAN',
+        chgTitle: 'Log Perubahan Telus',
+        chgSub: 'Setiap keluaran disahkan pada peranti Android 16 sebenar dan ditandatangani dengan kunci RSA-4096 kekal yang sama.',
+        changelog: [
+          {
+            ver: 'v1.6.0',
+            date: '2 Dis 2026 • Terkini',
+            latest: true,
+            items: [
+              'Sokongan 10 bahasa terbina (TR, EN, AR, KU, DE, ID, MS, ES, FR, IT) bersama penambahbaikan bahasa Jerman & berbilang bahasa secara menyeluruh.',
+              'Menu Pelayar 5 lajur yang padat dengan laci kategori (Semua / Umum / Alat / Media / Islami) untuk akses yang lebih pantas.',
+              'Dok Media Terapung Kontekstual dengan laci penuh (Kelajuan, Senyap, Main Latar Belakang, Fokus Audio Sahaja, Penggalak Suara, EQ 5-Jalur, Gelung A-B, Pemasa Tidur dan Muat Turun).',
+              'Pengendalian pop-up satu ekosistem & muat turun yang diperkemas (termasuk Family Link → tetapan YouTube) serta kuki sesi berterusan (X.com & OAuth) dengan pembersihan Sejarah / Cache / Kuki secara berasingan.'
+            ]
+          },
+          {
+            ver: 'v1.5.0',
+            date: '27 Nov 2026',
+            latest: false,
+            items: [
+              'Teras Kelajuan Cahaya (Fasa 1): Mengaktifkan AGP Startup & Baseline Profiles, pengindeksan iklan/penjejak Binary Trie v6 O(1), enjin Kabur Visual & Mod Gelap Sejagat WeakMap CSSOM + FastDOM 2-fasa, pertukaran tab MRU suam sifar-kilat serta gerak isyarat UI berpecutan GPU.',
+              'Membaiki kunci skrol touch-action karusel bersarang pada imej produk (cth. jalur produk bawah Hepsiburada) dan menyelesaikan pepijat IME fokus sentuh WebView supaya papan kekunci terbuka dengan stabil pada medan carian Hepsiburada, Trendyol dan Google walaupun selepas mengosongkan teks.',
+              'Menambah "Buka dalam tab latar belakang" (berserta pintasan Salin & Kongsi pautan) pada menu tekan lama pautan merentasi semua 5 bahasa terbina.'
+            ]
+          },
+          {
+            ver: 'v1.4.2',
+            date: '27 Nov 2026',
+            latest: false,
+            items: [
+              'Menukar Mod Gelap YouTube kepada laluan gelap aslinya yang pantas dengan sifar kilat lapisan gelap, permulaan video lebih laju dan peralihan Seterusnya manual satu ketikan serta-merta sambil mengekalkan penyekatan iklan, kunci selepas tamat dan kabur aktif 100%.',
+              'Menambah togol Mod Gelap / Cerah 1-ketikan berikon sahaja di bahagian atas Menu Pelayar yang memastikan antara muka pelayar, bar sistem, semua tab, Paparan Pisah, Pratonton Pautan dan laman web disegerakkan dengan lancar.',
+              'Menghapuskan kerlipan senarai cadangan Omnibox semasa menaip supaya cadangan carian Google dikemas kini dengan bersih di tempatnya huruf demi huruf.'
+            ]
+          },
+          {
+            ver: 'v1.4.1',
+            date: '27 Nov 2026',
+            latest: false,
+            items: [
+              'Menaik taraf pemaparan laman web Gelap & Cerah dengan perlindungan kontras penuh merentasi butang, tab, pil, gradien dan laman SPA dinamik.',
+              'Membolehkan main balik jelas 1-ketikan pada kad video YouTube yang diketik secara sengaja sambil mengekalkan iklan, pratonton, main auto dan togol kabur video ketat tetap dikaburkan.',
+              'Menambah autolengkap carian Google teks sahaja yang pantas dalam tab biasa (sentiasa dimatikan dalam Sesi Tetamu Bersih, boleh ditogol dalam Tetapan) dan meringkaskan pelancaran pertama kepada 2 skrin.'
+            ]
+          },
+          {
+            ver: 'v1.4.0',
+            date: '27 Nov 2026',
+            latest: false,
+            items: [
+              'Pengukuhan platform Gelombang 2 mendalam merentasi Kunci Aplikasi, Peti Kata Laluan, pengesahan pratonton QR, pengasingan Sesi Tetamu Bersih dan perisai privasi permukaan penuh.',
+              'Naik taraf kelancaran & prestasi utama: pemaparan UI lebih pantas, storan Room v3 berindeks, jejak memori tab/artikel lebih ringan serta perlindungan YouTube dan iklan/penjejak lebih kukuh.',
+              'Memperhalusi ucapan alu-aluan 5 bahasa dan persembahan er-Rakîb (الرَّقِيب), serta memperluas Kebenaran Laman, alat Hijrah setempat dan pengesahan keselamatan.'
+            ]
+          },
+          {
+            ver: 'v1.3.0',
+            date: '26 Nov 2026',
+            latest: false,
+            items: [
+              'Pengukuhan keselamatan menyeluruh merentasi penghuraian URL, pengasingan jambatan, perlindungan kunci PIN dan pengesahan hasil tambah semak keluaran.',
+              'Menaik taraf kabur visual terhadap pengubahsuaian, mengekalkan video main auto dalam keadaan kabur dan menambah togol ketat baharu "Kekalkan Video Sedang Dimainkan Dikaburkan".',
+              'Mengurangkan penggunaan memori penyekat iklan serta menambah baik penyekatan pop-up, pengendalian muat turun dan kecekapan bateri latar belakang.'
+            ]
+          },
+          {
+            ver: 'v1.2.0',
+            date: '26 Nov 2026',
+            latest: false,
+            items: [
+              'Memperkukuh penyekatan iklan YouTube, perlindungan main balik selepas video dan kestabilan Wi-Fi/data mudah alih.',
+              'Membina semula Simpan sebagai PDF halaman penuh untuk artikel panjang serta memperhalusi kelajuan pembaca audio dan kawalan suara.',
+              'Mempermudah carian menu, menaik taraf pintasan skrin utama dengan ikon kaca 3D dan menetapkan butang skrol pantas sebagai mati secara lalai.'
+            ]
+          },
+          {
+            ver: 'v1.1.6',
+            date: '26 Nov 2026',
+            latest: false,
+            items: [
+              'Menambah makluman kemas kini dalam aplikasi automatik secara pilihan apabila keluaran baharu tersedia (boleh ditogol dalam Tetapan).',
+              'Menaik taraf terjemahan dalam halaman dan teks terpilih dengan mod bacaan dwibahasa serta sokongan AI/DeepL disulitkan secara pilihan.',
+              'Menambah Panduan Persediaan API terbina, penemuan model aktif secara langsung, penyelesaian masalah ralat dan notis ketepatan yang jelas.',
+              'Penambahbaikan kestabilan umum dan kemasan antara muka merentasi semua 5 bahasa.'
+            ]
+          },
+          {
+            ver: 'v1.1.2',
+            date: '26 Nov 2026',
+            latest: false,
+            items: [
+              'Menambah baik keserasian Log Masuk Google dan log masuk 2FA merentasi aplikasi web.',
+              'Membaiki keterlihatan folder Muat Turun awam untuk PDF dan fail yang disimpan.',
+              'Menambah zum, seretan halaman dan penggelangsar halaman pantas pada pemapar PDF terbina.'
+            ]
+          },
+          {
+            ver: 'v1.1.1',
+            date: '26 Nov 2026',
+            latest: false,
+            items: [
+              'Menambah baik pemasangan kemas kini APK dalam aplikasi dan pemberitahuan muat turun boleh diklik.',
+              'Pengoptimuman prestasi, memori dan kecekapan bateri secara menyeluruh.'
+            ]
+          },
+          {
+            ver: 'v1.1.0',
+            date: '26 Nov 2026',
+            latest: false,
+            items: [
+              'Terjemahan teks terpilih dalam halaman, Mod Pembaca dinaik taraf dengan RTL automatik dan bacaan audio.',
+              'Peti Kata Laluan dinaik taraf, alat penyerlahan PDF dan pengurusan senarai muat turun tidak memusnahkan.'
+            ]
+          },
+          {
+            ver: 'v1.0.0',
+            date: '25 Nov 2026 • Stabil Permulaan',
+            latest: false,
+            items: [
+              'Keluaran Android pertama yang ditandatangani, audio latar belakang tanpa gangguan dan sambungan pelayar desktop rasmi.'
+            ]
+          }
+        ],
+        faqKicker: 'SOALAN LAZIM',
+        faqTitle: 'Kepercayaan, Pengesahan & Penggunaan Harian',
+        faqSub: 'Jawapan jelas mengenai sempadan privasi, pengesahan kriptografi, Kabur Ketat dan persediaan desktop.',
+        faqs: [
+          ['Apakah maksud "0 Bait Telemetri Pembangun"? Bagaimanakah terjemahan berfungsi?', 'RAQİB menghantar sifar sejarah pelayaran, ID peranti atau analitik ke mana-mana pelayan pembangun. Hanya apabila anda mengetik Terjemah secara eksplisit barulah teks kelihatan/terpilih dihantar melalui HTTPS ke titik akhir terjemahan tanpa kuki atau akaun.'],
+          ['Bagaimanakah saya melihat imej yang tidak berbahaya jika Kabur Ketat menyembunyikannya?', 'Tekan dan tahan mana-mana imej kabur untuk mengintai dengan jelas (Intai-untuk-Nyahkabur); lepaskan dan ia akan mengaburkan semula serta-merta. Anda juga boleh memasukkan laman dipercayai ke senarai putih dengan satu ketikan daripada panel Kabur.'],
+          ['Adakah mengemas kini ke versi lebih baharu akan memadamkan penanda halaman atau kata laluan saya?', 'Tidak. Semua keluaran rasmi berkongsi sijil tandatangan RSA 4096-bit kekal kami (SHA-256: F7:0D:88...), jadi anda boleh memasang terus di atas versi sedia ada tanpa menyahpasang atau kehilangan data.'],
+          ['Mengapa APK hanya bersaiz 5.13 MB, dan bagaimanakah saya boleh mengesahkan integritinya?', 'RAQİB memanfaatkan WebView Chromium asli Android dan pengoptimuman R8 DEX-Tunggal dengan sifar beban SDK iklan atau analitik. Anda boleh mengesahkan kedua-dua SHA-256 APK dan sijil tandatangan di atas.'],
+          ['Bagaimanakah saya memasang sambungan desktop pada Edge, Brave atau Firefox?', 'Pada Microsoft Edge, hanya klik "Tambah ke Microsoft Edge" di atas untuk pemasangan gedung rasmi 1-klik. Pakej ZIP ditandatangani/tidak dibungkus untuk Brave dan Firefox turut tersedia di GitHub Releases.'],
+          ['Adakah membuang entri daripada senarai Muat Turun RAQİB akan memadamkan fail daripada telefon saya?', 'Tidak sekali-kali. Bermula v1.1.0, membuang muat turun yang telah selesai hanya mengosongkan entri sejarah dalam aplikasi sambil mengekalkan fail muat turun anda dengan selamat dalam storan telefon.']
+        ]
+      },
+      es: {
+        dir: 'ltr',
+        docTitle: 'RAQİB — Navegador visual halal para Android (v1.6.0)',
+        navGallery: 'Interfaz', navFeatures: 'Funciones', navDesktop: 'Escritorio', navPrivacy: 'Privacidad', navFaq: 'Preguntas', navDownload: 'Descargar',
+        heroBadge: 'v1.6.0 • APK firmado de 5.13 MB • Android 8.0–16 • 0 bytes de telemetría',
+        heroTitle: 'Navega con propósito. Protege tu mirada.',
+        heroSub: 'RAQİB (الرقيب) es un navegador con protección visual centrado en la privacidad y libre de distracciones (APK para Android de 5.13 MB) y ecosistema de extensión de escritorio con Desenfoque Visual Estricto instantáneo t=0ms, Escudo Halal y AdBlock.',
+        ctaDownload: 'Descargar APK firmado (v1.6.0)',
+        ctaEdgeStore: 'Añadir a Microsoft Edge (Activo)',
+        ctaEdgeStoreShort: 'Microsoft Edge Store (Activo)',
+        ctaReleases: 'GitHub Releases y SHA-256',
+        ctaPrivacy: 'Política de Privacidad',
+        heroMeta: 'Firma RSA permanente de 4096 bits • Sin cuenta • 0 bytes de telemetría del desarrollador • 10 idiomas integrados',
+        m1: 'Desenfoque Visual Estricto sin destellos', m2: 'APK Single-DEX optimizado con R8', m3: 'Telemetría enviada al desarrollador', m4: 'TR • EN • AR • KU • DE • ID • MS • ES • FR • IT',
+        galKicker: 'INTERFAZ REAL EN ANDROID 16',
+        galTitle: 'Diseñado para la velocidad, la serenidad y la claridad cristalina',
+        galSub: 'Toca cualquier dispositivo a continuación para ampliar capturas reales en alta resolución tomadas directamente desde RAQİB v1.6.0 en Android 16.',
+        shots: [
+          ['Pantalla de inicio', 'Inicio sereno Glassmorphism', 'Emblema Cinzel de RAQİB, píldora del calendario Hégira, chips de protección instantánea (Blur, Escudo, Enfoque, Hatim, Zakat) y barra inferior fija.'],
+          ['Blur Estricto t = 0 ms', 'Protección visual web en vivo', 'Fotos, miniaturas, avatares, fondos CSS y medios en Shadow DOM se desenfocan antes del primer renderizado, sin destello alguno.'],
+          ['Control de Blur', 'Panel de Desenfoque Visual de precisión', 'Ajusta la intensidad de 0 a 40 px, mantén pulsado para ver temporalmente (Peek-to-Unblur), estilos visuales y reglas instantáneas por sitio.'],
+          ['Más de 40 herramientas', 'Menú avanzado personalizable', 'Estudio de capturas, tarjetas de citas, traducción en página, vista dividida, ecualizador de audio, modo lectura, PDF y herramientas QR en un solo panel.'],
+          ['Estudio', 'Estudio de tarjetas de citas autoajustable', 'Convierte cualquier cita en una tarjeta caligráfica nítida (5 temas, 4:5 / 1:1 / 9:16) con ajuste automático inteligente que nunca se desborda.'],
+          ['Modo oscuro', 'Sincronización unificada claro y oscuro', 'Se armoniza automáticamente con el modo oscuro del sistema, combinando superficies obsidiana con tipografía nítida en tinta negativa.']
+        ],
+        featKicker: 'CAPACIDADES COMPLETAS',
+        featTitle: 'Cada herramienta de protección y estudio en un navegador ultraligero',
+        featSub: 'Modestia visual, defensa de red contra anuncios y rastreadores, traducción en página y herramientas de productividad diseñadas para la máxima velocidad.',
+        pillars: [
+          {
+            title: '1. Protección visual y moral',
+            items: [
+              ['blur', 'Blur Estricto sin destellos t = 0 ms', 'Hojas de estilo CSS al inicio del documento y Constructable Shadow DOM desenfocan fotos, marcos, gráficos canvas, miniaturas de vídeo, avatares y fondos CSS al renderizar, manteniendo nítidos los iconos vectoriales inofensivos (como insignias de verificación). Mantén pulsada cualquier imagen para aclararla al instante (Peek-to-Unblur).'],
+              ['shield', 'Escudo Halal obligatorio y navegación segura', 'Bloqueo permanente a nivel de red para dominios explícitos, de apuestas y maliciosos. Incluye SafeSearch obligatorio, alertas de phishing por homógrafos IDN, protección anticriptojacking y verificación de descargas peligrosas.'],
+              ['bolt', 'Escudo Aho-Corasick contra anuncios, rastreadores y molestias', 'El árbol binario compilado (carga < 8 ms) bloquea redes publicitarias, rastreadores de terceros, avisos de cookies y banners de aplicaciones, eliminando automáticamente los parámetros de seguimiento de las URL.']
+            ]
+          },
+          {
+            title: '2. Velocidad, traducción y sesiones limpias',
+            items: [
+              ['translate', 'Motor nativo de traducción DOM en página', 'Traduce páginas extranjeras directamente en su sitio mediante puente nativo Kotlin: inmune a la CSP de la página y sin romper sesiones con proxies externos. Alterna entre Original ↔ Traducido con un toque.'],
+              ['guest', 'Sesión de Invitado Limpia', 'Perfil Chromium MULTI_PROFILE aislado para una segunda cuenta, uso familiar o laboral, o consultas neutrales, con cero historial, cero caché, FLAG_SECURE por hardware y Blur Estricto + Escudo Halal siempre activos.'],
+              ['moon', 'Sincronización unificada de polaridad clara y oscura', 'Sigue automáticamente el modo oscuro del sistema y armoniza la interfaz del navegador, los paneles y los sitios web entre Oscuro Obsidiana (tinta blanca) y Claro (tinta negra) sin alterar los filtros de desenfoque.']
+            ]
+          },
+          {
+            title: '3. Suite de estudio, lectura y productividad',
+            items: [
+              ['search', 'Búsqueda profesional en sitio y accesos rápidos', 'Búsqueda en página tolerante a diacríticos con lista de salto instantáneo, chips de búsqueda rápida en la barra (Google, YouTube, Turath, Tafsir, Hadiz, Almaany), comandos !t / !tf / !h / !a / !yt y calculadora/conversor de unidades y zonas horarias sin conexión.'],
+              ['quote', 'Estudio de capturas y tarjetas de citas autoajustables', 'Anota capturas con resaltador recto, recuadros de censura, recorte, flechas y notas, o diseña tarjetas de citas para compartir que ajustan texto de cualquier longitud limpiamente dentro del marco.'],
+              ['book', 'Modo Lectura, Vista Dividida, PDF y herramientas QR', 'Modo Lectura sin distracciones, Modo Solo Texto, Vista Dividida doble 50/50, Eliminador de Elementos, Notas sin conexión, Visor de PDF integrado y Guardar como PDF, Espacios de pestañas y Escáner/Generador QR integrado.']
+            ]
+          },
+          {
+            title: '4. Herramientas Hégira, estudio de audio y ergonomía',
+            items: [
+              ['hijri', 'Calendario Hégira, Hatim, Zakat e Istighfar', 'Agenda Hégira 100 % sin conexión, seguidor de Hatim del Corán, calculadora de Zakat y conversor de fechas Hégira-Gregoriano, además de un recordatorio opcional y discreto de «Astaghfirullah» en árabe con intervalo y duración configurables.'],
+              ['audio', 'Audio web ininterrumpido y estudio Media3', 'Reproducción fluida en segundo plano de audio HTML5 y conferencias al cambiar de aplicación o bloquear la pantalla, junto con controles de velocidad, Realce de Voz y ecualizador WebAudio de 5 bandas.'],
+              ['sliders', 'Barra personalizable, selector de galería y actualizaciones', 'Reordena los accesos directos inferiores y más de 40 herramientas en cualquier momento con pulsación prolongada. Las subidas abren directamente el selector nativo de Galería y Álbumes de Android, y Ajustes incluye un botón opcional para comprobar actualizaciones.']
+            ]
+          }
+        ],
+        secKicker: 'VERIFICACIÓN CRIPTOGRÁFICA Y DISTRIBUCIÓN',
+        secTitle: 'Privacidad 100 % en el dispositivo y versiones firmadas verificables',
+        secSub: 'Cada APK oficial se firma con nuestra clave de lanzamiento RSA permanente de 4096 bits y puede verificarse abiertamente mediante SHA-256.',
+        dlTitle: 'APK oficial firmado (v1.6.0) y verificación',
+        dlLead: 'Descárgalo directamente desde GitHub Releases y verifica la integridad en segundos frente a las huellas criptográficas siguientes.',
+        certLabel: 'SHA-256 DEL CERTIFICADO DE FIRMA PERMANENTE (RSA 4096-BIT • v2+v3)',
+        copyBtn: 'Copiar', copiedBtn: 'Copiado ✓',
+        secDocBtn: 'Política de Seguridad',
+        obtTitle: 'Actualizaciones automáticas en Android mediante Obtainium',
+        obtLead: 'Recibe actualizaciones oficiales firmadas de RAQİB directamente desde GitHub Releases sin necesidad de tienda de aplicaciones:',
+        obtS1: 'Abre la aplicación de código abierto <strong>Obtainium</strong> en Android → <strong>Añadir app</strong>.',
+        obtS2: 'Pega la URL del repositorio: <code>https://github.com/TalibTRB/raqib-browser</code>',
+        obtS3: 'Obtainium detecta automáticamente las nuevas versiones firmadas y verifica la continuidad de la clave RSA.',
+        privTitle: 'Privacidad transparente y arquitectura con 0 bytes de telemetría',
+        priv1: '0 bytes de telemetría para el desarrollador: sin cuentas, cero SDK de analítica, cero SDK de anuncios y cero servidores del desarrollador.',
+        priv2: 'Las credenciales guardadas se cifran localmente mediante hardware con Android Keystore (AES-256-GCM).',
+        priv3: 'La copia de seguridad automática en la nube está desactivada (allowBackup=false); tu navegación permanece estrictamente en tu teléfono.',
+        priv4: 'Las funciones opcionales iniciadas por el usuario (traducción de página o texto, DoH, comprobación de actualizaciones) se conectan directamente con su respectivo servicio por HTTPS sin cookies ni identificadores de usuario.',
+        deskKicker: 'EXTENSIÓN PARA NAVEGADORES DE ESCRITORIO • MV3',
+        deskTitle: 'La misma protección visual ahora en tu ordenador',
+        deskSub: 'Conserva tu navegador de escritorio favorito y añade Desenfoque Visual Estricto t=0ms, vista rápida con Alt+Hover, Escudo de Enfoque para YouTube y 401 reglas de protección sin conexión en un clic.',
+        deskStoreBadge: 'Disponible en Microsoft Edge Add-ons Store',
+        deskCardTitle: 'RAQİB — Halal Visual Shield (Edge • Brave • Firefox)',
+        deskCardLead: 'Extensión ultraligera Manifest V3 con 152 reglas de Escudo Halal y SafeSearch, 249 reglas contra anuncios y rastreadores, bloqueador de YouTube Shorts/recomendaciones y 5 idiomas integrados.',
+        deskPt1: 'Instalación oficial en 1 clic y actualizaciones automáticas desde Microsoft Edge Add-ons Store.',
+        deskPt2: 'Vista rápida al instante (Peek-to-Unblur) con Alt+Hover o pulsación prolongada, además de atajo rápido Alt+B.',
+        deskPt3: '0 bytes de telemetría, cero código remoto y reglas declarativeNetRequest 100 % locales.',
+        dlExtHeader: 'Extensiones de navegador de escritorio (MV3 • 5 idiomas • 0 bytes de telemetría)',
+        chgKicker: 'HISTORIAL DE VERSIONES',
+        chgTitle: 'Registro de cambios transparente',
+        chgSub: 'Cada lanzamiento se verifica en dispositivos reales con Android 16 y se firma exactamente con la misma clave permanente RSA-4096.',
+        changelog: [
+          {
+            ver: 'v1.6.0',
+            date: '2 dic 2026 • Última',
+            latest: true,
+            items: [
+              '10 idiomas integrados (TR, EN, AR, KU, DE, ID, MS, ES, FR, IT) con traducciones nativas y amplio pulido lingüístico en alemán y todos los idiomas compatibles.',
+              'Nuevo panel de Menú categorizado y compacto de 5 columnas para acceder más rápido a todas las herramientas de privacidad, estudio y navegación.',
+              'Nuevo Dock Multimedia Flotante Contextual con panel completo de controles para reproducción en segundo plano, velocidad, Realce de Voz y EQ.',
+              'Mejoras de compatibilidad con enlaces de Family Link y diálogos emergentes de descarga, persistencia de cookies en X.com y borrado selectivo en 3 vías de Historial, Caché y Cookies.'
+            ]
+          },
+          {
+            ver: 'v1.5.0',
+            date: '27 nov 2026',
+            latest: false,
+            items: [
+              'Núcleo Light-Speed (Fase 1): activación de AGP Startup y Baseline Profiles, indexación de anuncios y rastreadores O(1) con Binary Trie v6, motores de Desenfoque Visual y Modo Oscuro Universal con WeakMap CSSOM + FastDOM en 2 fases, cambio rápido de pestañas MRU sin destellos y gestos acelerados por GPU.',
+              'Corregido el bloqueo táctil de desplazamiento en carruseles anidados sobre imágenes de productos y resueltos los fallos de foco táctil IME en WebView para que el teclado se abra de forma fiable en campos de búsqueda incluso tras borrar el texto.',
+              'Añadido «Abrir en pestaña en segundo plano» (junto con atajos para copiar y compartir enlace) al menú de pulsación prolongada en los 5 idiomas integrados.'
+            ]
+          },
+          {
+            ver: 'v1.4.2',
+            date: '27 nov 2026',
+            latest: false,
+            items: [
+              'Cambio del Modo Oscuro de YouTube a su ruta nativa rápida sin destellos de capa oscura, inicio de vídeo más veloz y transiciones manuales instantáneas a Siguiente con un toque manteniendo activos al 100 % el bloqueo de anuncios, el bloqueo tras finalizar y el desenfoque.',
+              'Añadido un selector de Modo Oscuro / Claro de 1 toque (solo icono) en la parte superior del Menú del navegador que sincroniza suavemente la interfaz, las barras del sistema, todas las pestañas, la Vista Dividida, la vista previa de enlaces y los sitios web.',
+              'Eliminado el parpadeo en la lista de sugerencias de la barra de direcciones al escribir para que las sugerencias de Google se actualicen limpiamente letra por letra.'
+            ]
+          },
+          {
+            ver: 'v1.4.1',
+            date: '27 nov 2026',
+            latest: false,
+            items: [
+              'Mejorado el renderizado de sitios web en Modo Claro y Oscuro con protección completa de contraste en botones, pestañas, píldoras, degradados y sitios SPA dinámicos.',
+              'Habilitada la reproducción nítida en 1 toque en tarjetas de vídeo de YouTube pulsadas intencionadamente, manteniendo desenfocados los anuncios, vistas previas, reproducciones automáticas y el modo estricto de desenfoque de vídeo.',
+              'Añadido autocompletado rápido de búsqueda de Google solo texto en pestañas normales (siempre desactivado en Sesión de Invitado Limpia y configurable en Ajustes) y simplificado el primer inicio a 2 pantallas.'
+            ]
+          },
+          {
+            ver: 'v1.4.0',
+            date: '27 nov 2026',
+            latest: false,
+            items: [
+              'Refuerzo profundo de plataforma Wave 2 en Bloqueo de App, Bóveda de Contraseñas, verificación previa de QR, aislamiento de Sesión de Invitado Limpia y escudos de privacidad en toda la interfaz.',
+              'Gran mejora de fluidez y rendimiento: renderizado de interfaz más rápido, almacenamiento indexado Room v3, menor consumo de memoria en pestañas y artículos y protección reforzada en YouTube y contra anuncios/rastreadores.',
+              'Perfeccionados el saludo inicial en 5 idiomas y la presentación de er-Rakîb (الرَّقِيب), además de permisos de sitio ampliados, herramientas Hégira localizadas y confirmaciones de seguridad.'
+            ]
+          },
+          {
+            ver: 'v1.3.0',
+            date: '26 nov 2026',
+            latest: false,
+            items: [
+              'Endurecimiento integral de seguridad en análisis de URL, aislamiento de puentes, protección de bloqueo con PIN y verificación de sumas de comprobación de lanzamientos.',
+              'Reforzado el desenfoque visual frente a manipulaciones, manteniendo desenfocados los vídeos con reproducción automática y añadiendo el ajuste estricto «Mantener desenfocados los vídeos en reproducción».',
+              'Reducción del consumo de memoria del bloqueador de anuncios y mejoras en el bloqueo de ventanas emergentes, gestión de descargas y eficiencia de batería en segundo plano.'
+            ]
+          },
+          {
+            ver: 'v1.2.0',
+            date: '26 nov 2026',
+            latest: false,
+            items: [
+              'Reforzado el bloqueo de anuncios en YouTube, la protección tras finalizar el vídeo y la consistencia entre Wi-Fi y datos móviles.',
+              'Reconstruido «Guardar como PDF» de página completa para artículos extensos y perfeccionados los controles de velocidad y voz del lector de audio.',
+              'Optimizada la búsqueda en el menú, mejorados los accesos directos del inicio con iconos 3D de cristal y desactivados por defecto los botones de desplazamiento rápido.'
+            ]
+          },
+          {
+            ver: 'v1.1.6',
+            date: '26 nov 2026',
+            latest: false,
+            items: [
+              'Añadidas alertas automáticas opcionales dentro de la app cuando hay una nueva versión disponible (configurable en Ajustes).',
+              'Mejorada la traducción de página y texto seleccionado con modo de lectura bilingüe y soporte opcional cifrado para IA/DeepL.',
+              'Añadida guía integrada de configuración de API, detección en vivo de modelos activos, solución de errores y aviso claro de precisión.',
+              'Estabilidad general y pulido de interfaz en los 5 idiomas.'
+            ]
+          },
+          {
+            ver: 'v1.1.2',
+            date: '26 nov 2026',
+            latest: false,
+            items: [
+              'Mejorada la compatibilidad con inicio de sesión de Google y autenticación en dos pasos (2FA) en aplicaciones web.',
+              'Corregida la visibilidad de PDFs y archivos guardados en la carpeta pública de Descargas.',
+              'Añadido zoom, arrastre de página y deslizador rápido de páginas al visor de PDF integrado.'
+            ]
+          },
+          {
+            ver: 'v1.1.1',
+            date: '26 nov 2026',
+            latest: false,
+            items: [
+              'Mejorada la instalación de actualizaciones APK dentro de la app y las notificaciones clicables de descarga.',
+              'Amplias optimizaciones de rendimiento, memoria y eficiencia energética.'
+            ]
+          },
+          {
+            ver: 'v1.1.0',
+            date: '26 nov 2026',
+            latest: false,
+            items: [
+              'Traducción de texto seleccionado en página, Modo Lectura mejorado con RTL automático y lectura en audio.',
+              'Bóveda de Contraseñas mejorada, herramientas de resaltado en PDF y gestión no destructiva de la lista de descargas.'
+            ]
+          },
+          {
+            ver: 'v1.0.0',
+            date: '25 nov 2026 • Estable inicial',
+            latest: false,
+            items: [
+              'Primer lanzamiento firmado para Android, audio ininterrumpido en segundo plano y extensión oficial para navegadores de escritorio.'
+            ]
+          }
+        ],
+        faqKicker: 'PREGUNTAS FRECUENTES',
+        faqTitle: 'Confianza, verificación y uso diario',
+        faqSub: 'Respuestas claras sobre los límites de privacidad, verificación criptográfica, Blur Estricto y configuración en escritorio.',
+        faqs: [
+          ['¿Qué significa exactamente «0 bytes de telemetría del desarrollador»? ¿Cómo funciona la traducción?', 'RAQİB no envía historial de navegación, identificadores del dispositivo ni analíticas a ningún servidor del desarrollador. Solo cuando pulsas explícitamente Traducir, el texto visible o seleccionado se envía por HTTPS al punto de traducción sin cookies ni cuentas.'],
+          ['¿Cómo veo una imagen inofensiva si el Blur Estricto la oculta?', 'Mantén pulsada cualquier imagen desenfocada para verla con claridad al instante (Peek-to-Unblur); al soltarla vuelve a desenfocarse de inmediato. También puedes añadir sitios de confianza a la lista blanca en un toque desde el panel de Blur.'],
+          ['¿Se borrarán mis marcadores o contraseñas al actualizar a una versión nueva?', 'No. Todas las versiones oficiales comparten el mismo certificado de firma RSA permanente de 4096 bits (SHA-256: F7:0D:88...), por lo que puedes instalar encima sin desinstalar ni perder datos.'],
+          ['¿Por qué el APK pesa solo 5.13 MB y cómo puedo verificar su integridad?', 'RAQİB aprovecha el motor Chromium WebView nativo de Android y la optimización R8 Single-DEX sin ningún SDK pesado de anuncios o analítica. Puedes verificar arriba tanto el SHA-256 del APK como el certificado de firma.'],
+          ['¿Cómo instalo la extensión de escritorio en Edge, Brave o Firefox?', 'En Microsoft Edge solo tienes que hacer clic arriba en «Añadir a Microsoft Edge» para instalarla en 1 clic desde la tienda oficial. Los paquetes ZIP firmados o desempaquetados para Brave y Firefox también están en GitHub Releases.'],
+          ['¿Eliminar un elemento de la lista de Descargas de RAQİB borra el archivo de mi teléfono?', 'Nunca. Desde la v1.1.0, eliminar una descarga completada borra únicamente la entrada del historial dentro de la app, manteniendo tu archivo a salvo en el almacenamiento del teléfono.']
+        ]
+      },
+      fr: {
+        dir: 'ltr',
+        docTitle: 'RAQİB — Navigateur Visuel Halal pour Android (v1.6.0)',
+        navGallery: 'Interface', navFeatures: 'Fonctionnalités', navDesktop: 'Ordinateur', navPrivacy: 'Confidentialité', navFaq: 'FAQ', navDownload: 'Télécharger',
+        heroBadge: 'v1.6.0 • APK signé 5,13 Mo • Android 8.0–16 • 0 octet de télémétrie',
+        heroTitle: 'Naviguez avec intention. Préservez votre regard.',
+        heroSub: 'RAQİB (الرقيب) est un navigateur de protection visuelle axé sur la confidentialité et sans distraction (APK Android 5,13 Mo) accompagné d\'une extension ordinateur avec Blur Visuel Strict instantané à t=0 ms, Bouclier Halal et AdBlock.',
+        ctaDownload: 'Télécharger l\'APK signé (v1.6.0)',
+        ctaEdgeStore: 'Ajouter à Microsoft Edge (En ligne)',
+        ctaEdgeStoreShort: 'Microsoft Edge Store (En ligne)',
+        ctaReleases: 'GitHub Releases & SHA-256',
+        ctaPrivacy: 'Politique de confidentialité',
+        heroMeta: 'Signature RSA 4096 bits permanente • Sans compte • 0 octet de télémétrie développeur • 10 langues intégrées',
+        m1: 'Blur Visuel Strict sans flash', m2: 'APK Single-DEX R8 Full-Mode', m3: 'Télémétrie développeur envoyée', m4: 'TR • EN • AR • KU • DE • ID • MS • ES • FR • IT',
+        galKicker: 'VÉRITABLE INTERFACE ANDROID 16',
+        galTitle: 'Conçu pour la vitesse, la sérénité et la clarté du verre',
+        galSub: 'Touchez n\'importe quel appareil ci-dessous pour zoomer sur de véritables captures haute résolution prises directement depuis RAQİB sur Android 16.',
+        shots: [
+          ['Accueil', 'Accueil Verre Serein', 'Emblème RAQİB en Cinzel, pilule calendrier hégirien, puces de protection instantanée (Blur, Bouclier, Focus, Hatim, Zakat) et barre inférieure fixe.'],
+          ['Blur Strict t = 0 ms', 'Protection Visuelle Web en Direct', 'Photos, vignettes, avatars, arrière-plans CSS et médias Shadow DOM sont floutés avant le premier affichage, sans aucun flash.'],
+          ['Contrôle Blur', 'Panneau de Flou Visuel de Précision', 'Ajustez l\'intensité de 0 à 40 px, maintenez pour déflouter (Peek-to-Unblur), choisissez les styles visuels et gérez les listes blanche/noire par site.'],
+          ['40+ Outils', 'Menu Puissant Catégorisé', 'Studio de capture, Cartes de citation, Traduction sur page, Vue scindée, EQ audio, Mode lecture, PDF et outils QR regroupés dans un tiroir compact.'],
+          ['Studio', 'Studio de Cartes de Citation Auto-Fit', 'Transformez toute citation en une carte calligraphique soignée (5 thèmes, 4:5 / 1:1 / 9:16) avec ajustement automatique sans jamais déborder.'],
+          ['Mode Sombre', 'Synchronisation Sombre & Clair Unifiée', 'S\'harmonise automatiquement avec le thème sombre du système, associant surfaces obsidienne et typographie claire à contraste net.']
+        ],
+        featKicker: 'CAPACITÉS COMPLÈTES',
+        featTitle: 'Chaque outil de protection et d\'étude dans un navigateur ultra-léger',
+        featSub: 'Pudeur visuelle, défense réseau contre publicités et traceurs, traduction intégrée et outils de productivité conçus pour une rapidité absolue.',
+        pillars: [
+          {
+            title: '1. Protection Visuelle & Éthique',
+            items: [
+              ['blur', 'Blur Strict sans flash à t = 0 ms', 'Des feuilles de style CSS au démarrage du document et Constructable Shadow DOM floutent photos, cadres d\'image, canvas, vignettes vidéo, avatars et arrière-plans CSS dès le rendu, tout en laissant les badges vectoriels inoffensifs (comme les coches vérifiées) nets. Maintenez une image pour un aperçu instantané (Peek-to-Unblur).'],
+              ['shield', 'Bouclier Halal Obligatoire & Navigation Sûre', 'Blocage permanent au niveau réseau des domaines explicites, de jeux d\'argent et malveillants. Inclut l\'application de SafeSearch, les alertes d\'hameçonnage IDN Homograph, l\'anti-cryptojacking et la vérification des téléchargements dangereux.'],
+              ['bolt', 'Bouclier Publicités, Traceurs & Nuisances Aho-Corasick', 'Un arbre binaire compilé (chargement < 8 ms) bloque les régies publicitaires, traceurs tiers, fenêtres de consentement aux cookies et bannières d\'application tout en supprimant automatiquement les paramètres de suivi des URL.']
+            ]
+          },
+          {
+            title: '2. Vitesse, Traduction & Sessions Propres',
+            items: [
+              ['translate', 'Moteur Natif de Traduction DOM sur Page', 'Traduit les pages étrangères directement sur place via le pont Kotlin natif — immunisé contre les CSP des sites et sans jamais casser les connexions via des proxys externes. Basculez entre Original ↔ Traduit en un geste.'],
+              ['guest', 'Session Invité Propre', 'Profil Chromium MULTI_PROFILE isolé pour un deuxième compte, la famille ou le travail — ou des recherches neutres — sans historique, sans cache, avec protection matérielle FLAG_SECURE et Blur Strict + Bouclier Halal toujours actifs.'],
+              ['moon', 'Synchronisation Unifiée Sombre & Clair', 'Suit automatiquement le mode sombre du système et harmonise l\'interface du navigateur, les panneaux et les sites entre Sombre Obsidienne (encre blanche) et Clair (encre noire) sans perturber les filtres de flou.']
+            ]
+          },
+          {
+            title: '3. Suite d\'Étude, Lecture & Productivité',
+            items: [
+              ['search', 'Recherche Pro sur Site & Raccourcis Rapides', 'Recherche dans la page tolérante aux signes diacritiques avec liste de saut instantanée, puces de recherche rapide dans l\'Omnibox (Google, YouTube, Turath, Tafsir, Hadith, Almaany), raccourcis !t / !tf / !h / !a / !yt et calculateur/convertisseur d\'unités/fuseaux hors ligne.'],
+              ['quote', 'Studio de Capture & Cartes de Citation Auto-Fit', 'Annotez vos captures avec surligneur droit, blocs de censure, recadrage, flèches et notes — ou créez des Cartes de citation partageables qui ajustent automatiquement tout texte proprement dans le cadre.'],
+              ['book', 'Mode Lecture, Vue Scindée, Outils PDF & QR', 'Mode Lecture épuré, Mode Texte seul, Vue scindée 50/50, Suppresseur d\'éléments, Notes hors ligne, Lecteur PDF intégré & Enregistrement en PDF, Espaces d\'onglets, plus Scanner & Générateur QR intégrés.']
+            ]
+          },
+          {
+            title: '4. Outils Hégiriens, Studio Audio & Ergonomie',
+            items: [
+              ['hijri', 'Calendrier Hégirien, Hatim, Zakat & Istighfar', 'Agenda Hégirien 100 % hors ligne, suivi de Hatim du Coran, calculateur de Zakat et convertisseur de dates Hégirien-Grégorien, plus un rappel discret en arabe « Astaghfirullah » avec intervalle et durée personnalisables.'],
+              ['audio', 'Audio Web Ininterrompu & Studio Media3', 'Lecture audio HTML5 et de conférences fluide en arrière-plan lors du changement d\'application ou du verrouillage d\'écran, avec contrôle de vitesse, Boost vocal, Dock média contextuel et Égaliseur WebAudio 5 bandes (EQ).'],
+              ['sliders', 'Barre Personnalisable, Galerie Native & Mises à jour', 'Réorganisez les raccourcis inférieurs et plus de 40 outils à tout moment. Les envois de médias ouvrent directement le sélecteur natif Galerie & Albums d\'Android, et les Paramètres incluent une vérification des mises à jour à la demande.']
+            ]
+          }
+        ],
+        secKicker: 'VÉRIFICATION CRYPTOGRAPHIQUE & DISTRIBUTION',
+        secTitle: 'Confidentialité 100 % Locale & Versions Signées Vérifiables',
+        secSub: 'Chaque APK officiel est signé avec notre clé de publication RSA 4096 bits permanente et librement vérifiable via SHA-256.',
+        dlTitle: 'APK Officiel Signé (v1.6.0) & Vérification',
+        dlLead: 'Téléchargez directement depuis GitHub Releases et vérifiez l\'intégrité en quelques secondes grâce aux empreintes cryptographiques ci-dessous.',
+        certLabel: 'EMPREINTE SHA-256 DU CERTIFICAT DE SIGNATURE PERMANENT (RSA 4096 BITS • v2+v3)',
+        copyBtn: 'Copier', copiedBtn: 'Copié ✓',
+        secDocBtn: 'Politique de sécurité',
+        obtTitle: 'Mises à jour Android automatiques via Obtainium',
+        obtLead: 'Recevez les mises à jour officielles signées de RAQİB directement depuis GitHub Releases sans boutique d\'applications :',
+        obtS1: 'Ouvrez l\'application open-source <strong>Obtainium</strong> sur Android → <strong>Ajouter une application</strong>.',
+        obtS2: 'Collez l\'URL du dépôt : <code>https://github.com/TalibTRB/raqib-browser</code>',
+        obtS3: 'Obtainium suit automatiquement les nouvelles versions signées et vérifie la continuité de la clé RSA.',
+        privTitle: 'Architecture Transparente & 0 Octet de Télémétrie',
+        priv1: '0 octet de télémétrie développeur : aucun compte, aucun SDK d\'analyse, aucun SDK publicitaire, aucun serveur développeur.',
+        priv2: 'Les identifiants enregistrés sont chiffrés localement via le matériel Android Keystore (AES-256-GCM).',
+        priv3: 'La sauvegarde automatique dans le cloud est désactivée (allowBackup=false) ; votre navigation reste strictement sur votre téléphone.',
+        priv4: 'Les fonctions déclenchées par l\'utilisateur (Traduction sur page/sélection, DoH, Vérification de mise à jour) se connectent directement au service concerné en HTTPS sans cookies ni identifiant.',
+        deskKicker: 'EXTENSION NAVIGATEUR ORDINATEUR • MV3',
+        deskTitle: 'La même protection visuelle, désormais sur votre ordinateur',
+        deskSub: 'Gardez votre navigateur favori et ajoutez Blur Visuel Strict t=0 ms, aperçu Alt+Survol, Bouclier Focus YouTube et 401 règles de protection hors ligne en un clic.',
+        deskStoreBadge: 'Disponible sur Microsoft Edge Add-ons Store',
+        deskCardTitle: 'RAQİB — Bouclier Visuel Halal (Edge • Brave • Firefox)',
+        deskCardLead: 'Extension Manifest V3 ultra-légère intégrant 152 règles Bouclier Halal & SafeSearch, 249 règles Pubs & Traceurs, bloqueur de YouTube Shorts/recommandations et 5 langues intégrées.',
+        deskPt1: 'Installation officielle en 1 clic et mises à jour automatiques depuis le Microsoft Edge Add-ons Store.',
+        deskPt2: 'Défloutage instantané par maintien (Peek-to-Unblur) avec Alt+Survol ou appui prolongé, plus bascule rapide Alt+B.',
+        deskPt3: '0 octet de télémétrie, zéro code distant, règles declarativeNetRequest 100 % locales.',
+        dlExtHeader: 'Extensions pour Navigateurs Bureau (MV3 • 5 langues • 0 octet de télémétrie)',
+        chgKicker: 'HISTORIQUE DES VERSIONS',
+        chgTitle: 'Journal des Modifications Transparent',
+        chgSub: 'Chaque version est vérifiée sur de véritables appareils Android 16 et signée avec exactement la même clé permanente RSA-4096.',
+        changelog: [
+          {
+            ver: 'v1.6.0',
+            date: '2 déc. 2026 • Dernière',
+            latest: true,
+            items: [
+              'Prise en charge complète de 10 langues (TR, EN, AR, KU, DE, ID, MS, ES, FR, IT) avec perfectionnement approfondi de l\'allemand et de la localisation multilingue sur toute l\'interface.',
+              'Nouveaux tiroirs de Menu compacts et catégorisés à 5 colonnes pour accéder plus rapidement et plus clairement aux 40+ outils et contrôles.',
+              'Nouveau Dock Média Flottant Contextuel avec tiroir de contrôles complet (lecture/pause, vitesse, Boost vocal, égaliseur EQ et audio en arrière-plan).',
+              'Correction des boîtes de dialogue Family Link et de téléchargement bloqué, persistance améliorée des cookies sur X.com et effacement sélectif à 3 voies (Historique / Cache / Cookies).'
+            ]
+          },
+          {
+            ver: 'v1.5.0',
+            date: '27 nov. 2026',
+            latest: false,
+            items: [
+              'Cœur Light-Speed (Phase 1) : activation des profils Startup & Baseline AGP, indexation pubs/traceurs Binary Trie v6 O(1), moteurs WeakMap CSSOM + FastDOM 2 phases pour Blur Visuel et Mode Sombre Universel, changement d\'onglet MRU sans flash et gestes accélérés par GPU.',
+              'Correction du blocage de défilement tactile des carrousels imbriqués sur les images produits et résolution des bugs de focus tactile WebView pour que le clavier s\'ouvre de façon fiable dans les champs de recherche même après effacement.',
+              'Ajout de « Ouvrir dans un onglet en arrière-plan » (ainsi que Copier et Partager le lien) au menu d\'appui long sur les liens dans toutes les langues.'
+            ]
+          },
+          {
+            ver: 'v1.4.2',
+            date: '27 nov. 2026',
+            latest: false,
+            items: [
+              'Passage du Mode Sombre YouTube à son chemin sombre natif rapide sans aucun flash de superposition sombre, démarrage vidéo plus rapide et transition Suivant manuelle en un seul geste tout en maintenant blocage de pubs, verrouillage post-fin et flou 100 % actifs.',
+              'Ajout d\'un bouton icône 1 geste Sombre / Clair en haut du Menu Navigateur gardant l\'interface, les barres système, tous les onglets, la Vue scindée, l\'Aperçu de lien et les sites web parfaitement synchronisés.',
+              'Élimination du scintillement de la liste de suggestions de l\'Omnibox lors de la frappe pour une mise à jour fluide lettre par lettre.'
+            ]
+          },
+          {
+            ver: 'v1.4.1',
+            date: '27 nov. 2026',
+            latest: false,
+            items: [
+              'Amélioration du rendu Sombre & Clair des sites avec protection complète du contraste sur les boutons, onglets, pilules, dégradés et sites SPA dynamiques.',
+              'Lecture claire en 1 geste sur les cartes vidéo YouTube touchées volontairement tout en gardant publicités, aperçus, lectures automatiques et l\'option stricte de flou vidéo floutés.',
+              'Ajout de l\'autocomplétion de recherche Google en texte seul dans les onglets normaux (toujours désactivée en Session Invité Propre, réglable dans Paramètres) et accueil initial simplifié à 2 écrans.'
+            ]
+          },
+          {
+            ver: 'v1.4.0',
+            date: '27 nov. 2026',
+            latest: false,
+            items: [
+              'Durcissement complet de la plateforme (Vague 2) sur le Verrouillage d\'app, le Coffre de mots de passe, la vérification d\'aperçu QR, l\'isolation de la Session Invité Propre et les boucliers de confidentialité.',
+              'Mise à niveau majeure de fluidité et performances : rendu UI plus rapide, stockage Room v3 indexé, empreinte mémoire réduite et protection YouTube/pubs/traceurs renforcée.',
+              'Affinement de l\'accueil et présentation d\'er-Rakîb (الرَّقِيب), permissions de site étendues, outils Hégiriens localisés et confirmations de sécurité.'
+            ]
+          },
+          {
+            ver: 'v1.3.0',
+            date: '26 nov. 2026',
+            latest: false,
+            items: [
+              'Durcissement global de sécurité sur l\'analyse des URL, l\'isolation des ponts, le verrouillage par code PIN et la vérification des sommes de contrôle.',
+              'Renforcement du flou visuel contre toute altération, maintien du flou sur les vidéos en lecture automatique et ajout du réglage strict « Garder les vidéos en lecture floutées ».',
+              'Réduction de la mémoire du bloqueur de publicités et amélioration du blocage des pop-ups, de la gestion des téléchargements et de l\'autonomie en arrière-plan.'
+            ]
+          },
+          {
+            ver: 'v1.2.0',
+            date: '26 nov. 2026',
+            latest: false,
+            items: [
+              'Renforcement du blocage des publicités YouTube, de la protection après lecture et de la stabilité Wi-Fi/données mobiles.',
+              'Refonte de l\'enregistrement pleine page en PDF pour les longs articles et affinage du lecteur audio et de ses contrôles de vitesse.',
+              'Recherche dans le menu rationalisée, raccourcis d\'accueil avec icônes verre 3D et boutons de défilement rapide désactivés par défaut.'
+            ]
+          },
+          {
+            ver: 'v1.1.6',
+            date: '26 nov. 2026',
+            latest: false,
+            items: [
+              'Ajout d\'alertes automatiques optionnelles intégrées lorsqu\'une nouvelle version est disponible (activable dans Paramètres).',
+              'Amélioration de la traduction sur page et de texte sélectionné avec mode de lecture bilingue et prise en charge optionnelle IA/DeepL chiffrée.',
+              'Ajout du guide de configuration API intégré, détection en direct des modèles actifs, dépannage des erreurs et avis de précision clair.',
+              'Stabilité générale et finitions d\'interface dans toutes les langues.'
+            ]
+          },
+          {
+            ver: 'v1.1.2',
+            date: '26 nov. 2026',
+            latest: false,
+            items: [
+              'Amélioration de la compatibilité Connexion Google et authentification 2FA sur les applications web.',
+              'Correction de la visibilité du dossier Téléchargements public pour les PDF et fichiers enregistrés.',
+              'Ajout du zoom, du glissement de page et d\'un curseur rapide au lecteur PDF intégré.'
+            ]
+          },
+          {
+            ver: 'v1.1.1',
+            date: '26 nov. 2026',
+            latest: false,
+            items: [
+              'Amélioration de l\'installation des mises à jour APK dans l\'app et des notifications de téléchargement cliquables.',
+              'Optimisations générales de performance, mémoire et autonomie.'
+            ]
+          },
+          {
+            ver: 'v1.1.0',
+            date: '26 nov. 2026',
+            latest: false,
+            items: [
+              'Traduction de texte sélectionné sur page, Mode Lecture amélioré avec RTL automatique et lecture audio.',
+              'Amélioration du Coffre de mots de passe, outils de surlignage PDF et gestion non destructive de la liste des téléchargements.'
+            ]
+          },
+          {
+            ver: 'v1.0.0',
+            date: '25 nov. 2026 • Première version stable',
+            latest: false,
+            items: [
+              'Première version Android signée, lecture audio en arrière-plan ininterrompue et extension officielle pour ordinateur.'
+            ]
+          }
+        ],
+        faqKicker: 'QUESTIONS FRÉQUENTES',
+        faqTitle: 'Confiance, Vérification & Usage Quotidien',
+        faqSub: 'Réponses claires sur les limites de confidentialité, la vérification cryptographique, le Blur Strict et l\'installation sur ordinateur.',
+        faqs: [
+          ['Que signifie « 0 octet de télémétrie développeur » ? Comment fonctionne la traduction ?', 'RAQİB n\'envoie aucun historique de navigation, identifiant d\'appareil ni donnée d\'analyse vers un serveur développeur. Ce n\'est que lorsque vous appuyez explicitement sur Traduire que le texte visible ou sélectionné est envoyé en HTTPS au service de traduction, sans cookies ni compte.'],
+          ['Comment voir une image inoffensive si le Blur Strict la masque ?', 'Maintenez votre doigt sur n\'importe quelle image floutée pour l\'afficher nettement (Peek-to-Unblur) ; relâchez et elle se refloute instantanément. Vous pouvez aussi ajouter un site de confiance en liste blanche d\'un geste depuis le panneau Blur.'],
+          ['La mise à jour vers une nouvelle version effacera-t-elle mes favoris ou mots de passe ?', 'Non. Toutes les versions officielles partagent notre certificat de signature RSA 4096 bits permanent (SHA-256 : F7:0D:88...) ; vous pouvez installer par-dessus sans désinstaller ni perdre vos données.'],
+          ['Pourquoi l\'APK ne pèse-t-il que 5,13 Mo et comment vérifier son intégrité ?', 'RAQİB s\'appuie sur le moteur WebView Chromium natif d\'Android et l\'optimisation R8 Single-DEX sans aucun SDK publicitaire ou analytique. Vous pouvez vérifier le SHA-256 de l\'APK et le certificat de signature ci-dessus.'],
+          ['Comment installer l\'extension bureau sur Edge, Brave ou Firefox ?', 'Sur Microsoft Edge, cliquez simplement sur « Ajouter à Microsoft Edge » ci-dessus pour l\'installation officielle en 1 clic. Les paquets ZIP signés/décompressés pour Brave et Firefox sont aussi disponibles sur GitHub Releases.'],
+          ['Supprimer une entrée de la liste Téléchargements de RAQİB efface-t-il le fichier du téléphone ?', 'Jamais. Depuis la v1.1.0, supprimer un téléchargement terminé efface uniquement l\'entrée d\'historique dans l\'application tout en conservant votre fichier en sécurité dans le stockage du téléphone.']
+        ]
+      },
+      it: {
+        dir: 'ltr',
+        docTitle: 'RAQİB — Browser Visivo Halal per Android (v1.6.0)',
+        navGallery: 'Interfaccia', navFeatures: 'Funzionalità', navDesktop: 'Desktop', navPrivacy: 'Privacy', navFaq: 'FAQ', navDownload: 'Download',
+        heroBadge: 'v1.6.0 • APK Firmato da 5.13 MB • Android 8.0–16 • 0 Byte di Telemetria',
+        heroTitle: 'Naviga con scopo. Proteggi il tuo sguardo.',
+        heroSub: 'RAQİB (الرقيب) è un browser per la protezione visiva incentrato sulla privacy e privo di distrazioni (APK Android da 5.13 MB) ed ecosistema di estensioni desktop con Sfocatura Visiva Rigorosa istantanea a t=0ms, Scudo Halal e AdBlock.',
+        ctaDownload: 'Scarica APK Firmato (v1.6.0)',
+        ctaEdgeStore: 'Aggiungi a Microsoft Edge (Attivo)',
+        ctaEdgeStoreShort: 'Microsoft Edge Store (Attivo)',
+        ctaReleases: 'GitHub Releases e SHA-256',
+        ctaPrivacy: 'Informativa sulla Privacy',
+        heroMeta: 'Firma permanente RSA a 4096 bit • Nessun account richiesto • 0 Byte di telemetria dello sviluppatore • 10 Lingue Integrate',
+        m1: 'Sfocatura Visiva Rigorosa Zero-Flash', m2: 'APK Single-DEX R8 Full-Mode', m3: 'Telemetria Inviata allo Sviluppatore', m4: 'TR • EN • AR • KU • DE • ID • MS • ES • FR • IT',
+        galKicker: 'INTERFACCIA REALE ANDROID 16',
+        galTitle: 'Progettato per velocità, serenità e chiarezza cristallina',
+        galSub: 'Tocca qualsiasi dispositivo qui sotto per ingrandire gli screenshot reali ad alta definizione acquisiti direttamente da RAQİB v1.6.0 su Android 16.',
+        shots: [
+          ['Schermata Home', 'Home Serena in Glassmorphism', 'Emblema Cinzel RAQİB, pillola calendario Hijri, chip di protezione istantanea (Blur, Scudo, Focus, Hatim, Zakat) e barra inferiore fissa.'],
+          ['t = 0 ms Sfocatura Rigorosa', 'Protezione Visiva Web dal Vivo', 'Foto, miniature, avatar, sfondi CSS e media Shadow DOM vengono sfocati prima del rendering iniziale senza alcun lampeggio.'],
+          ['Controllo Sfocatura', 'Pannello di Sfocatura Visiva di Precisione', 'Regola l\'intensità da 0 a 40 px, tieni premuto per sbirciare senza sfocatura, scegli stili visivi e gestisci regole istantanee whitelist/blacklist per singolo sito.'],
+          ['40+ Strumenti', 'Menu Avanzato Personalizzabile', 'Studio Screenshot, Schede Citazione, Traduzione in Pagina, Vista Divisa, Equalizzatore Audio, Modalità Lettura, strumenti PDF e QR in un unico pannello.'],
+          ['Studio', 'Studio Schede Citazione Auto-Adattivo', 'Trasforma qualsiasi citazione in un\'elegante scheda calligrafica (5 temi, 4:5 / 1:1 / 9:16) con ridimensionamento automatico intelligente che non deborda mai.'],
+          ['Modalità Scura', 'Sincronizzazione Unificata Scuro e Chiaro', 'Si armonizza automaticamente con la modalità scura di sistema, abbinando superfici ossidiana a una tipografia nitida con inchiostro chiaro.']
+        ],
+        featKicker: 'FUNZIONALITÀ COMPLETE',
+        featTitle: 'Ogni strumento di protezione e studio in un browser ultraleggero',
+        featSub: 'Modestia visiva, difesa di rete contro pubblicità e tracker, traduzione in pagina e strumenti di produttività progettati per la massima velocità.',
+        pillars: [
+          {
+            title: '1. Protezione Visiva e Morale',
+            items: [
+              ['blur', 't = 0 ms Sfocatura Rigorosa Zero-Flash', 'CSS a inizio documento e fogli di stile Constructable Shadow DOM sfocano foto, riquadri, grafica canvas, miniature video, avatar e immagini di sfondo CSS in fase di rendering mantenendo nitidi i badge vettoriali innocui (come i segni di spunta verificati). Tieni premuta qualsiasi immagine per Sbirciare senza Sfocatura.'],
+              ['shield', 'Scudo Halal Obbligatorio e Navigazione Sicura', 'Blocco permanente a livello di rete per domini espliciti, di gioco d\'azzardo e malevoli. Include imposizione di SafeSearch, avvisi phishing IDN Homograph, anti-cryptojacking e controllo dei download pericolosi.'],
+              ['bolt', 'Scudo Anti-Pubblicità, Tracker e Distrazioni Aho-Corasick', 'Trie binario compilato (caricamento < 8 ms) che blocca reti pubblicitarie, tracker di terze parti, pop-up dei cookie e banner promozionali di app, rimuovendo automaticamente i parametri di tracciamento dagli URL.']
+            ]
+          },
+          {
+            title: '2. Velocità, Traduzione e Sessioni Pulite',
+            items: [
+              ['translate', 'Motore Nativo di Traduzione DOM in Pagina', 'Traduce le pagine straniere direttamente sul posto tramite bridge Kotlin nativo — immune alle regole CSP della pagina e senza mai compromettere gli accessi tramite proxy esterni. Passa da Originale ↔ Tradotto con un tocco.'],
+              ['guest', 'Sessione Ospite Pulita', 'Profilo Chromium MULTI_PROFILE isolato per un secondo accesso, familiare o lavorativo — o ricerche imparziali — con zero cronologia, zero cache, FLAG_SECURE hardware e Sfocatura Rigorosa + Scudo Halal sempre attivi.'],
+              ['moon', 'Sincronizzazione Unificata Polarità Scuro e Chiaro', 'Segue automaticamente la modalità scura di sistema e armonizza con precisione interfaccia del browser, pannelli e siti web tra Ossidiana Scuro (inchiostro bianco) e Chiaro (inchiostro nero) senza alterare i filtri di sfocatura.']
+            ]
+          },
+          {
+            title: '3. Suite per Studio, Lettura e Produttività',
+            items: [
+              ['search', 'Ricerca Pro nel Sito e Comandi Rapidi', 'Ricerca in pagina tollerante ai segni diacritici con elenco di salto istantaneo, chip di ricerca rapida nell\'Omnibox (Google, YouTube, Turath, Tafsir, Hadith, Almaany), comandi !t / !tf / !h / !a / !yt e calcolatrice/convertitore unità/fusi orari offline.'],
+              ['quote', 'Studio Screenshot e Schede Citazione Auto-Adattive', 'Annota le acquisizioni con evidenziatore lineare, riquadri di censura, ritaglio, frecce e note — oppure crea Schede Citazione condivisibili che adattano automaticamente testi di qualsiasi lunghezza all\'interno della cornice.'],
+              ['book', 'Modalità Lettura, Vista Divisa, Strumenti PDF e QR', 'Modalità Lettura senza distrazioni, Modalità Solo Testo, Vista Divisa 50/50, Rimozione Elementi, Note Offline, Visualizzatore PDF interno e Salva come PDF, Spazi di Lavoro Schede, oltre a Scanner e Generatore QR integrati.']
+            ]
+          },
+          {
+            title: '4. Strumenti Hijri, Studio Audio ed Ergonomia',
+            items: [
+              ['hijri', 'Calendario Hijri, Hatim, Zakat e Istighfar', 'Agenda Hijri 100% offline, Tracker Hatim del Corano, Calcolatore Zakat e Convertitore di Date Hijri-Gregoriano, oltre a un promemoria opzionale e discreto in arabo "Astaghfirullah" con intervallo e durata personalizzati.'],
+              ['audio', 'Web Audio Ininterrotto e Studio Media3', 'Riproduzione continua in background di audio HTML5 e lezioni quando si cambia app o si blocca lo schermo, abbinata a controlli di velocità, Potenziamento Voce ed Equalizzatore WebAudio a 5 bande.'],
+              ['sliders', 'Barra Strumenti Personalizzabile, Galleria e Aggiornamenti', 'Riordina in qualsiasi momento le scorciatoie inferiori e oltre 40 strumenti con azioni avanzate a pressione prolungata. I caricamenti multimediali aprono direttamente il selettore nativo Galleria e Album di Android, e le Impostazioni includono un pulsante opzionale Controlla Aggiornamenti.']
+            ]
+          }
+        ],
+        secKicker: 'VERIFICA CRITTOGRAFICA E DISTRIBUZIONE',
+        secTitle: 'Privacy 100% Locale sul Dispositivo e Rilasci Firmati Verificabili',
+        secSub: 'Ogni APK ufficiale è firmato con la nostra chiave di rilascio permanente RSA a 4096 bit ed è apertamente verificabile tramite SHA-256.',
+        dlTitle: 'APK Ufficiale Firmato (v1.6.0) e Verifica',
+        dlLead: 'Scarica direttamente da GitHub Releases e verifica l\'integrità in pochi secondi confrontando le impronte crittografiche qui sotto.',
+        certLabel: 'SHA-256 CERTIFICATO DI FIRMA PERMANENTE (RSA 4096-BIT • v2+v3)',
+        copyBtn: 'Copia', copiedBtn: 'Copiato ✓',
+        secDocBtn: 'Politica di Sicurezza',
+        obtTitle: 'Aggiornamenti Automatici Android tramite Obtainium',
+        obtLead: 'Ricevi gli aggiornamenti ufficiali firmati di RAQİB direttamente da GitHub Releases senza bisogno di un app store:',
+        obtS1: 'Apri l\'app open-source <strong>Obtainium</strong> su Android → <strong>Aggiungi App</strong>.',
+        obtS2: 'Incolla l\'URL del repository: <code>https://github.com/TalibTRB/raqib-browser</code>',
+        obtS3: 'Obtainium monitora automaticamente i nuovi rilasci firmati e verifica la continuità della chiave RSA.',
+        privTitle: 'Privacy Trasparente e Architettura a 0 Byte di Telemetria',
+        priv1: '0 Byte di telemetria dello sviluppatore: nessun account, zero SDK di analisi, zero SDK pubblicitari, zero server dello sviluppatore.',
+        priv2: 'Le credenziali salvate sono cifrate localmente tramite Android Keystore hardware (AES-256-GCM).',
+        priv3: 'Il backup automatico sul cloud è disabilitato (allowBackup=false); la tua navigazione resta esclusivamente sul tuo telefono.',
+        priv4: 'Le funzionalità opzionali attivate dall\'utente (Traduzione in Pagina / del Testo Selezionato, DoH, Controllo Aggiornamenti) si connettono direttamente al rispettivo servizio su HTTPS senza cookie né ID utente.',
+        deskKicker: 'ESTENSIONE BROWSER DESKTOP • MV3',
+        deskTitle: 'La Stessa Protezione Visiva Ora sul Tuo Desktop',
+        deskSub: 'Mantieni il tuo browser desktop preferito e aggiungi Sfocatura Visiva Rigorosa a t=0ms, sbirciata con Alt+Passaggio del mouse, YouTube Focus Shield e 401 regole di protezione offline con un clic.',
+        deskStoreBadge: 'Disponibile su Microsoft Edge Add-ons Store',
+        deskCardTitle: 'RAQİB — Scudo Visivo Halal (Edge • Brave • Firefox)',
+        deskCardLead: 'Componente aggiuntivo Manifest V3 ultraleggero con 152 regole Scudo Halal e SafeSearch, 249 regole Ad e Tracker, blocco di YouTube Shorts/consigliati e 5 lingue integrate.',
+        deskPt1: 'Installazione ufficiale con 1 clic e aggiornamenti automatici da Microsoft Edge Add-ons Store.',
+        deskPt2: 'Sbirciata istantanea senza sfocatura con Alt+Passaggio del mouse o pressione prolungata, più attivazione rapida con Alt+B.',
+        deskPt3: '0 Byte di telemetria, zero codice remoto, regole declarativeNetRequest 100% locali.',
+        dlExtHeader: 'Estensioni Browser Desktop (MV3 • 5 Lingue • 0 Byte di Telemetria)',
+        chgKicker: 'CRONOLOGIA RILASCI',
+        chgTitle: 'Changelog Trasparente',
+        chgSub: 'Ogni rilascio è verificato su dispositivi Android 16 reali e firmato esattamente con la stessa chiave permanente RSA-4096.',
+        changelog: [
+          {
+            ver: 'v1.6.0',
+            date: '2 dic 2026 • Attuale',
+            latest: true,
+            items: [
+              'Ampliato il supporto a 10 lingue integrate (aggiunte ID, MS, ES, FR e IT alle esistenti TR, EN, AR, KU e DE) con completo perfezionamento linguistico in tedesco e in tutte le traduzioni multilingua.',
+              'Riprogettato il Menu del Browser in pannelli categorizzati compatti a 5 colonne per un accesso più rapido e ordinato a oltre 40 strumenti e impostazioni.',
+              'Introdotto il Dock Multimediale Flottante Contestuale con pannello di controllo completo (velocità, equalizzatore, potenziamento voce e riproduzione in background).',
+              'Aggiunti il controllo di sicurezza per pop-up Family Link e download di app, la persistenza dei cookie di X.com e la cancellazione selettiva a 3 vie per Cronologia, Cache e Cookie.'
+            ]
+          },
+          {
+            ver: 'v1.5.0',
+            date: '27 nov 2026',
+            latest: false,
+            items: [
+              'Core Light-Speed (Fase 1): attivati AGP Startup e Baseline Profiles, indicizzazione ad/tracker Binary Trie v6 O(1), motori WeakMap CSSOM + FastDOM a 2 fasi per Sfocatura Visiva e Modalità Scura Universale, cambio scheda MRU caldo senza lampeggi e gesture UI accelerate da GPU.',
+              'Risolto il blocco dello scorrimento touch-action nei caroselli annidati sulle immagini dei prodotti (es. fasce prodotti inferiori di Hepsiburada) e corretti i bug IME di messa a fuoco tattile in WebView così la tastiera si apre in modo affidabile nei campi di ricerca di Hepsiburada, Trendyol e Google anche dopo aver cancellato il testo.',
+              'Aggiunto "Apri in scheda in background" (oltre alle scorciatoie Copia e Condividi link) al menu a pressione prolungata sui link in tutte le lingue integrate.'
+            ]
+          },
+          {
+            ver: 'v1.4.2',
+            date: '27 nov 2026',
+            latest: false,
+            items: [
+              'Passata la Modalità Scura di YouTube al suo percorso scuro nativo veloce senza alcun lampeggio di sovrapposizione scura, avvio video più rapido e transizioni manuali istantanee con un tocco su Avanti mantenendo attivi al 100% blocco pubblicità, blocco post-riproduzione e sfocatura.',
+              'Aggiunto un interruttore solo icona a 1 tocco Modalità Scura / Chiara in cima al Menu del Browser che mantiene sincronizzati in modo fluido interfaccia del browser, barre di sistema, tutte le schede, Vista Divisa, Anteprima Link e siti web.',
+              'Eliminato lo sfarfallio dell\'elenco suggerimenti dell\'Omnibox durante la digitazione affinché i suggerimenti di ricerca Google si aggiornino in modo pulito sul posto lettera per lettera.'
+            ]
+          },
+          {
+            ver: 'v1.4.1',
+            date: '27 nov 2026',
+            latest: false,
+            items: [
+              'Aggiornato il rendering dei siti web in Modalità Scura e Chiara con protezione completa del contrasto su pulsanti, schede, pillole, sfumature e siti SPA dinamici.',
+              'Abilitata la riproduzione nitida con 1 tocco sulle schede video YouTube toccate intenzionalmente, mantenendo sfocati annunci, anteprime, riproduzioni automatiche e il selettore rigoroso di sfocatura video.',
+              'Aggiunto completamento automatico della ricerca Google solo testo veloce nelle schede normali (sempre disattivato nella Sessione Ospite Pulita, attivabile nelle Impostazioni) e snellito il primo avvio a 2 schermate.'
+            ]
+          },
+          {
+            ver: 'v1.4.0',
+            date: '27 nov 2026',
+            latest: false,
+            items: [
+              'Rafforzamento profondo Wave 2 della piattaforma su Blocco App, Cassaforte Password, verifica anteprima QR, isolamento della Sessione Ospite Pulita e scudi per la privacy su tutta l\'interfaccia.',
+              'Importante aggiornamento di fluidità e prestazioni: rendering UI più rapido, archiviazione indicizzata Room v3, minore consumo di memoria per schede/articoli e protezione YouTube e anti-pubblicità/tracker più forte.',
+              'Perfezionato il messaggio di benvenuto multilingua e la presentazione di er-Rakîb (الرَّقِيب), più Autorizzazioni Sito ampliate, strumenti Hijri localizzati e conferme di sicurezza.'
+            ]
+          },
+          {
+            ver: 'v1.3.0',
+            date: '26 nov 2026',
+            latest: false,
+            items: [
+              'Rafforzamento completo della sicurezza su analisi degli URL, isolamento del bridge, protezione blocco PIN e verifica del checksum di rilascio.',
+              'Potenziata la sfocatura visiva contro manomissioni, mantenuti sfocati i video in riproduzione automatica e aggiunto un nuovo interruttore rigoroso "Mantieni Sfocati i Video in Riproduzione".',
+              'Ridotto l\'uso di memoria dell\'ad-blocker e migliorati il blocco dei pop-up, la gestione dei download e l\'efficienza della batteria in background.'
+            ]
+          },
+          {
+            ver: 'v1.2.0',
+            date: '26 nov 2026',
+            latest: false,
+            items: [
+              'Rafforzati il blocco degli annunci su YouTube, la protezione post-riproduzione video e la coerenza tra Wi-Fi e rete mobile.',
+              'Ricostruito Salva come PDF a pagina intera per gli articoli lunghi e perfezionati i controlli di velocità e voce del lettore audio.',
+              'Semplificata la ricerca nel menu, aggiornate le scorciatoie della schermata Home con icone in vetro 3D e disattivati per impostazione predefinita i pulsanti di scorrimento rapido.'
+            ]
+          },
+          {
+            ver: 'v1.1.6',
+            date: '26 nov 2026',
+            latest: false,
+            items: [
+              'Aggiunti avvisi opzionali automatici in-app quando è disponibile un nuovo rilascio (attivabili nelle Impostazioni).',
+              'Potenziata la traduzione in pagina e del testo selezionato con modalità di lettura bilingue e supporto opzionale AI/DeepL cifrato.',
+              'Aggiunta la Guida Configurazione API integrata, rilevamento in tempo reale dei modelli attivi, risoluzione errori e un chiaro avviso di accuratezza.',
+              'Stabilità generale e rifinitura dell\'interfaccia in tutte le lingue.'
+            ]
+          },
+          {
+            ver: 'v1.1.2',
+            date: '26 nov 2026',
+            latest: false,
+            items: [
+              'Migliorata la compatibilità di accesso con Google Sign-In e 2FA nelle app web.',
+              'Corretta la visibilità nella cartella pubblica Download per PDF e file salvati.',
+              'Aggiunti zoom, trascinamento pagina e barra di scorrimento rapido nel visualizzatore PDF integrato.'
+            ]
+          },
+          {
+            ver: 'v1.1.1',
+            date: '26 nov 2026',
+            latest: false,
+            items: [
+              'Migliorati l\'installazione in-app degli aggiornamenti APK e le notifiche cliccabili dei download.',
+              'Ampie ottimizzazioni di prestazioni, memoria ed efficienza della batteria.'
+            ]
+          },
+          {
+            ver: 'v1.1.0',
+            date: '26 nov 2026',
+            latest: false,
+            items: [
+              'Traduzione del testo selezionato in pagina, Modalità Lettura potenziata con RTL automatico e lettura audio.',
+              'Potenziati la Cassaforte Password, gli strumenti di evidenziazione PDF e la gestione non distruttiva dell\'elenco download.'
+            ]
+          },
+          {
+            ver: 'v1.0.0',
+            date: '25 nov 2026 • Prima Stabile',
+            latest: false,
+            items: [
+              'Primo rilascio Android firmato, audio in background ininterrotto ed estensione ufficiale per browser desktop.'
+            ]
+          }
+        ],
+        faqKicker: 'DOMANDE FREQUENTI',
+        faqTitle: 'Fiducia, Verifica e Uso Quotidiano',
+        faqSub: 'Risposte chiare sui confini della privacy, sulla verifica crittografica, sulla Sfocatura Rigorosa e sulla configurazione desktop.',
+        faqs: [
+          ['Cosa significa "0 Byte di Telemetria dello Sviluppatore"? Come funziona la traduzione?', 'RAQİB invia zero cronologia di navigazione, zero ID dispositivo e zero dati analitici a qualsiasi server dello sviluppatore. Solo quando tocchi esplicitamente Traduci invia il testo visibile/selezionato tramite HTTPS all\'endpoint di traduzione senza cookie né account.'],
+          ['Come posso vedere un\'immagine innocua se la Sfocatura Rigorosa la nasconde?', 'Tieni premuta qualsiasi immagine sfocata per sbirciarla in modo nitido (Sbirciata senza Sfocatura); rilascia e tornerà istantaneamente sfocata. Puoi anche inserire i siti affidabili in whitelist con un tocco dal pannello Sfocatura.'],
+          ['Aggiornare a una versione più recente cancellerà i miei segnalibri o le mie password?', 'No. Tutti i rilasci ufficiali condividono il nostro certificato di firma permanente RSA a 4096 bit (SHA-256: F7:0D:88...), quindi puoi installare direttamente sopra senza disinstallare né perdere dati.'],
+          ['Perché l\'APK pesa solo 5.13 MB e come posso verificarne l\'integrità?', 'RAQİB sfrutta il Chromium WebView nativo di Android e l\'ottimizzazione R8 Single-DEX senza alcun bloatware di SDK pubblicitari o di analisi. Puoi verificare sia l\'SHA-256 dell\'APK sia il certificato di firma qui sopra.'],
+          ['Come installo l\'estensione desktop su Edge, Brave o Firefox?', 'Su Microsoft Edge, clicca semplicemente su "Aggiungi a Microsoft Edge" qui sopra per l\'installazione ufficiale con 1 clic dallo store. I pacchetti ZIP firmati/non impacchettati per Brave e Firefox sono inoltre disponibili su GitHub Releases.'],
+          ['Rimuovere una voce dall\'elenco Download di RAQİB elimina il file dal telefono?', 'Mai. A partire dalla v1.1.0, rimuovere un download completato cancella solo la voce della cronologia nell\'app mantenendo il file scaricato al sicuro nella memoria del telefono.']
+        ]
+      },
     };
 
     let currentLang = 'tr';
@@ -2349,8 +3536,9 @@
       const qLang = (params.get('lang') || '').toLowerCase();
       let saved = '';
       try { saved = localStorage.getItem('raqib_site_lang') || ''; } catch (_) {}
-      const nav = (navigator.language || 'tr').slice(0, 2).toLowerCase();
-      const pick = I18N[qLang] ? qLang : (I18N[saved] ? saved : (I18N[nav] ? nav : 'tr'));
+      const navRaw = (navigator.language || 'tr').slice(0, 2).toLowerCase();
+      const nav = (navRaw === 'in') ? 'id' : navRaw;
+      const pick = I18N[qLang === 'in' ? 'id' : qLang] ? (qLang === 'in' ? 'id' : qLang) : (I18N[saved] ? saved : (I18N[nav] ? nav : 'tr'));
       setLang(pick);
       if (location.protocol.startsWith('http') && !location.hostname.endsWith('github.io')) {
         document.querySelectorAll('a[data-dl-target]').forEach(a => {
