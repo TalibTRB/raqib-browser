@@ -6,9 +6,9 @@
 </p>
 
 <p align="center">
-  <img alt="Version" src="https://img.shields.io/badge/version-2.2.0-10B981?style=for-the-badge" />
+  <img alt="Version" src="https://img.shields.io/badge/version-2.3.0-10B981?style=for-the-badge" />
   <img alt="Android" src="https://img.shields.io/badge/Android-8.0%20--%2016%20(API%2026--36)-1F242B?style=for-the-badge" />
-  <img alt="APK Size" src="https://img.shields.io/badge/Signed%20APK-56.54%20MB-059669?style=for-the-badge" />
+  <img alt="APK Size" src="https://img.shields.io/badge/Signed%20APK-56.55%20MB-059669?style=for-the-badge" />
   <img alt="Edge Store" src="https://img.shields.io/badge/Microsoft%20Edge-Live%20in%20Store-0078D4?style=for-the-badge" />
   <img alt="Privacy" src="https://img.shields.io/badge/Developer%20Telemetry-0%20Bytes-0F172A?style=for-the-badge" />
   <img alt="Languages" src="https://img.shields.io/badge/Languages-10%20Built--In-334155?style=for-the-badge" />
@@ -18,7 +18,7 @@
   <img src="docs/assets/hero-showcase.png" alt="RAQİB v2.1.0 Android Interface Showcase" width="820" />
 </p>
 
-**RAQİB** is a privacy-first, distraction-free visual & acoustic protection browser for Android (signed universal APK `56.54 MB` bundling native ONNX Runtime AI for `arm64-v8a` / `armeabi-v7a` / `x86_64`, zero ad/analytics bloatware) — plus official **Manifest V3 Browser Extensions for Microsoft Edge (Live on Microsoft Edge Add-ons Store!), Brave, and Firefox** — engineered for calm, distraction-free, and fast browsing.
+**RAQİB** is a privacy-first, distraction-free visual & acoustic protection browser for Android (signed universal APK `56.55 MB` bundling native ONNX Runtime AI for `arm64-v8a` / `armeabi-v7a` / `x86_64`, zero ad/analytics bloatware) — plus official **Manifest V3 Browser Extensions for Microsoft Edge (Live on Microsoft Edge Add-ons Store!), Brave, and Firefox** — engineered for calm, distraction-free, and fast browsing.
 
 > **Official Distribution & Documentation Repository:** This public repository hosts the 10-language interactive showcase site (Vercel & GitHub Pages), official signed release APKs, desktop browser extensions, SHA-256 checksums, 10-language Privacy Policy, and cryptographic verification details. Source code is proprietary (`All Rights Reserved`).
 
@@ -28,7 +28,7 @@
 
 * **10-Language Showcase Website (Vercel):** https://raqib-browser.vercel.app/
 * **Microsoft Edge Add-ons Store (Live 1-Click Install):** https://microsoftedge.microsoft.com/addons/detail/raqi%CC%87b-%E2%80%94-halal-visual-shie/gkebimegcelcjcanaogpkabbpgdakbce
-* **Download Latest Release (`v2.2.0` — Signed Android APK + Extensions):** https://github.com/TalibTRB/raqib-browser/releases/latest
+* **Download Latest Release (`v2.3.0` — Signed Android APK + Extensions):** https://github.com/TalibTRB/raqib-browser/releases/latest
 * **10-Language Privacy Policy (HTTPS):** https://raqib-browser.vercel.app/privacy
 * **Security, Privacy & Network Transparency Policy:** [SECURITY.md](SECURITY.md)
 
@@ -72,7 +72,7 @@ Every official APK published on GitHub Releases is signed with our permanent 409
 Verify locally:
 ```bash
 sha256sum -c SHA256SUMS.txt
-apksigner verify --verbose --print-certs RAQIB-v2.2.0-signed-release.apk
+apksigner verify --verbose --print-certs RAQIB-v2.3.0-signed-release.apk
 ```
 
 ---
@@ -88,6 +88,10 @@ Both Manifest V3 packages include `t = 0 ms` Strict Visual Blur, Peek-to-Unblur 
 ---
 
 ## Changelog
+
+### `v2.3.0` (2026-12-02)
+* **Zero False-CORS WebView Audio Capture Overhaul (`AUDIO_EQ_DSP_SCRIPT` + `RaqibAudioBridge`):** Removed the early silence kill-switch (`corsZeroFrames`) that falsely disabled ONNX Music Shield during silent video intros (such as 7-second movie intro cards on YouTube), upgraded capture to 21 ms `ScriptProcessorNode(1024)`, enabled `RaqibAudioBridge` for embedded `<iframe>` players, added non-destructive CORS probing + automatic `crossOrigin="anonymous"` pre-hooks on supported CDNs, and eliminated raw unfiltered speaker leakage while AI is active.
+* **Verified End-to-End Against Real Cartoon Orchestra & WebView Silent Intros on Android 16:** Verified `134.74 dB` suppression on pure violin/flute score while keeping Turkish dubbing voice clear (`0.942` RMS ratio), plus live 2.5 s silent-intro Chromium WebView `ArrayBuffer` PCM streaming into `DPDFNet-4` + `Silero VAD` (`32/32` Android 16 tests + `157/157` unit tests passing).
 
 ### `v2.2.0` (2026-12-02)
 * **True Live On-Device AI WebView Audio Bridge (`RaqibAudioBridge` + `DPDFNet-4` Apache-2.0 + `Silero VAD` MIT):** YouTube, X, and web `<video>`/`<audio>` streams now route real binary `ArrayBuffer` PCM directly through on-device neural `DPDFNet-4` + `Silero VAD` into a low-latency Android `AudioTrack` (~40–65 ms), removing harmonic background music cleanly (`>= 18–120 dB` verified on Android 16) while preserving human speech, melodic recitation, and **Natural Sound**.

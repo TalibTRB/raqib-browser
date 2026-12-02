@@ -4,16 +4,17 @@
 
 | Version | Supported |
 | :--- | :--- |
-| `2.2.x` | Yes (Active Release — `v2.2.0`, `versionCode 43`) |
-| `2.1.x` | Security maintenance — please upgrade to `v2.2.0` |
-| `2.0.x` | Security maintenance — please upgrade to `v2.2.0` |
-| `1.6.x` | Security maintenance — please upgrade to `v2.2.0` |
-| `1.5.x` | Security maintenance — please upgrade to `v2.2.0` |
-| `1.4.x` | Security maintenance — please upgrade to `v2.2.0` |
-| `1.3.x` | Security maintenance — please upgrade to `v2.2.0` |
-| `1.2.x` | Security maintenance — please upgrade to `v2.2.0` |
-| `1.1.x` | Security maintenance — please upgrade to `v2.2.0` |
-| `1.0.x` | Security maintenance — please upgrade to `v2.2.0` |
+| `2.3.x` | Yes (Active Release — `v2.3.0`, `versionCode 44`) |
+| `2.2.x` | Security maintenance — please upgrade to `v2.3.0` |
+| `2.1.x` | Security maintenance — please upgrade to `v2.3.0` |
+| `2.0.x` | Security maintenance — please upgrade to `v2.3.0` |
+| `1.6.x` | Security maintenance — please upgrade to `v2.3.0` |
+| `1.5.x` | Security maintenance — please upgrade to `v2.3.0` |
+| `1.4.x` | Security maintenance — please upgrade to `v2.3.0` |
+| `1.3.x` | Security maintenance — please upgrade to `v2.3.0` |
+| `1.2.x` | Security maintenance — please upgrade to `v2.3.0` |
+| `1.1.x` | Security maintenance — please upgrade to `v2.3.0` |
+| `1.0.x` | Security maintenance — please upgrade to `v2.3.0` |
 | `< 1.0.0` | Pre-launch development builds (unsupported) |
 
 ## Official Release Signing Verification
