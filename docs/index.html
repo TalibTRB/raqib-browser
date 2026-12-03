@@ -3,22 +3,22 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>RAQİB — Halal Visual Browser for Android (v1.0.1)</title>
-  <meta name="description" content="Privacy-first Android browser (56.55 MB universal APK with on-device ONNX Runtime AI) offering t=0ms zero-flash strict visual blur, Dual-Layer AI Music Shield, mandatory Halal Shield, fast Aho-Corasick AdBlock, native in-page translation, and 100% on-device privacy." />
+  <title>RAQİB — %100 Ücretsiz Helal Görsel &amp; AI Müzik Kalkanı Tarayıcısı (v1.0.1)</title>
+  <meta name="description" content="100% Free, zero-telemetry Android browser (56.55 MB APK) + Official Microsoft Edge &amp; Firefox Add-ons: On-Device AI Music Shield (Müzik Kalkanı / Musikblocker / -135 dB), t=0ms Strict Visual Blur, Halal Shield, AdBlock &amp; 10 languages." />
   <meta name="theme-color" content="#060A0F" />
   <link rel="icon" type="image/png" href="./assets/favicon.png" />
   <link rel="apple-touch-icon" href="./assets/raqib-icon.png" />
 
   <!-- OpenGraph / Social Preview (WhatsApp, Telegram, X, Vercel) -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="RAQİB — Halal Visual Browser for Android" />
-  <meta property="og:description" content="Zero-flash strict visual blur, fast ad & tracker shield, native in-page translation, and 100% on-device privacy in 10 languages (TR • EN • AR • KU • DE • ID • MS • ES • FR • IT)." />
+  <meta property="og:title" content="RAQİB — 100% Free Visual &amp; AI Music Shield Browser" />
+  <meta property="og:description" content="100% Free forever: On-Device AI Music Shield (-135 dB instruments, fluent speech &amp; natural SFX preserved), t=0ms Strict Visual Blur, Official Edge &amp; Firefox Add-ons, 0 Byte Telemetry in 10 languages." />
   <meta property="og:image" content="./assets/og-preview.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="RAQİB — Halal Visual Browser for Android" />
-  <meta name="twitter:description" content="Browse with purpose. Protect your gaze. Signed Android APK with offline AI Music Shield, 10 languages, zero telemetry." />
+  <meta name="twitter:title" content="RAQİB — 100% Free Visual &amp; AI Music Shield Browser" />
+  <meta name="twitter:description" content="100% Free • Offline AI Music Shield (Music Blocker) • Zero-Flash Visual Blur • Official Edge &amp; Firefox Extensions • Zero Telemetry." />
   <meta name="twitter:image" content="./assets/og-preview.png" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -779,6 +779,274 @@
       line-height: 1.62;
     }
 
+
+    /* 100% Free Chip, Firefox Store Button & Flagship AI Music Shield Section */
+    .free-chip {
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.22), rgba(245, 158, 11, 0.18));
+      border: 1px solid rgba(52, 211, 153, 0.48);
+      color: #fef3c7;
+      letter-spacing: 0.03em;
+    }
+    .btn-firefox {
+      background: linear-gradient(135deg, #ff7139 0%, #e66000 100%);
+      color: #ffffff;
+      border: 1px solid rgba(255, 148, 77, 0.45);
+      box-shadow: 0 10px 28px rgba(230, 96, 0, 0.28);
+    }
+    .btn-firefox:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 34px rgba(255, 113, 57, 0.4);
+    }
+    .dl-free-banner {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 11px 14px;
+      border-radius: 13px;
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.14), rgba(245, 158, 11, 0.09));
+      border: 1px solid rgba(52, 211, 153, 0.34);
+      color: #ecfdf5;
+      font-size: 0.87rem;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+
+    /* Music Shield Spotlight Panel */
+    .music-shield-panel {
+      position: relative;
+      background:
+        radial-gradient(ellipse 85% 65% at 50% 0%, rgba(16, 185, 129, 0.16), transparent 65%),
+        radial-gradient(ellipse 55% 45% at 95% 90%, rgba(56, 189, 248, 0.11), transparent 60%),
+        rgba(11, 17, 26, 0.88);
+      border: 1px solid rgba(16, 185, 129, 0.38);
+      border-radius: var(--radius-xl);
+      padding: 28px;
+      backdrop-filter: blur(20px);
+      box-shadow: 0 28px 68px rgba(0, 0, 0, 0.56), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+      overflow: hidden;
+    }
+    .ms-pipeline {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr auto 1.2fr;
+      gap: 14px;
+      align-items: center;
+      margin-bottom: 24px;
+    }
+    .ms-stage, .ms-core {
+      background: rgba(6, 10, 16, 0.84);
+      border: 1px solid rgba(148, 163, 184, 0.18);
+      border-radius: 18px;
+      padding: 18px;
+      height: 100%;
+    }
+    .ms-core {
+      border-color: rgba(16, 185, 129, 0.45);
+      background: radial-gradient(circle at 50% 25%, rgba(16, 185, 129, 0.15), rgba(6, 10, 16, 0.92));
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    .ms-stage-label {
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--emerald-bright);
+      margin-bottom: 6px;
+    }
+    html[dir="rtl"] .ms-stage-label { letter-spacing: 0; }
+    .ms-stage h3, .ms-core h3 {
+      margin: 0 0 6px;
+      font-size: 1rem;
+      font-weight: 800;
+      color: var(--text);
+    }
+    .ms-stage p, .ms-core p {
+      margin: 0;
+      font-size: 0.84rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+    .ms-wave {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 4px;
+      height: 44px;
+      margin: 14px 0 8px;
+      padding: 6px 10px;
+      border-radius: 10px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.06);
+    }
+    .ms-wave span {
+      display: block;
+      width: 100%;
+      border-radius: 99px;
+      background: linear-gradient(180deg, #f59e0b 0%, #34d399 100%);
+      animation: msWave 1.5s ease-in-out infinite;
+    }
+    .ms-wave span:nth-child(odd) { background: linear-gradient(180deg, #38bdf8 0%, #10b981 100%); }
+    .ms-wave span:nth-child(2n) { animation-delay: 0.18s; height: 78%; }
+    .ms-wave span:nth-child(3n) { animation-delay: 0.34s; height: 55%; }
+    .ms-wave span:nth-child(5n) { animation-delay: 0.52s; height: 92%; }
+    .ms-wave span:first-child { height: 42%; }
+    .ms-wave span:last-child { height: 64%; }
+    @keyframes msWave {
+      0%, 100% { transform: scaleY(0.55); opacity: 0.72; }
+      50% { transform: scaleY(1); opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .ms-wave span { animation: none; }
+    }
+    .ms-core-emblem {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.25), rgba(5, 150, 105, 0.16));
+      border: 1px solid rgba(52, 211, 153, 0.55);
+      color: var(--emerald-bright);
+      margin-bottom: 10px;
+      box-shadow: 0 0 24px rgba(16, 185, 129, 0.25);
+    }
+    .ms-model-tags {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 6px;
+      margin-top: 12px;
+    }
+    .ms-chip {
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.13);
+      border: 1px solid rgba(16, 185, 129, 0.3);
+      color: var(--emerald-light);
+      direction: ltr;
+    }
+    .ms-flow-arrow {
+      display: grid;
+      place-items: center;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background: rgba(16, 185, 129, 0.14);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      color: var(--emerald-bright);
+      font-weight: 800;
+      font-size: 1rem;
+    }
+    html[dir="rtl"] .ms-flow-arrow { transform: scaleX(-1); }
+
+    .ms-meters {
+      display: grid;
+      gap: 11px;
+      margin-top: 10px;
+    }
+    .ms-meter-row { display: grid; gap: 5px; }
+    .ms-meter-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--text-soft);
+    }
+    .ms-badge-pass { color: var(--emerald-bright); font-size: 0.75rem; }
+    .ms-badge-sfx { color: var(--sky); font-size: 0.75rem; }
+    .ms-badge-cut { color: #fda4af; font-size: 0.75rem; }
+    .ms-meter-track {
+      height: 8px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.06);
+      overflow: hidden;
+    }
+    .ms-meter-fill {
+      height: 100%;
+      border-radius: 999px;
+    }
+    .ms-meter-fill.voice { width: 96%; background: linear-gradient(90deg, #10b981, #34d399); }
+    .ms-meter-fill.sfx { width: 84%; background: linear-gradient(90deg, #0ea5e9, #38bdf8); }
+    .ms-meter-fill.music { width: 4%; background: linear-gradient(90deg, #f43f5e, #fb7185); }
+
+    .ms-cards-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+    .ms-card {
+      background: rgba(6, 10, 16, 0.72);
+      border: 1px solid rgba(148, 163, 184, 0.16);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+    .ms-card:hover {
+      border-color: var(--border-strong);
+      transform: translateY(-2px);
+    }
+    .ms-card-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      background: rgba(16, 185, 129, 0.14);
+      border: 1px solid rgba(16, 185, 129, 0.34);
+      color: var(--emerald-bright);
+    }
+    .ms-card h4 {
+      margin: 0 0 6px;
+      font-size: 0.99rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .ms-card p {
+      margin: 0;
+      font-size: 0.87rem;
+      color: var(--muted);
+      line-height: 1.56;
+    }
+    .ms-footer-strip {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding-top: 18px;
+      border-top: 1px solid rgba(148, 163, 184, 0.16);
+    }
+    .ms-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .ms-trust-pill {
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      color: var(--text-soft);
+    }
+
     @media (max-width: 980px) {
       .nav-links { display: none; }
       .metrics-grid { grid-template-columns: repeat(2, 1fr); }
@@ -788,6 +1056,10 @@
       .desktop-spotlight { grid-template-columns: 1fr; }
       .changelog-grid { grid-template-columns: 1fr; }
       .faq-grid { grid-template-columns: 1fr; }
+      .ms-pipeline { grid-template-columns: 1fr; }
+      .ms-flow-arrow { transform: rotate(90deg); margin: 0 auto; }
+      html[dir="rtl"] .ms-flow-arrow { transform: rotate(90deg); }
+      .ms-cards-grid { grid-template-columns: 1fr; }
     }
     @media (max-width: 640px) {
       .hero { padding-top: 38px; }
@@ -806,8 +1078,10 @@
         <img class="brand-icon" src="./assets/raqib-icon.png" alt="RAQİB Emblem" />
         <span class="brand-wordmark">RAQİB</span>
         <span class="ver-chip">v1.0.1</span>
+        <span class="free-chip" data-i18n="freeChip">%100 Ücretsiz</span>
       </a>
       <nav class="nav-links" aria-label="Primary">
+        <a href="#music-shield" data-i18n="navMusic">Müzik Kalkanı</a>
         <a href="#gallery" data-i18n="navGallery">Arayüz</a>
         <a href="#features" data-i18n="navFeatures">Özellikler</a>
         <a href="#desktop" data-i18n="navDesktop">Masaüstü</a>
@@ -850,6 +1124,10 @@
           <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
           <span data-i18n="ctaEdgeStore">Microsoft Edge'e Ekle (Canlı)</span>
         </a>
+        <a class="btn btn-firefox" href="https://addons.mozilla.org/firefox/addon/raqib-halal-visual-shield/" target="_blank" rel="noopener">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+          <span data-i18n="ctaFirefoxStore">Firefox'a Ekle (Canlı)</span>
+        </a>
         <a class="btn btn-glass" href="https://github.com/TalibTRB/raqib-browser/releases/latest" target="_blank" rel="noopener">
           <span data-i18n="ctaReleases">GitHub Releases &amp; SHA-256</span>
         </a>
@@ -868,20 +1146,98 @@
     <!-- Engineering Metrics Strip -->
     <section class="metrics-grid" aria-label="Highlights">
       <div class="metric-card">
-        <div class="metric-val">t = 0 ms</div>
-        <div class="metric-label" data-i18n="m1">Sıfır Flaş Katı Görsel Blur</div>
+        <div class="metric-val" data-i18n="m1Val">%100</div>
+        <div class="metric-label" data-i18n="m1">Tamamen Ücretsiz • Abonelik Yok</div>
       </div>
       <div class="metric-card">
-        <div class="metric-val">56.55 MB</div>
-        <div class="metric-label" data-i18n="m2">3-ABI Yerel ONNX AI APK</div>
+        <div class="metric-val">t = 0 ms</div>
+        <div class="metric-label" data-i18n="m2">Sıfır Flaş Katı Görsel Blur</div>
+      </div>
+      <div class="metric-card">
+        <div class="metric-val">-135 dB</div>
+        <div class="metric-label" data-i18n="m3">AI Müzik Kalkanı (Cihaz İçi)</div>
       </div>
       <div class="metric-card">
         <div class="metric-val">0 Byte</div>
-        <div class="metric-label" data-i18n="m3">Geliştirici Telemetrisi</div>
+        <div class="metric-label" data-i18n="m4">Geliştirici Telemetrisi • 10 Dil</div>
       </div>
-      <div class="metric-card">
-        <div class="metric-val">10 Dil</div>
-        <div class="metric-label" data-i18n="m4">TR • EN • AR (RTL) • KU • DE • ID • MS • ES • FR • IT</div>
+    </section>
+
+
+    <!-- Dedicated AI Music Shield Showcase Section -->
+    <section id="music-shield" class="block">
+      <div class="section-head">
+        <span class="section-kicker" data-i18n="msKicker">ÇEVRİMDIŞI YAPAY ZEKÂ MÜZİK ENGELLEYİCİ • 100% ÜCRETSİZ</span>
+        <h2 data-i18n="msTitle">Cihaz İçi Yapay Zekâ Müzik Kalkanı</h2>
+        <p data-i18n="msSub">Müslüman kullanıcıların en çok talep ettiği özellik için sıfırdan tasarlandı: YouTube, X ve web videolarındaki arka plan çalgı ve fon müziklerini gerçek zamanlı yok ederken insan sesini akıcı biçimde, ayak sesi ve doğal sesleri bozmadan korur.</p>
+      </div>
+
+      <div class="music-shield-panel">
+        <div class="ms-pipeline">
+          <div class="ms-stage">
+            <div class="ms-stage-label">01 • INPUT STREAM</div>
+            <h3 data-i18n="msPipeInTitle">Karışık Video Sesi</h3>
+            <p data-i18n="msPipeInSub">YouTube, X, HLS ve HTML5 medya akışı (48 kHz → 16 kHz PCM)</p>
+            <div class="ms-wave" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+
+          <div class="ms-flow-arrow" aria-hidden="true">→</div>
+
+          <div class="ms-core">
+            <div class="ms-core-emblem">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12h6"/><path d="M12 9v6"/></svg>
+            </div>
+            <h3 data-i18n="msPipeAiTitle">ONNX AI Motoru</h3>
+            <p data-i18n="msPipeAiSub">160 ms ileri bakışlı (Lookahead), fail-closed cihaz içi ayrıştırma</p>
+            <div class="ms-model-tags">
+              <span class="ms-chip">DPDFNet-4</span>
+              <span class="ms-chip">521-Class YAMNet</span>
+              <span class="ms-chip">Silero VAD</span>
+            </div>
+          </div>
+
+          <div class="ms-flow-arrow" aria-hidden="true">→</div>
+
+          <div class="ms-stage">
+            <div class="ms-stage-label">02 • CLEAN OUTPUT</div>
+            <h3 data-i18n="msPipeOutTitle">Akıllı Çıkış Dengesi</h3>
+            <div class="ms-meters">
+              <div class="ms-meter-row">
+                <div class="ms-meter-top">
+                  <span data-i18n="msMeterVoice">İnsan Konuşması</span>
+                  <span class="ms-badge-pass" data-i18n="msMeterVoiceBadge">Net &amp; Akıcı (0.94–1.01x)</span>
+                </div>
+                <div class="ms-meter-track"><div class="ms-meter-fill voice"></div></div>
+              </div>
+              <div class="ms-meter-row">
+                <div class="ms-meter-top">
+                  <span data-i18n="msMeterSfx">Doğal Sesler (Ayak Sesi / Rüzgâr)</span>
+                  <span class="ms-badge-sfx" data-i18n="msMeterSfxBadge">Korunuyor (%80+)</span>
+                </div>
+                <div class="ms-meter-track"><div class="ms-meter-fill sfx"></div></div>
+              </div>
+              <div class="ms-meter-row">
+                <div class="ms-meter-top">
+                  <span data-i18n="msMeterMusic">Çalgı &amp; Fon Müzikleri</span>
+                  <span class="ms-badge-cut" data-i18n="msMeterMusicBadge">Engellendi (-135 dB)</span>
+                </div>
+                <div class="ms-meter-track"><div class="ms-meter-fill music"></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="msCardsGrid" class="ms-cards-grid"></div>
+
+        <div class="ms-footer-strip">
+          <div id="msTrustStrip" class="ms-pills"></div>
+          <a class="btn btn-primary" data-dl-target="apk" href="https://github.com/TalibTRB/raqib-browser/releases/download/v1.0.1/RAQIB-v1.0.1-signed-release.apk">
+            <span data-i18n="msCta">RAQİB'i Ücretsiz İndir (v1.0.1)</span>
+          </a>
+        </div>
       </div>
     </section>
 
@@ -931,11 +1287,11 @@
             <a class="btn btn-edge" href="https://microsoftedge.microsoft.com/addons/detail/raqi%CC%87b-%E2%80%94-halal-visual-shie/gkebimegcelcjcanaogpkabbpgdakbce" target="_blank" rel="noopener">
               <span data-i18n="ctaEdgeStore">Microsoft Edge'e Ekle (Canlı)</span>
             </a>
+            <a class="btn btn-firefox" href="https://addons.mozilla.org/firefox/addon/raqib-halal-visual-shield/" target="_blank" rel="noopener">
+              <span data-i18n="ctaFirefoxStore">Firefox'a Ekle (Canlı)</span>
+            </a>
             <a class="btn btn-glass" data-dl-target="ext-edge" href="https://github.com/TalibTRB/raqib-browser/releases/download/v1.0.1/RAQIB-Extension-v1.0.0-Edge-Brave.zip">
               <span>Brave / Edge (.zip)</span>
-            </a>
-            <a class="btn btn-glass" data-dl-target="ext-firefox" href="https://github.com/TalibTRB/raqib-browser/releases/download/v1.0.1/RAQIB-Extension-v1.0.0-Firefox.zip">
-              <span>Firefox (.zip)</span>
             </a>
           </div>
         </div>
@@ -959,6 +1315,9 @@
           <p class="lead" data-i18n="dlLead">
             Doğrudan GitHub Releases üzerinden indirin ve aşağıdaki SHA-256 özetleriyle dosyanın değiştirilmediğini saniyeler içinde doğrulayın.
           </p>
+          <div class="dl-free-banner" data-i18n="dlFreeBanner">
+            ✓ %100 Ücretsiz &amp; Reklamsız: AI Müzik Kalkanı, Katı Blur ve tüm araçlar abonelik veya ücretli duvar olmadan sonsuza dek ücretsizdir.
+          </div>
 
           <div class="hash-box">
             <div class="hash-head">
@@ -991,6 +1350,9 @@
             <div class="cta-group" style="justify-content: flex-start; margin: 0;">
               <a class="btn btn-edge" href="https://microsoftedge.microsoft.com/addons/detail/raqi%CC%87b-%E2%80%94-halal-visual-shie/gkebimegcelcjcanaogpkabbpgdakbce" target="_blank" rel="noopener">
                 <span data-i18n="ctaEdgeStoreShort">Microsoft Edge Store (Canlı)</span>
+              </a>
+              <a class="btn btn-firefox" href="https://addons.mozilla.org/firefox/addon/raqib-halal-visual-shield/" target="_blank" rel="noopener">
+                <span data-i18n="ctaFirefoxStoreShort">Firefox Add-ons (Canlı)</span>
               </a>
               <a class="btn btn-glass" data-dl-target="ext-edge" href="https://github.com/TalibTRB/raqib-browser/releases/download/v1.0.1/RAQIB-Extension-v1.0.0-Edge-Brave.zip">
                 <span>Edge &amp; Brave (.zip • 48 KB)</span>
@@ -1054,6 +1416,7 @@
           <a href="./privacy.html?lang=ku">Nepenî (KU)</a>
           <a href="./privacy.html?lang=de">Datenschutz (DE)</a>
           <a href="https://microsoftedge.microsoft.com/addons/detail/raqi%CC%87b-%E2%80%94-halal-visual-shie/gkebimegcelcjcanaogpkabbpgdakbce" target="_blank" rel="noopener">Microsoft Edge Add-ons</a>
+          <a href="https://addons.mozilla.org/firefox/addon/raqib-halal-visual-shield/" target="_blank" rel="noopener">Firefox Add-ons</a>
           <a href="https://github.com/TalibTRB/raqib-browser/releases/latest" target="_blank" rel="noopener">GitHub Releases</a>
         </div>
       </div>
@@ -1085,7 +1448,11 @@
       book: '<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>',
       hijri: '<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="3"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>',
       audio: '<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>',
-      sliders: '<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg>'
+      sliders: '<svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg>',
+      wave: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12h3l2-6 4 12 3-8 2 2h6"/></svg>',
+      voice: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="22"/></svg>',
+      lookahead: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>',
+      offline: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 9h6v6H9z"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M1 9h3M1 15h3M20 9h3M20 15h3"/></svg>'
     };
 
     const SHOT_FILES = [
@@ -2364,6 +2731,697 @@
       },
     };
 
+
+    const I18N_V101_EXT = {
+  "tr": {
+    "docTitle": "RAQİB — %100 Ücretsiz Helal Görsel & AI Müzik Kalkanı Tarayıcısı (v1.0.1)",
+    "freeChip": "%100 Ücretsiz",
+    "navMusic": "Müzik Kalkanı",
+    "ctaFirefoxStore": "Firefox'a Ekle (Canlı)",
+    "ctaFirefoxStoreShort": "Firefox Add-ons (Canlı)",
+    "heroBadge": "v1.0.1 • %100 Ücretsiz • AI Müzik Kalkanı • 56.55 MB İmzalı APK • Android 8.0–16",
+    "heroSub": "RAQİB; tamamen ücretsiz, reklamsız ve cihaz içi yapay zekâ Müzik Kalkanı (-135 dB enstrüman engelleme), t=0ms Katı Görsel Blur, zorunlu Helal Kalkan ve resmî Edge / Firefox eklentileriyle gelen mahremiyet odaklı tarayıcıdır.",
+    "heroMeta": "%100 Ücretsiz & Aboneliksiz • Kalıcı 4096-bit RSA imzalı • 0 Byte telemetri • 10 Yerleşik Dil",
+    "m1Val": "%100",
+    "m1": "Tamamen Ücretsiz • Abonelik Yok",
+    "m2": "Sıfır Flaş Katı Görsel Blur",
+    "m3": "AI Müzik Kalkanı (Cihaz İçi)",
+    "m4": "Geliştirici Telemetrisi • 10 Dil",
+    "deskStoreBadge": "Microsoft Edge & Firefox Mağazalarında Canlı",
+    "deskPt1": "Resmî Microsoft Edge ve Mozilla Firefox Mağazalarından tek tıkla kurulum ve otomatik güncelleme.",
+    "dlFreeBanner": "✓ %100 Ücretsiz & Reklamsız: AI Müzik Kalkanı, Katı Blur ve tüm araçlar abonelik veya ücretli duvar olmadan sonsuza dek ücretsizdir.",
+    "msKicker": "ÇEVRİMDIŞI YAPAY ZEKÂ MÜZİK ENGELLEYİCİ • 100% ÜCRETSİZ",
+    "msTitle": "Cihaz İçi Yapay Zekâ Müzik Kalkanı",
+    "msSub": "Müslüman kullanıcıların en çok talep ettiği özellik için sıfırdan tasarlandı: YouTube, X ve web videolarındaki arka plan çalgı ve fon müziklerini gerçek zamanlı yok ederken insan sesini akıcı biçimde, ayak sesi ve doğal sesleri bozmadan korur.",
+    "msPipeInTitle": "Karışık Video Sesi",
+    "msPipeInSub": "YouTube, X, HLS ve HTML5 medya akışı (48 kHz → 16 kHz PCM)",
+    "msPipeAiTitle": "ONNX AI Motoru",
+    "msPipeAiSub": "160 ms ileri bakışlı (Lookahead), fail-closed cihaz içi ayrıştırma",
+    "msPipeOutTitle": "Akıllı Çıkış Dengesi",
+    "msMeterVoice": "İnsan Konuşması",
+    "msMeterVoiceBadge": "Net & Akıcı (0.94–1.01x)",
+    "msMeterSfx": "Doğal Sesler (Ayak Sesi / Rüzgâr)",
+    "msMeterSfxBadge": "Korunuyor (%80+)",
+    "msMeterMusic": "Çalgı & Fon Müzikleri",
+    "msMeterMusicBadge": "Engellendi (-135 dB)",
+    "msCards": [
+      [
+        "wave",
+        "Gerçek Zamanlı Enstrüman Yok Etme (-135 dB)",
+        "DPDFNet-4 konuşma ayrıştırma ağı ve 521 sınıflı YAMNet akustik algılayıcı ile keman, piyano, gitar ve ritimli fon müziklerini gerçek zamanlı bastırır; istenirse Spleeter Stüdyo moduyla çevrimdışı 2-kanal tam ayrım sunar."
+      ],
+      [
+        "voice",
+        "Akıcı Konuşma & Korunan Doğal Sesler",
+        "Silero VAD konuşma koruma zarfı hece aralarında sesi kesmez; konuşma aktifken asla ham ses sızdırmaz. Yalnızca enstrüman yokken ayak sesi, darbe ve rüzgâr gibi doğal seslerin geçmesine izin verir."
+      ],
+      [
+        "lookahead",
+        "+10 sn Sarma & Açılışta Sıfır Sızıntı",
+        "160 ms ileri bakış tamponu ve fail-closed başlangıç/sarma kilidi sayesinde videoya ilk girişte veya +10 sn ileri sarmada bile müzik notası dışarı sızmaz; hafif piyano araları 2.4 sn kuyruk kilidiyle tutulur."
+      ],
+      [
+        "offline",
+        "%100 Cihaz İçi, Çevrimdışı & Tamamen Ücretsiz",
+        "Ses veriniz telefonunuzdan asla dışarı çıkmaz. Sunucuya yükleme, abonelik ücreti, dakika limiti veya ücretli \"Pro\" sürüm yoktur; herkes için tamamen ücretsizdir."
+      ]
+    ],
+    "msTrustPills": [
+      "YouTube & X Uyumlu",
+      "Tam Uzunluk Media3 Desteği",
+      "0 ms / Sadece Cihaz İçi",
+      "Abonelik / Kota Yok",
+      "%100 Ücretsiz"
+    ],
+    "msCta": "RAQİB'i Ücretsiz İndir (v1.0.1)",
+    "faq4Answer": "Microsoft Edge veya Mozilla Firefox kullanıyorsanız yukarıdaki resmî mağaza butonlarından 1 tıkla doğrudan kurabilirsiniz. Brave ve diğer Chromium tarayıcılar için hazır .zip paketi de GitHub Releases üzerindedir.",
+    "faq6": [
+      "Müzik Kalkanı (Music Shield) gerçekten ücretsiz mi, sesi sunucuya gönderiyor mu?",
+      "Evet, Müzik Kalkanı ve tüm diğer koruma modülleri %100 ücretsizdir (ücretli plan veya dakika sınırı yoktur). DPDFNet-4, YAMNet ve Silero VAD modelleri tamamen telefonunuzun kendi işlemcisi üzerinde çevrimdışı çalışır; sesiniz asla sunucuya gönderilmez."
+    ]
+  },
+  "en": {
+    "docTitle": "RAQİB — 100% Free Visual & AI Music Shield Browser (v1.0.1)",
+    "freeChip": "100% Free",
+    "navMusic": "Music Shield",
+    "ctaFirefoxStore": "Add to Firefox (Live)",
+    "ctaFirefoxStoreShort": "Firefox Add-ons (Live)",
+    "heroBadge": "v1.0.1 • 100% Free Forever • AI Music Shield • 56.55 MB Signed APK • Android 8.0–16",
+    "heroSub": "RAQİB is a 100% free, ad-free, zero-telemetry Android browser and official Edge / Firefox add-on ecosystem featuring On-Device AI Music Shield (-135 dB instrument removal), t=0ms Strict Visual Blur, Halal Shield, and AdBlock.",
+    "heroMeta": "100% Free Forever • Permanent 4096-bit RSA signed • 0 Byte developer telemetry • 10 Languages",
+    "m1Val": "100%",
+    "m1": "Completely Free • No Paywalls",
+    "m2": "Zero-Flash Strict Visual Blur",
+    "m3": "AI Music Shield (On-Device)",
+    "m4": "Developer Telemetry • 10 Languages",
+    "deskStoreBadge": "Live on Microsoft Edge & Mozilla Firefox Stores",
+    "deskPt1": "Official 1-click install & automatic updates from both Microsoft Edge Add-ons and Mozilla Firefox Add-ons.",
+    "dlFreeBanner": "✓ 100% Free & Ad-Free Forever: AI Music Shield, Strict Visual Blur, and all features include zero subscriptions, limits, or paywalls.",
+    "msKicker": "OFFLINE AI MUSIC BLOCKER • 100% FREE FOREVER",
+    "msTitle": "On-Device AI Music Shield",
+    "msSub": "Built specifically for one of the Muslim community’s most requested features: eliminates background instruments and soundtrack music from YouTube, X, and web videos in real time while keeping human speech fluent and natural sounds intact.",
+    "msPipeInTitle": "Mixed Video Audio",
+    "msPipeInSub": "YouTube, X, HLS & HTML5 streams (48 kHz → 16 kHz PCM)",
+    "msPipeAiTitle": "ONNX AI Engine",
+    "msPipeAiSub": "160 ms lookahead ring with fail-closed on-device neural filtering",
+    "msPipeOutTitle": "Smart Output Balance",
+    "msMeterVoice": "Human Speech",
+    "msMeterVoiceBadge": "Clear & Fluent (0.94–1.01x)",
+    "msMeterSfx": "Natural SFX (Footsteps / Wind)",
+    "msMeterSfxBadge": "Preserved (80%+)",
+    "msMeterMusic": "Musical Instruments & OST",
+    "msMeterMusicBadge": "Suppressed (-135 dB)",
+    "msCards": [
+      [
+        "wave",
+        "Real-Time Instrument Suppression (-135 dB)",
+        "Combines DPDFNet-4 neural accompaniment separation with 521-class YAMNet instrument sensing to crush violins, piano, drums, and soundtracks live, plus optional Spleeter 2-Stem Studio mode for full-file offline playback."
+      ],
+      [
+        "voice",
+        "Fluent Speech & Non-Musical SFX Preservation",
+        "Silero VAD keeps syllable pauses smooth without chopping dialogue, never passes raw audio while speech is active, and restores natural non-musical sounds (footsteps, impacts, wind) whenever instruments are absent."
+      ],
+      [
+        "lookahead",
+        "Zero Leakage on Startup & +10s Seeking",
+        "A 160 ms audio lookahead buffer paired with fail-closed startup/post-seek locking prevents first-note blasts after seeking, while a 2.4 s lock bridges quiet piano intervals smoothly."
+      ],
+      [
+        "offline",
+        "100% On-Device, Offline & Completely Free",
+        "Not a single audio frame ever leaves your phone. No server uploads, no monthly subscription, no minute quotas, and no \"Pro\" paywall — 100% free for everyone."
+      ]
+    ],
+    "msTrustPills": [
+      "YouTube & X Ready",
+      "Full-Length Media3 Player",
+      "100% Local Processing",
+      "No Quotas or Paywalls",
+      "100% Free"
+    ],
+    "msCta": "Download RAQİB Free (v1.0.1)",
+    "faq4Answer": "On Microsoft Edge or Mozilla Firefox, simply click the official Edge Add-ons or Firefox Add-ons buttons above for 1-click store installation. A ZIP package for Brave / Chromium is also available on GitHub Releases.",
+    "faq6": [
+      "Is AI Music Shield really 100% free, and does it send audio to any server?",
+      "Yes — AI Music Shield and every single feature in RAQİB are 100% free forever with zero paywalls or minute caps. DPDFNet-4, YAMNet, and Silero VAD execute completely offline on your phone’s own CPU; audio never leaves your device."
+    ]
+  },
+  "ar": {
+    "docTitle": "راقب (RAQİB) — متصفح مجاني 100% للتمويه البصري ودرع الموسيقى بالذكاء الاصطناعي (v1.0.1)",
+    "freeChip": "مجاني 100%",
+    "navMusic": "درع الموسيقى",
+    "ctaFirefoxStore": "أضف إلى Firefox (مباشر)",
+    "ctaFirefoxStoreShort": "متجر Firefox (مباشر)",
+    "heroBadge": "v1.0.1 • مجاني 100% • درع الموسيقى AI • 56.55 MB موقّع • أندرويد 8.0–16",
+    "heroSub": "راقب (RAQİB) متصفح أندرويد مجاني 100% وخالٍ من الإعلانات مع درع الموسيقى المحلي بالذكاء الاصطناعي (-135 dB لعزل الآلات الموسيقية)، وتمويه بصري صارم t=0ms، ودرع حلال، وإضافة رسمية على متجري Edge و Firefox.",
+    "heroMeta": "مجاني 100% للأبد • موقّع بمفتاح RSA دائم 4096-bit • 0 بايت تتبع • 10 لغات مدمجة",
+    "m1Val": "100%",
+    "m1": "مجاني بالكامل • بدون اشتراكات",
+    "m2": "تمويه بصري صارم بلا وميض",
+    "m3": "درع الموسيقى AI (محلي بالكامل)",
+    "m4": "تتبع للمطور • 10 لغات مدمجة",
+    "deskStoreBadge": "متوفرة رسمياً على متجري Microsoft Edge و Firefox",
+    "deskPt1": "تثبيت رسمي بنقرة واحدة وتحديث تلقائي من متجر Microsoft Edge Add-ons ومتجر Mozilla Firefox Add-ons.",
+    "dlFreeBanner": "✓ مجاني 100% وخالٍ من الإعلانات للأبد: درع الموسيقى AI والتمويه الصارم وجميع الأدوات مجانية بالكامل دون اشتراك أو حدود استخدام.",
+    "msKicker": "حاجب موسيقى محلي بالذكاء الاصطناعي • مجاني 100%",
+    "msTitle": "درع الموسيقى بالذكاء الاصطناعي على جهازك",
+    "msSub": "صُمّم خصيصاً لأحد أكثر مطالب المستخدمين المسلمين إلحاحاً: يزيل الموسيقى التصويرية والمعازف في فيديوهات يوتيوب و X والويب لحظياً، مع إبقاء صوت المتكلم متدفقاً بسلاسة وحفظ الأصوات الطبيعية غير الموسيقية.",
+    "msPipeInTitle": "صوت الفيديو المختلط",
+    "msPipeInSub": "يوتيوب، X، بث HLS و HTML5 (من 48 إلى 16 كيلوهرتز)",
+    "msPipeAiTitle": "محرك ONNX المحلي",
+    "msPipeAiSub": "حلقة استباق 160 مللي ثانية مع عزل استباقي آمن دون إنترنت",
+    "msPipeOutTitle": "توازن الإخراج الذكي",
+    "msMeterVoice": "كلام الإنسان",
+    "msMeterVoiceBadge": "واضح وسلس (0.94–1.01x)",
+    "msMeterSfx": "الأصوات الطبيعية (خطوات / رياح)",
+    "msMeterSfxBadge": "محفوظة (%80+)",
+    "msMeterMusic": "المعازف والموسيقى الخلفية",
+    "msMeterMusicBadge": "مكتومة (-135 dB)",
+    "msCards": [
+      [
+        "wave",
+        "إخماد فوري للآلات الموسيقية (-135 dB)",
+        "يجمع بين شبكة DPDFNet-4 ومصنّف YAMNet ذي 521 فئة لكتم الكمان والبيانو والطبول والموسيقى التصويرية لحظياً، مع وضع Spleeter الاستوديو للفصل الكامل دون إنترنت."
+      ],
+      [
+        "voice",
+        "كلام سلس وحفظ الأصوات الطبيعية",
+        "يحفظ Silero VAD تدفّق الحديث دون تقطيع المخارج، ويمنع تسرب الصوت الخام أثناء الكلام، ولا يمرر سوى الأصوات الطبيعية الخالية من العزف (كالخطوات والرياح)."
+      ],
+      [
+        "lookahead",
+        "صفر تسرّب عند البداية والتقديم +10 ثوانٍ",
+        "حلقة استباق 160 مللي ثانية مع قفل أمان استباقي تمنع مرور النغمات الأولى بعد التقديم السريع، ويحافظ قفل 2.4 ثانية على كتم فواصل البيانو الهادئة."
+      ],
+      [
+        "offline",
+        "محلي 100% دون خوادم ومجاني بالكامل",
+        "لا يغادر صوتك هاتفك إطلاقاً. لا رفع للخوادم، لا باقات مدفوعة، لا حدّ دقائق، ولا إعلانات — مجاني بالكامل للجميع."
+      ]
+    ],
+    "msTrustPills": [
+      "متوافق مع يوتيوب و X",
+      "دعم Media3 الكامل",
+      "معالجة محلية 100%",
+      "بدون حدود أو رسوم",
+      "مجاني 100%"
+    ],
+    "msCta": "حمّل راقب مجاناً (v1.0.1)",
+    "faq4Answer": "على Microsoft Edge أو Mozilla Firefox اضغط ببساطة زر المتجر الرسمي أعلاه للتثبيت بنقرة واحدة. وتتوفر حزمة ZIP لمتصفح Brave / Chromium عبر GitHub Releases.",
+    "faq6": [
+      "هل درع الموسيقى مجاني حقاً، وهل يُرسل الصوت إلى أي خادم؟",
+      "نعم، درع الموسيقى وكافة مزايا راقب مجانية 100% للأبد دون اشتراكات أو حدود. تعمل نماذج DPDFNet-4 و YAMNet و Silero VAD محلياً بالكامل على معالج هاتفك ولا يخرج الصوت من جهازك أبداً."
+    ]
+  },
+  "ku": {
+    "docTitle": "RAQİB — Geroka %100 Belaş a Parastina Çav û Mertala Muzîkê (v1.0.1)",
+    "freeChip": "%100 Belaş",
+    "navMusic": "Mertala Muzîkê",
+    "ctaFirefoxStore": "Li Firefox Zêde Bike (Zindî)",
+    "ctaFirefoxStoreShort": "Firefox Add-ons (Zindî)",
+    "heroBadge": "v1.0.1 • %100 Belaş • Mertala Muzîkê AI • 56.55 MB APK • Android 8.0–16",
+    "heroSub": "RAQİB gerokeke %100 belaş, bê reklam û bê şopandin e ji bo Androidê û pêvekên fermî yên Edge / Firefox — bi Mertala Muzîkê ya AI li ser cîhazê (-135 dB), Şêlûkirina Hişk t=0ms û Mertalê Helal.",
+    "heroMeta": "%100 Belaş Heta Hetayê • Bi RSA 4096-bit îmzekirî • 0 Byte telemetrî • 10 Ziman",
+    "m1Val": "%100",
+    "m1": "Bi Temamî Belaş • Bê Abonetî",
+    "m2": "Şêlûkirina Hişk Bê Çirûsk",
+    "m3": "Mertala Muzîkê AI (Li Ser Cîhazê)",
+    "m4": "Telemetriya Pêşdebiran • 10 Ziman",
+    "deskStoreBadge": "Li Dikanên Microsoft Edge û Mozilla Firefox Zindî ye",
+    "deskPt1": "Sazkirina fermî bi yek tikandinê û nûkirina xweser ji Microsoft Edge Add-ons û Mozilla Firefox Add-ons.",
+    "dlFreeBanner": "✓ %100 Belaş & Bê Reklam: Mertala Muzîkê ya AI, Şêlûkirina Hişk û hemû amûr bê tu abonetî an sînor her tim belaş in.",
+    "msKicker": "ASTENGKERÊ MUZÎKÊ YÊ AI LI SER CÎHAZÊ • %100 BELAŞ",
+    "msTitle": "Mertala Muzîkê ya Zîrekiya Çêkirî (AI Music Shield)",
+    "msSub": "Taybet ji bo daxwaza herî mezin a bikarhênerên Misilman hat çêkirin: di vîdyoyên YouTube, X û webê de amûr û muzîka paşxaneyê zindî dibirre, dema axaftina mirov herikbar û dengên xwezayî saxlem dihêle.",
+    "msPipeInTitle": "Dengê Vîdyoyê yê Têkel",
+    "msPipeInSub": "YouTube, X, HLS û weşanên HTML5 (48 kHz → 16 kHz PCM)",
+    "msPipeAiTitle": "Motora ONNX AI",
+    "msPipeAiSub": "Tampona pêşdîtina 160 ms bi kilîta ewle li ser cîhazê",
+    "msPipeOutTitle": "Hevsengiya Derketina Paqij",
+    "msMeterVoice": "Axaftina Mirov",
+    "msMeterVoiceBadge": "Zelal & Herikbar (0.94–1.01x)",
+    "msMeterSfx": "Dengên Xwezayî (Gav / Ba)",
+    "msMeterSfxBadge": "Parastî (%80+)",
+    "msMeterMusic": "Amûr & Muzîka Paşxaneyê",
+    "msMeterMusicBadge": "Astengkirî (-135 dB)",
+    "msCards": [
+      [
+        "wave",
+        "Birrîna Zindî ya Amûrên Muzîkê (-135 dB)",
+        "Tora DPDFNet-4 û senifandina YAMNet a 521 polan keman, piyano, def û muzîka paşxaneyê di cih de bêdeng dike; moda Spleeter Studio jî ji bo veqetandina tevahî amade ye."
+      ],
+      [
+        "voice",
+        "Axaftina Herikbar & Parastina Dengên Xwezayî",
+        "Silero VAD navberên kîteyan nabirre, di dema axaftinê de tu dengê xav bernade û tenê gava muzîk tune be dengê gav, lêdan û bayê derbas dike."
+      ],
+      [
+        "lookahead",
+        "Di Destpêk û Pêşvebirina +10s de Sifir Rijandin",
+        "Tampona 160 ms û parastina fail-closed nahêle piştî pêşvebirina vîdyoyê tu notaya muzîkê bireve; kilîta 2.4 çirkeyan navberên nerm ên piyanoyê digire."
+      ],
+      [
+        "offline",
+        "%100 Li Ser Cîhazê, Offline & Bi Temamî Belaş",
+        "Dengê we qet ji telefona we dernakeve. Tu barkirina serverê, tu abonetî, tu sînorê deqeyan tune — ji bo her kesî %100 belaş e."
+      ]
+    ],
+    "msTrustPills": [
+      "Bi YouTube & X re Lihevhatî",
+      "Piştgiriya Media3",
+      "Pêvajoya %100 Herêmî",
+      "Bê Sînor & Abonetî",
+      "%100 Belaş"
+    ],
+    "msCta": "RAQİB Belaş Daxe (v1.0.1)",
+    "faq4Answer": "Ji bo Microsoft Edge an Mozilla Firefox tenê li bişkoka dikana fermî ya li jor bitikîne û bi 1 tikandinê saz bike. Pakêta ZIP ji bo Brave / Chromium jî li GitHub Releases heye.",
+    "faq6": [
+      "Gelo Mertala Muzîkê bi rastî %100 belaş e û deng dişîne serverekê?",
+      "Belê, Mertala Muzîkê û hemû taybetmendiyên RAQİB %100 belaş in bê tu abonetî an sînor. Modelên DPDFNet-4, YAMNet û Silero VAD bi tevahî offline li ser CPUya telefona te dixebitin; tu deng ji cîhazê dernakeve."
+    ]
+  },
+  "de": {
+    "docTitle": "RAQİB — 100% Kostenloser Halal-Browser & KI-Musikblocker (v1.0.1)",
+    "freeChip": "100% Kostenlos",
+    "navMusic": "Musikblocker",
+    "ctaFirefoxStore": "Zu Firefox hinzufügen (Live)",
+    "ctaFirefoxStoreShort": "Firefox Add-ons (Live)",
+    "heroBadge": "v1.0.1 • 100% Kostenlos • KI-Musikblocker • 56,55 MB APK • Android 8.0–16",
+    "heroSub": "RAQİB ist ein zu 100% kostenloser, werbefreier Android-Browser samt offizieller Edge- & Firefox-Erweiterung: Mit On-Device KI-Musikblocker (-135 dB Instrumentenunterdrückung), sofortigem t=0ms Strengen Bild-Blur, Halal-Schild und AdBlock.",
+    "heroMeta": "100% Kostenlos für immer • 4096-bit RSA-signiert • 0 Byte Telemetrie • 10 Sprachen",
+    "m1Val": "100%",
+    "m1": "Komplett Kostenlos • Ohne Abo",
+    "m2": "Strenger Bild-Blur ohne Blitzen",
+    "m3": "KI-Musikblocker (Auf dem Gerät)",
+    "m4": "Entwickler-Telemetrie • 10 Sprachen",
+    "deskStoreBadge": "Live in Microsoft Edge & Mozilla Firefox Stores",
+    "deskPt1": "Offizielle 1-Klick-Installation & automatische Updates über Microsoft Edge Add-ons und Mozilla Firefox Add-ons.",
+    "dlFreeBanner": "✓ 100% Kostenlos & Werbefrei: KI-Musikblocker, Strenger Blur und alle Profi-Werkzeuge bleiben dauerhaft kostenlos — ohne Abo oder Limits.",
+    "msKicker": "OFFLINE KI-MUSIKBLOCKER • 100% KOSTENLOS",
+    "msTitle": "Lokaler KI-Musikblocker (Music Shield)",
+    "msSub": "Entwickelt für die meistgewünschte Funktion der muslimischen Community: Entfernt Hintergrundmusik und Instrumente in YouTube-, X- und Webvideos in Echtzeit — während menschliche Sprache flüssig und natürliche Geräusche (Schritte, Wind) erhalten bleiben.",
+    "msPipeInTitle": "Gemischter Video-Ton",
+    "msPipeInSub": "YouTube, X, HLS & HTML5-Streams (48 kHz → 16 kHz PCM)",
+    "msPipeAiTitle": "ONNX KI-Engine",
+    "msPipeAiSub": "160-ms-Vorausschau (Lookahead) mit Fail-Closed-Filter auf dem Gerät",
+    "msPipeOutTitle": "Intelligente Ton-Balance",
+    "msMeterVoice": "Menschliche Sprache",
+    "msMeterVoiceBadge": "Klar & Flüssig (0,94–1,01x)",
+    "msMeterSfx": "Naturgeräusche (Schritte / Wind)",
+    "msMeterSfxBadge": "Erhalten (80%+)",
+    "msMeterMusic": "Instrumente & Hintergrundmusik",
+    "msMeterMusicBadge": "Blockiert (-135 dB)",
+    "msCards": [
+      [
+        "wave",
+        "Instrumenten-Unterdrückung in Echtzeit (-135 dB)",
+        "Kombiniert das neuronale DPDFNet-4-Netzwerk mit dem 521-Klassen-YAMNet-Detektor, um Geige, Klavier, Schlagzeug und Soundtracks live zu unterdrücken — plus optionalem Spleeter-Studio-Modus für volle Offline-Dateien."
+      ],
+      [
+        "voice",
+        "Flüssige Sprache & Echte Umgebungsgeräusche",
+        "Silero VAD bewahrt natürliche Sprechpausen ohne Silben abzuschneiden, blockiert Rohaudio während Sprache strikt und lässt Schritte, Türklopfen oder Wind nur ohne Musik durch."
+      ],
+      [
+        "lookahead",
+        "Null Musik-Lecks bei Start & +10s-Vorspulen",
+        "Ein 160-ms-Lookahead-Puffer samt Fail-Closed-Startschutz verhindert Musikdurchbrüche nach dem Vorspulen, während eine 2,4-s-Haltesperre leise Klavierpausen sicher überbrückt."
+      ],
+      [
+        "offline",
+        "100% Offline auf dem Gerät & Dauerhaft Kostenlos",
+        "Kein einziger Audiostrom verlässt Ihr Smartphone. Kein Server-Upload, kein Abo, kein Minutenlimit und keine Paywall — dauerhaft 100% kostenlos für alle."
+      ]
+    ],
+    "msTrustPills": [
+      "Für YouTube & X",
+      "Voller Media3-Player",
+      "100% Lokal & Offline",
+      "Keine Limits / Kein Abo",
+      "100% Kostenlos"
+    ],
+    "msCta": "RAQİB Kostenlos Herunterladen (v1.0.1)",
+    "faq4Answer": "Für Microsoft Edge oder Mozilla Firefox klicken Sie einfach oben auf den jeweiligen offiziellen Store-Button zur 1-Klick-Installation. Ein ZIP-Paket für Brave / Chromium steht ebenfalls auf GitHub Releases bereit.",
+    "faq6": [
+      "Ist der KI-Musikblocker wirklich kostenlos und werden Audiodaten hochgeladen?",
+      "Ja — der KI-Musikblocker und alle Funktionen von RAQİB sind zu 100% kostenlos ohne Abo oder Zeitlimit. DPDFNet-4, YAMNet und Silero VAD laufen vollständig offline auf Ihrem Smartphone; es wird nichts an Server gesendet."
+    ]
+  },
+  "id": {
+    "docTitle": "RAQİB — Peramban 100% Gratis Pelindung Visual & Perisai Musik AI (v1.0.1)",
+    "freeChip": "100% Gratis",
+    "navMusic": "Perisai Musik",
+    "ctaFirefoxStore": "Tambahkan ke Firefox (Aktif)",
+    "ctaFirefoxStoreShort": "Firefox Add-ons (Aktif)",
+    "heroBadge": "v1.0.1 • 100% Gratis • Perisai Musik AI • APK 56.55 MB • Android 8.0–16",
+    "heroSub": "RAQİB adalah peramban Android 100% gratis tanpa iklan dengan Perisai Musik AI lokal (-135 dB penghapus musik latar), Strict Visual Blur instan t=0ms, Halal Shield, dan ekstensi resmi di toko Edge & Firefox.",
+    "heroMeta": "100% Gratis Selamanya • Bertanda Tangan RSA 4096-bit • Telemetri 0 Byte • 10 Bahasa",
+    "m1Val": "100%",
+    "m1": "Gratis Sepenuhnya • Tanpa Langganan",
+    "m2": "Strict Visual Blur Tanpa Kilatan",
+    "m3": "Perisai Musik AI (Di Perangkat)",
+    "m4": "Telemetri Pengembang • 10 Bahasa",
+    "deskStoreBadge": "Tersedia di Toko Microsoft Edge & Mozilla Firefox",
+    "deskPt1": "Instalasi resmi 1-klik & pembaruan otomatis dari Microsoft Edge Add-ons maupun Mozilla Firefox Add-ons.",
+    "dlFreeBanner": "✓ 100% Gratis & Bebas Iklan: Perisai Musik AI, Blur Ketat, dan seluruh fitur gratis selamanya tanpa biaya langganan atau batasan kuota.",
+    "msKicker": "PEMBLOKIR MUSIK AI OFFLINE • 100% GRATIS",
+    "msTitle": "Perisai Musik AI di Perangkat (Music Shield)",
+    "msSub": "Dirancang khusus untuk kebutuhan utama komunitas Muslim: meredam alat musik dan musik latar di video YouTube, X, dan web secara real-time, sambil menjaga ucapan manusia tetap lancar dan suara alami tetap terdengar.",
+    "msPipeInTitle": "Audio Video Campuran",
+    "msPipeInSub": "Aliran YouTube, X, HLS & HTML5 (48 kHz → 16 kHz PCM)",
+    "msPipeAiTitle": "Mesin ONNX AI",
+    "msPipeAiSub": "Buffer lookahead 160 ms dengan penguncian fail-closed lokal",
+    "msPipeOutTitle": "Keseimbangan Output Cerdas",
+    "msMeterVoice": "Ucapan Manusia",
+    "msMeterVoiceBadge": "Jernih & Lancar (0.94–1.01x)",
+    "msMeterSfx": "Suara Alami (Langkah / Angin)",
+    "msMeterSfxBadge": "Terjaga (80%+)",
+    "msMeterMusic": "Instrumen & Musik Latar",
+    "msMeterMusicBadge": "Diblokir (-135 dB)",
+    "msCards": [
+      [
+        "wave",
+        "Redaman Instrumen Real-Time (-135 dB)",
+        "Memadukan jaringan pemisah DPDFNet-4 dan detektor 521-kelas YAMNet untuk membungkam biola, piano, drum, dan soundtrack secara langsung, plus mode Studio Spleeter opsional untuk pemutaran offline penuh."
+      ],
+      [
+        "voice",
+        "Ucapan Lancar & Suara Alami Tetap Utuh",
+        "Silero VAD menjaga jeda antar suku kata agar tidak terputus, menutup audio mentah saat ada ucapan, dan membiarkan suara alami non-musik (langkah kaki, benturan, angin) lewat saat musik tiada."
+      ],
+      [
+        "lookahead",
+        "Nol Kebocoran Saat Mulai & Lompat +10 dtk",
+        "Buffer lookahead 160 ms dengan proteksi fail-closed mencegah nada pertama bocor setelah melompat waktu video, serta kunci 2.4 detik menutup jeda piano lembut dengan aman."
+      ],
+      [
+        "offline",
+        "100% di Perangkat, Offline & Gratis Selamanya",
+        "Tidak ada satu pun bingkai audio yang keluar dari ponsel Anda. Tanpa unggahan server, tanpa biaya bulanan, tanpa kuota menit — 100% gratis selamanya."
+      ]
+    ],
+    "msTrustPills": [
+      "Siap YouTube & X",
+      "Pemutar Media3 Penuh",
+      "100% Proses Lokal",
+      "Tanpa Kuota / Berbayar",
+      "100% Gratis"
+    ],
+    "msCta": "Unduh RAQİB Gratis (v1.0.1)",
+    "faq4Answer": "Di Microsoft Edge atau Mozilla Firefox, cukup klik tombol toko resmi di atas untuk pemasangan 1-klik. Paket ZIP untuk Brave / Chromium juga tersedia di GitHub Releases.",
+    "faq6": [
+      "Apakah Perisai Musik AI benar-benar gratis dan mengirim audio ke server?",
+      "Ya — Perisai Musik AI dan seluruh fitur RAQİB 100% gratis selamanya tanpa biaya atau batas durasi. Model DPDFNet-4, YAMNet, dan Silero VAD berjalan sepenuhnya offline di prosesor ponsel Anda."
+    ]
+  },
+  "ms": {
+    "docTitle": "RAQİB — Pelayar 100% Percuma Perisai Visual & Perisai Muzik AI (v1.0.1)",
+    "freeChip": "100% Percuma",
+    "navMusic": "Perisai Muzik",
+    "ctaFirefoxStore": "Tambah ke Firefox (Langsung)",
+    "ctaFirefoxStoreShort": "Firefox Add-ons (Langsung)",
+    "heroBadge": "v1.0.1 • 100% Percuma • Perisai Muzik AI • APK 56.55 MB • Android 8.0–16",
+    "heroSub": "RAQİB ialah pelayar Android 100% percuma tanpa iklan yang dilengkapi Perisai Muzik AI pada peranti (-135 dB menyekat muzik latar), Kabur Visual Ketat t=0ms, Perisai Halal dan sambungan rasmi di Gedung Edge & Firefox.",
+    "heroMeta": "100% Percuma Selamanya • Ditandatangani RSA 4096-bit • 0 Bait Telemetri • 10 Bahasa",
+    "m1Val": "100%",
+    "m1": "Percuma Sepenuhnya • Tiada Langganan",
+    "m2": "Kabur Visual Ketat Tanpa Kilat",
+    "m3": "Perisai Muzik AI (Pada Peranti)",
+    "m4": "Telemetri Pembangun • 10 Bahasa",
+    "deskStoreBadge": "Tersedia di Gedung Microsoft Edge & Mozilla Firefox",
+    "deskPt1": "Pemasangan rasmi 1-klik & kemas kini automatik daripada Microsoft Edge Add-ons dan Mozilla Firefox Add-ons.",
+    "dlFreeBanner": "✓ 100% Percuma & Bebas Iklan: Perisai Muzik AI, Kabur Ketat dan semua ciri adalah percuma selamanya tanpa bayaran atau had kuota.",
+    "msKicker": "PENYEKAT MUZIK AI LUAR TALIAN • 100% PERCUMA",
+    "msTitle": "Perisai Muzik AI Pada Peranti (Music Shield)",
+    "msSub": "Dibina khas untuk ciri paling dimahukan komuniti Muslim: memadamkan muzik latar dan instrumen pada video YouTube, X dan web secara masa nyata sambil mengekalkan pertuturan manusia yang lancar serta bunyi semula jadi.",
+    "msPipeInTitle": "Audio Video Bercampur",
+    "msPipeInSub": "Strim YouTube, X, HLS & HTML5 (48 kHz → 16 kHz PCM)",
+    "msPipeAiTitle": "Enjin ONNX AI",
+    "msPipeAiSub": "Penimbal lookahead 160 ms dengan sekatan fail-closed tempatan",
+    "msPipeOutTitle": "Imbangan Output Pintar",
+    "msMeterVoice": "Pertuturan Manusia",
+    "msMeterVoiceBadge": "Jelas & Lancar (0.94–1.01x)",
+    "msMeterSfx": "Bunyi Semula Jadi (Tapak Kaki / Angin)",
+    "msMeterSfxBadge": "Dipelihara (80%+)",
+    "msMeterMusic": "Instrumen & Muzik Latar",
+    "msMeterMusicBadge": "Disekat (-135 dB)",
+    "msCards": [
+      [
+        "wave",
+        "Penyekatan Instrumen Masa Nyata (-135 dB)",
+        "Menggabungkan DPDFNet-4 dan pengesan 521 kelas YAMNet untuk menyenyapkan biola, piano, dram dan muzik latar secara langsung, serta mod Studio Spleeter pilihan untuk fail penuh luar talian."
+      ],
+      [
+        "voice",
+        "Pertuturan Lancar & Bunyi Semula Jadi Terpelihara",
+        "Silero VAD mengekalkan kelancaran percakapan tanpa memotong suku kata, menghalang audio mentah semasa pertuturan aktif dan mengekalkan bunyi semula jadi (tapak kaki, angin) apabila tiada muzik."
+      ],
+      [
+        "lookahead",
+        "Sifar Kebocoran Semasa Mula & Lompat +10s",
+        "Penimbal lookahead 160 ms bersama perlindungan fail-closed menghalang nota muzik bocor selepas melompat masa video, manakala kunci 2.4 saat menutup jeda piano lembut."
+      ],
+      [
+        "offline",
+        "100% Pada Peranti, Luar Talian & Percuma Selamanya",
+        "Tiada satu pun audio meninggalkan telefon anda. Tiada muat naik pelayan, tiada langganan bulanan, tiada had minit — 100% percuma untuk semua."
+      ]
+    ],
+    "msTrustPills": [
+      "Serasi YouTube & X",
+      "Pemain Media3 Penuh",
+      "100% Pemprosesan Tempatan",
+      "Tiada Kuota / Bayaran",
+      "100% Percuma"
+    ],
+    "msCta": "Muat Turun RAQİB Percuma (v1.0.1)",
+    "faq4Answer": "Pada Microsoft Edge atau Mozilla Firefox, hanya klik butang gedung rasmi di atas untuk pemasangan 1-klik. Pakej ZIP untuk Brave / Chromium juga tersedia di GitHub Releases.",
+    "faq6": [
+      "Adakah Perisai Muzik AI benar-benar percuma dan adakah audio dihantar ke pelayan?",
+      "Ya — Perisai Muzik AI dan semua ciri RAQİB adalah 100% percuma selamanya tanpa bayaran atau had masa. Model DPDFNet-4, YAMNet dan Silero VAD berjalan sepenuhnya secara luar talian pada CPU telefon anda."
+    ]
+  },
+  "es": {
+    "docTitle": "RAQİB — Navegador 100% Gratis con Protección Visual y Escudo Musical IA (v1.0.1)",
+    "freeChip": "100% Gratis",
+    "navMusic": "Escudo Musical",
+    "ctaFirefoxStore": "Añadir a Firefox (Activo)",
+    "ctaFirefoxStoreShort": "Firefox Add-ons (Activo)",
+    "heroBadge": "v1.0.1 • 100% Gratis • Escudo Musical IA • APK 56.55 MB • Android 8.0–16",
+    "heroSub": "RAQİB es un navegador Android 100% gratuito y sin anuncios con Escudo Musical IA en el dispositivo (-135 dB contra música de fondo), Desenfoque Visual Estricto t=0ms, Escudo Halal y extensiones oficiales en Edge y Firefox.",
+    "heroMeta": "100% Gratis para Siempre • Firma RSA 4096-bit • 0 bytes de telemetría • 10 Idiomas",
+    "m1Val": "100%",
+    "m1": "Totalmente Gratis • Sin Suscripción",
+    "m2": "Desenfoque Estricto sin Destellos",
+    "m3": "Escudo Musical IA (En el Dispositivo)",
+    "m4": "Telemetría de Desarrollador • 10 Idiomas",
+    "deskStoreBadge": "Disponible en Microsoft Edge y Mozilla Firefox Stores",
+    "deskPt1": "Instalación oficial en 1 clic y actualizaciones automáticas desde Microsoft Edge Add-ons y Mozilla Firefox Add-ons.",
+    "dlFreeBanner": "✓ 100% Gratis y Sin Anuncios: El Escudo Musical IA, Desenfoque Estricto y todas las herramientas son gratis para siempre sin suscripciones ni límites.",
+    "msKicker": "BLOQUEADOR DE MÚSICA IA OFFLINE • 100% GRATIS",
+    "msTitle": "Escudo Musical IA en el Dispositivo",
+    "msSub": "Diseñado específicamente para una de las funciones más solicitadas por la comunidad musulmana: elimina música de fondo e instrumentos en vídeos de YouTube, X y web en tiempo real, manteniendo la voz fluida y los sonidos naturales intactos.",
+    "msPipeInTitle": "Audio de Vídeo Mixto",
+    "msPipeInSub": "Flujos de YouTube, X, HLS y HTML5 (48 kHz → 16 kHz PCM)",
+    "msPipeAiTitle": "Motor ONNX IA",
+    "msPipeAiSub": "Búfer lookahead de 160 ms con bloqueo seguro en el dispositivo",
+    "msPipeOutTitle": "Balance de Salida Inteligente",
+    "msMeterVoice": "Voz Humana",
+    "msMeterVoiceBadge": "Clara y Fluida (0.94–1.01x)",
+    "msMeterSfx": "Sonidos Naturales (Pasos / Viento)",
+    "msMeterSfxBadge": "Preservados (80%+)",
+    "msMeterMusic": "Instrumentos y Banda Sonora",
+    "msMeterMusicBadge": "Bloqueados (-135 dB)",
+    "msCards": [
+      [
+        "wave",
+        "Supresión de Instrumentos en Tiempo Real (-135 dB)",
+        "Combina la red neuronal DPDFNet-4 con el detector de 521 clases YAMNet para silenciar violines, piano y baterías en directo, más modo Estudio Spleeter opcional para archivos offline completos."
+      ],
+      [
+        "voice",
+        "Voz Fluida y Sonidos Naturales Preservados",
+        "Silero VAD mantiene continuas las pausas entre sílabas sin cortar palabras, bloquea el audio sin procesar al hablar y conserva pasos, golpes o viento cuando no hay instrumentos."
+      ],
+      [
+        "lookahead",
+        "Cero Fugas al Iniciar y al Adelantar +10 s",
+        "Un búfer de anticipación de 160 ms con bloqueo fail-closed evita cualquier nota musical al buscar en el vídeo, mientras un retardo de 2.4 s cubre pausas suaves de piano."
+      ],
+      [
+        "offline",
+        "100% en tu Teléfono, Sin Internet y Totalmente Gratis",
+        "Ni un solo segundo de audio sale de tu móvil. Sin servidores externos, sin suscripciones mensuales ni límites de minutos — 100% gratis para todos."
+      ]
+    ],
+    "msTrustPills": [
+      "Listo para YouTube y X",
+      "Reproductor Media3 Completo",
+      "100% Procesamiento Local",
+      "Sin Límites ni Pagos",
+      "100% Gratis"
+    ],
+    "msCta": "Descargar RAQİB Gratis (v1.0.1)",
+    "faq4Answer": "En Microsoft Edge o Mozilla Firefox, haz clic en los botones oficiales de la tienda arriba para instalar en 1 clic. El paquete ZIP para Brave / Chromium también está en GitHub Releases.",
+    "faq6": [
+      "¿Es realmente gratis el Escudo Musical IA o envía el audio a un servidor?",
+      "Sí, el Escudo Musical IA y todas las funciones de RAQİB son 100% gratis para siempre, sin pagos ni límites. DPDFNet-4, YAMNet y Silero VAD se ejecutan completamente sin conexión en el procesador de tu móvil."
+    ]
+  },
+  "fr": {
+    "docTitle": "RAQİB — Navigateur 100% Gratuit Protection Visuelle & Bouclier Musical IA (v1.0.1)",
+    "freeChip": "100% Gratuit",
+    "navMusic": "Bouclier Musical",
+    "ctaFirefoxStore": "Ajouter à Firefox (En ligne)",
+    "ctaFirefoxStoreShort": "Firefox Add-ons (En ligne)",
+    "heroBadge": "v1.0.1 • 100% Gratuit • Bouclier Musical IA • APK 56,55 Mo • Android 8.0–16",
+    "heroSub": "RAQİB est un navigateur Android 100% gratuit et sans publicité doté d’un Bouclier Musical IA local (-135 dB contre la musique de fond), d’un Blur Visuel Strict instantané t=0ms, du Bouclier Halal et d’extensions officielles Edge & Firefox.",
+    "heroMeta": "100% Gratuit à Vie • Signature RSA 4096 bits • 0 octet de télémétrie • 10 Langues",
+    "m1Val": "100%",
+    "m1": "Entièrement Gratuit • Sans Abonnement",
+    "m2": "Blur Visuel Strict sans Flash",
+    "m3": "Bouclier Musical IA (Hors ligne)",
+    "m4": "Télémétrie Développeur • 10 Langues",
+    "deskStoreBadge": "Disponible sur Microsoft Edge & Mozilla Firefox Stores",
+    "deskPt1": "Installation officielle en 1 clic et mises à jour automatiques depuis Microsoft Edge Add-ons et Mozilla Firefox Add-ons.",
+    "dlFreeBanner": "✓ 100% Gratuit & Sans Publicité : Le Bouclier Musical IA, le Blur Strict et tous les outils sont gratuits pour toujours sans abonnement ni quota.",
+    "msKicker": "BLOQUEUR DE MUSIQUE IA HORS LIGNE • 100% GRATUIT",
+    "msTitle": "Bouclier Musical IA sur l’Appareil",
+    "msSub": "Conçu spécialement pour l’une des fonctions les plus demandées par la communauté musulmane : supprime les instruments et musiques de fond sur YouTube, X et le web en temps réel, tout en préservant une voix fluide et les bruits naturels.",
+    "msPipeInTitle": "Audio Vidéo Mixte",
+    "msPipeInSub": "Flux YouTube, X, HLS & HTML5 (48 kHz → 16 kHz PCM)",
+    "msPipeAiTitle": "Moteur ONNX IA",
+    "msPipeAiSub": "Tampon d’anticipation 160 ms avec verrou fail-closed local",
+    "msPipeOutTitle": "Équilibre de Sortie Intelligent",
+    "msMeterVoice": "Voix Humaine",
+    "msMeterVoiceBadge": "Claire & Fluide (0,94–1,01x)",
+    "msMeterSfx": "Sons Naturels (Pas / Vent)",
+    "msMeterSfxBadge": "Préservés (80%+)",
+    "msMeterMusic": "Instruments & Musique de Fond",
+    "msMeterMusicBadge": "Supprimés (-135 dB)",
+    "msCards": [
+      [
+        "wave",
+        "Suppression d’Instruments en Temps Réel (-135 dB)",
+        "Associe le réseau neuronal DPDFNet-4 au détecteur YAMNet (521 classes) pour étouffer violons, piano, percussions et bandes-son en direct, plus un mode Studio Spleeter optionnel hors ligne."
+      ],
+      [
+        "voice",
+        "Parole Fluide & Bruits Naturels Préservés",
+        "Silero VAD protège les pauses entre syllabes sans hacher la voix, bloque l’audio brut pendant la parole et laisse passer bruits de pas, chocs et vent uniquement en l’absence d’instruments."
+      ],
+      [
+        "lookahead",
+        "Zéro Fuite au Démarrage & après Avance +10 s",
+        "Une mémoire tampon d’anticipation de 160 ms avec démarrage sécurisé évite toute note fugitive après un saut dans la vidéo, tandis qu’un maintien de 2,4 s couvre les silences de piano."
+      ],
+      [
+        "offline",
+        "100% Local, Hors Ligne & Entièrement Gratuit",
+        "Pas une seule trame audio ne quitte votre téléphone. Aucun serveur externe, aucun abonnement, aucune limite de minutes — 100% gratuit pour tous."
+      ]
+    ],
+    "msTrustPills": [
+      "Prêt pour YouTube & X",
+      "Lecteur Media3 Intégral",
+      "100% Traitement Local",
+      "Sans Limite ni Abonnement",
+      "100% Gratuit"
+    ],
+    "msCta": "Télécharger RAQİB Gratuitement (v1.0.1)",
+    "faq4Answer": "Sur Microsoft Edge ou Mozilla Firefox, cliquez simplement sur les boutons officiels ci-dessus pour l’installation en 1 clic. Un paquet ZIP pour Brave / Chromium est aussi disponible sur GitHub Releases.",
+    "faq6": [
+      "Le Bouclier Musical IA est-il vraiment gratuit et envoie-t-il l’audio vers un serveur ?",
+      "Oui — le Bouclier Musical IA et toutes les fonctionnalités de RAQİB sont 100% gratuits à vie, sans limite ni abonnement. DPDFNet-4, YAMNet et Silero VAD fonctionnent entièrement hors ligne sur le processeur de votre téléphone."
+    ]
+  },
+  "it": {
+    "docTitle": "RAQİB — Browser 100% Gratuito Protezione Visiva & Scudo Musicale IA (v1.0.1)",
+    "freeChip": "100% Gratuito",
+    "navMusic": "Scudo Musicale",
+    "ctaFirefoxStore": "Aggiungi a Firefox (Attivo)",
+    "ctaFirefoxStoreShort": "Firefox Add-ons (Attivo)",
+    "heroBadge": "v1.0.1 • 100% Gratuito • Scudo Musicale IA • APK 56.55 MB • Android 8.0–16",
+    "heroSub": "RAQİB è un browser Android 100% gratuito e senza pubblicità con Scudo Musicale IA locale (-135 dB contro la musica di sottofondo), Sfocatura Visiva Rigorosa istantanea a t=0ms, Scudo Halal ed estensioni ufficiali Edge e Firefox.",
+    "heroMeta": "100% Gratuito per Sempre • Firma RSA 4096 bit • 0 Byte Telemetria • 10 Lingue",
+    "m1Val": "100%",
+    "m1": "Totalmente Gratuito • Zero Abbonamenti",
+    "m2": "Sfocatura Rigorosa senza Flash",
+    "m3": "Scudo Musicale IA (Sul Dispositivo)",
+    "m4": "Telemetria Sviluppatore • 10 Lingue",
+    "deskStoreBadge": "Disponibile su Microsoft Edge e Mozilla Firefox Stores",
+    "deskPt1": "Installazione ufficiale con 1 clic e aggiornamenti automatici da Microsoft Edge Add-ons e Mozilla Firefox Add-ons.",
+    "dlFreeBanner": "✓ 100% Gratuito e Senza Pubblicità: Scudo Musicale IA, Sfocatura Rigorosa e ogni strumento sono gratis per sempre senza abbonamenti né limiti.",
+    "msKicker": "BLOCCA MUSICA IA OFFLINE • 100% GRATUITO",
+    "msTitle": "Scudo Musicale IA sul Dispositivo",
+    "msSub": "Progettato appositamente per una delle funzioni più richieste dalla comunità musulmana: rimuove in tempo reale strumenti e colonne sonore da YouTube, X e video web mantenendo il parlato fluido e i suoni naturali intatti.",
+    "msPipeInTitle": "Audio Video Misto",
+    "msPipeInSub": "Flussi YouTube, X, HLS e HTML5 (48 kHz → 16 kHz PCM)",
+    "msPipeAiTitle": "Motore ONNX IA",
+    "msPipeAiSub": "Buffer lookahead da 160 ms con blocco fail-closed sul dispositivo",
+    "msPipeOutTitle": "Bilanciamento Uscita Intelligente",
+    "msMeterVoice": "Voce Umana",
+    "msMeterVoiceBadge": "Chiara e Fluida (0.94–1.01x)",
+    "msMeterSfx": "Suoni Naturali (Passi / Vento)",
+    "msMeterSfxBadge": "Preservati (80%+)",
+    "msMeterMusic": "Strumenti e Sottofondo Musicale",
+    "msMeterMusicBadge": "Bloccati (-135 dB)",
+    "msCards": [
+      [
+        "wave",
+        "Soppressione Strumenti in Tempo Reale (-135 dB)",
+        "Unisce la rete neurale DPDFNet-4 al classificatore YAMNet a 521 classi per silenziare violini, pianoforte e batterie dal vivo, oltre alla modalità Studio Spleeter opzionale per file offline completi."
+      ],
+      [
+        "voice",
+        "Parlato Fluido e Suoni Naturali Preservati",
+        "Silero VAD protegge le pause tra le sillabe senza spezzare la voce, blocca l’audio grezzo durante il parlato e lascia passare passi, urti e vento solo in assenza di strumenti."
+      ],
+      [
+        "lookahead",
+        "Zero Perdite all’Avvio e con Avanzamento +10 s",
+        "Un buffer lookahead da 160 ms con avvio fail-closed evita note musicali dopo i salti temporali nel video, mentre un blocco di 2.4 s copre le pause di pianoforte morbido."
+      ],
+      [
+        "offline",
+        "100% sul Dispositivo, Offline e Totalmente Gratuito",
+        "Neanche un singolo fotogramma audio lascia il tuo telefono. Nessun caricamento su server, nessun abbonamento, nessun limite di minuti — 100% gratuito per tutti."
+      ]
+    ],
+    "msTrustPills": [
+      "Pronto per YouTube e X",
+      "Lettore Media3 Completo",
+      "100% Elaborazione Locale",
+      "Zero Limiti o Costi",
+      "100% Gratuito"
+    ],
+    "msCta": "Scarica RAQİB Gratis (v1.0.1)",
+    "faq4Answer": "Su Microsoft Edge o Mozilla Firefox, clicca semplicemente sui pulsanti ufficiali dello store qui sopra per l’installazione con 1 clic. Un pacchetto ZIP per Brave / Chromium è disponibile anche su GitHub Releases.",
+    "faq6": [
+      "Lo Scudo Musicale IA è davvero gratuito al 100% e invia l’audio ai server?",
+      "Sì — lo Scudo Musicale IA e tutte le funzioni di RAQİB sono gratuiti al 100% per sempre, senza abbonamenti né limiti. I modelli DPDFNet-4, YAMNet e Silero VAD funzionano interamente offline sulla CPU del telefono."
+    ]
+  }
+};
+    Object.keys(I18N_V101_EXT).forEach(function (lang) {
+      if (!I18N[lang]) return;
+      var ext = I18N_V101_EXT[lang];
+      Object.keys(ext).forEach(function (k) {
+        if (k === 'faq4Answer') {
+          if (Array.isArray(I18N[lang].faqs) && I18N[lang].faqs[4]) {
+            I18N[lang].faqs[4][1] = ext[k];
+          }
+        } else if (k === 'faq6') {
+          if (Array.isArray(I18N[lang].faqs) && I18N[lang].faqs.length === 6) {
+            I18N[lang].faqs.push(ext[k]);
+          }
+        } else {
+          I18N[lang][k] = ext[k];
+        }
+      });
+    });
+
     let currentLang = 'tr';
     let lbIndex = 0;
     const DEFAULT_I18N = JSON.parse(JSON.stringify(I18N));
@@ -2411,6 +3469,22 @@
 
     function renderDynamic(code) {
       const t = I18N[code] || I18N.tr;
+      const msg = document.getElementById('msCardsGrid');
+      if (msg && Array.isArray(t.msCards)) {
+        msg.innerHTML = t.msCards.map((c, idx) => `
+          <article class="ms-card">
+            <div class="ms-card-icon">${ICONS[c[0]] || ICONS.shield}</div>
+            <div>
+              <h4 data-edit-path="msCards.${idx}.1">${c[1]}</h4>
+              <p data-edit-path="msCards.${idx}.2">${c[2]}</p>
+            </div>
+          </article>
+        `).join('');
+      }
+      const mst = document.getElementById('msTrustStrip');
+      if (mst && Array.isArray(t.msTrustPills)) {
+        mst.innerHTML = t.msTrustPills.map((p, idx) => `<span class="ms-trust-pill" data-edit-path="msTrustPills.${idx}">${p}</span>`).join('');
+      }
       const g = document.getElementById('galleryGrid');
       g.innerHTML = t.shots.map((s, idx) => `
         <article class="shot-card" onclick="openLightbox(${idx})">

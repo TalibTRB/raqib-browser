@@ -7,9 +7,11 @@
 
 <p align="center">
   <img alt="Version" src="https://img.shields.io/badge/version-1.0.1-10B981?style=for-the-badge" />
+  <img alt="100% Free" src="https://img.shields.io/badge/Price-100%25%20Free%20Forever-10B981?style=for-the-badge" />
   <img alt="Android" src="https://img.shields.io/badge/Android-8.0%20--%2016%20(API%2026--36)-1F242B?style=for-the-badge" />
   <img alt="APK Size" src="https://img.shields.io/badge/Signed%20APK-56.55%20MB-059669?style=for-the-badge" />
   <img alt="Edge Store" src="https://img.shields.io/badge/Microsoft%20Edge-Live%20in%20Store-0078D4?style=for-the-badge" />
+  <img alt="Firefox Store" src="https://img.shields.io/badge/Firefox%20Add--ons-Live%20in%20Store-FF7139?style=for-the-badge" />
   <img alt="Privacy" src="https://img.shields.io/badge/Developer%20Telemetry-0%20Bytes-0F172A?style=for-the-badge" />
   <img alt="Languages" src="https://img.shields.io/badge/Languages-10%20Built--In-334155?style=for-the-badge" />
 </p>
@@ -18,7 +20,7 @@
   <img src="docs/assets/hero-showcase.png" alt="RAQİB v1.0.1 Android Interface Showcase" width="820" />
 </p>
 
-**RAQİB** is a privacy-first, distraction-free visual & acoustic protection browser for Android (signed universal APK `56.55 MB` bundling native ONNX Runtime AI for `arm64-v8a` / `armeabi-v7a` / `x86_64`, zero ad/analytics bloatware) — plus official **Manifest V3 Browser Extensions for Microsoft Edge (Live on Microsoft Edge Add-ons Store!), Brave, and Firefox** — engineered for calm, distraction-free, and fast browsing.
+**RAQİB** is a **100% free forever**, ad-free, privacy-first visual & acoustic protection browser for Android (signed universal APK `56.55 MB` bundling native ONNX Runtime AI for `arm64-v8a` / `armeabi-v7a` / `x86_64` — **zero subscriptions, paywalls, or telemetry**) featuring **On-Device AI Music Shield / Music Blocker (-135 dB)** — plus official **Manifest V3 Browser Extensions Live on both Microsoft Edge Add-ons and Mozilla Firefox Add-ons (plus Brave/Chromium ZIP)** — engineered for calm, distraction-free, and fast browsing.
 
 > **Official Distribution & Documentation Repository:** This public repository hosts the 10-language interactive showcase site (Vercel & GitHub Pages), official signed release APKs, desktop browser extensions, SHA-256 checksums, 10-language Privacy Policy, and cryptographic verification details. Source code is proprietary (`All Rights Reserved`).
 
@@ -28,6 +30,7 @@
 
 * **10-Language Showcase Website (Vercel):** https://raqib-browser.vercel.app/
 * **Microsoft Edge Add-ons Store (Live 1-Click Install):** https://microsoftedge.microsoft.com/addons/detail/raqi%CC%87b-%E2%80%94-halal-visual-shie/gkebimegcelcjcanaogpkabbpgdakbce
+* **Mozilla Firefox Add-ons Store (Live 1-Click Install):** https://addons.mozilla.org/firefox/addon/raqib-halal-visual-shield/
 * **Download Official Release (`v1.0.1` — Signed Android APK + Extensions):** https://github.com/TalibTRB/raqib-browser/releases/latest
 * **10-Language Privacy Policy (HTTPS):** https://raqib-browser.vercel.app/privacy
 * **Security, Privacy & Network Transparency Policy:** [SECURITY.md](SECURITY.md)
@@ -71,13 +74,13 @@ apksigner verify --verbose --print-certs RAQIB-v1.0.1-signed-release.apk
 
 ---
 
-## Desktop Browser Extensions (Microsoft Edge Store • Brave • Firefox)
+## Desktop Browser Extensions (Microsoft Edge Store • Firefox Add-ons • Brave)
 
-Both Manifest V3 packages include `t = 0 ms` Strict Visual Blur, Peek-to-Unblur (`Alt+Hover` or press & hold), **152** Mandatory Halal Shield + SafeSearch rules, **249** Ad & Tracker network rules, YouTube Focus Shield, and 5 built-in languages (`TR • EN • AR • KU • DE`):
+Both **100% free** Manifest V3 packages include `t = 0 ms` Strict Visual Blur, Peek-to-Unblur (`Alt+Hover` or press & hold), **152** Mandatory Halal Shield + SafeSearch rules, **249** Ad & Tracker network rules, YouTube Focus Shield, and 5 built-in languages (`TR • EN • AR • KU • DE`):
 
 * **Microsoft Edge (Official 1-Click Store Install — LIVE!):** [Install from Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/raqi%CC%87b-%E2%80%94-halal-visual-shie/gkebimegcelcjcanaogpkabbpgdakbce)
+* **Mozilla Firefox (Official 1-Click Store Install — LIVE!):** [Install from Firefox Add-ons](https://addons.mozilla.org/firefox/addon/raqib-halal-visual-shield/) (manual `.zip` package also on GitHub Releases)
 * **Brave / Chromium Manual (`RAQIB-Extension-v1.0.0-Edge-Brave.zip`):** Unzip → open `brave://extensions` → enable **Developer Mode** → **Load unpacked**.
-* **Mozilla Firefox (`RAQIB-Extension-v1.0.0-Firefox.zip`):** Submitted to Firefox Add-ons (AMO review in progress) — or load locally via `about:debugging#/runtime/this-firefox`.
 
 ---
 
