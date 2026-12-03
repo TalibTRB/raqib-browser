@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img alt="Version" src="https://img.shields.io/badge/version-1.0.0-10B981?style=for-the-badge" />
+  <img alt="Version" src="https://img.shields.io/badge/version-1.0.1-10B981?style=for-the-badge" />
   <img alt="Android" src="https://img.shields.io/badge/Android-8.0%20--%2016%20(API%2026--36)-1F242B?style=for-the-badge" />
   <img alt="APK Size" src="https://img.shields.io/badge/Signed%20APK-56.55%20MB-059669?style=for-the-badge" />
   <img alt="Edge Store" src="https://img.shields.io/badge/Microsoft%20Edge-Live%20in%20Store-0078D4?style=for-the-badge" />
@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <img src="docs/assets/hero-showcase.png" alt="RAQİB v1.0.0 Android Interface Showcase" width="820" />
+  <img src="docs/assets/hero-showcase.png" alt="RAQİB v1.0.1 Android Interface Showcase" width="820" />
 </p>
 
 **RAQİB** is a privacy-first, distraction-free visual & acoustic protection browser for Android (signed universal APK `56.55 MB` bundling native ONNX Runtime AI for `arm64-v8a` / `armeabi-v7a` / `x86_64`, zero ad/analytics bloatware) — plus official **Manifest V3 Browser Extensions for Microsoft Edge (Live on Microsoft Edge Add-ons Store!), Brave, and Firefox** — engineered for calm, distraction-free, and fast browsing.
@@ -28,7 +28,7 @@
 
 * **10-Language Showcase Website (Vercel):** https://raqib-browser.vercel.app/
 * **Microsoft Edge Add-ons Store (Live 1-Click Install):** https://microsoftedge.microsoft.com/addons/detail/raqi%CC%87b-%E2%80%94-halal-visual-shie/gkebimegcelcjcanaogpkabbpgdakbce
-* **Download Official Release (`v1.0.0` — Signed Android APK + Extensions):** https://github.com/TalibTRB/raqib-browser/releases/latest
+* **Download Official Release (`v1.0.1` — Signed Android APK + Extensions):** https://github.com/TalibTRB/raqib-browser/releases/latest
 * **10-Language Privacy Policy (HTTPS):** https://raqib-browser.vercel.app/privacy
 * **Security, Privacy & Network Transparency Policy:** [SECURITY.md](SECURITY.md)
 
@@ -59,14 +59,14 @@ You can track and install official signed RAQİB updates directly from GitHub Re
 Every official APK published on GitHub Releases is signed with our permanent 4096-bit RSA key (`APK Signature Scheme v2 + v3`):
 
 * **Package ID:** `com.raqib.browser`
-* **APK SHA-256:** `3beeb490633ae549ba78e9a9551327f74d727b6725d2f27e55f54c11ea010ea0`
+* **APK SHA-256:** `5f17c658803666fa05127ff08c9bbb4dcff4af6a13c9b232f15c131d687db150`
 * **Certificate `SHA-256`:** `F7:0D:88:EA:F2:AB:21:9C:2F:F8:72:6E:2C:D5:B6:EF:2F:9E:A7:93:0E:AF:5F:A8:D1:85:C3:13:95:BA:4C:A5`
 * **Certificate `SHA-1`:** `26:CF:58:A0:70:C8:AD:52:54:1D:6F:A1:38:C2:F5:63:5F:8B:08:7C`
 
 Verify locally:
 ```bash
 sha256sum -c SHA256SUMS.txt
-apksigner verify --verbose --print-certs RAQIB-v1.0.0-signed-release.apk
+apksigner verify --verbose --print-certs RAQIB-v1.0.1-signed-release.apk
 ```
 
 ---
@@ -82,6 +82,10 @@ Both Manifest V3 packages include `t = 0 ms` Strict Visual Blur, Peek-to-Unblur 
 ---
 
 ## Release Notes
+
+### `v1.0.1` (2026-12-03)
+* **In-App Updater & Direct APK Auto-Install:** Added `versionCode` comparison alongside `versionName` in `AppUpdateChecker`, and enabled automatic Package Installer launch immediately when an in-app update APK finishes downloading (auto-resuming installation once *"Install unknown apps"* permission is granted).
+* **Zero-Leakage Lookahead Music Shield Upgrade (`OnnxStreamingShieldEngine`):** Added a fail-closed startup/post-seek gate (`yamnetEvaluatedOnce`), a `160 ms` audio lookahead buffer synchronized with YAMNet classification, multi-class `sumMusic` + tighter `maxMusic` thresholds, a `2.4 s` music tail lock for quiet piano/credits intervals, and strict suppression of raw natural-sound passthrough whenever human speech is active.
 
 ### `v1.0.0` (2026-12-02 — Official Public Launch)
 * **Hybrid On-Device AI Music Shield (`DPDFNet-4` Apache-2.0 + `YAMNet 521-Class` Apache-2.0 + `Silero VAD` MIT + `RaqibAudioBridge`):** Live zero-telemetry on-device audio processing for YouTube, X, and web streams plus full-length **Media3** playback (`MergingMediaSource` + HLS sniffer) and optional **Spleeter 2-Stem (MIT)** Studio mode. Delivers fluent, uninterrupted human speech (`0.97` RMS preservation) and preserves non-musical natural sound (`0.90` whoosh/thud, `0.89` footsteps verified on Android 16) while crushing pure background instruments (`113.77–135.44 dB` verified).
