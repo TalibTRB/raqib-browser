@@ -59,7 +59,7 @@ You can track and install official signed RAQİB updates directly from GitHub Re
 Every official APK published on GitHub Releases is signed with our permanent 4096-bit RSA key (`APK Signature Scheme v2 + v3`):
 
 * **Package ID:** `com.raqib.browser`
-* **APK SHA-256:** `a4205ad6db2b0bdb9741a0a4adf78fd17c1dd230f3f5f22e9c5e488458c54ac8`
+* **APK SHA-256:** `3beeb490633ae549ba78e9a9551327f74d727b6725d2f27e55f54c11ea010ea0`
 * **Certificate `SHA-256`:** `F7:0D:88:EA:F2:AB:21:9C:2F:F8:72:6E:2C:D5:B6:EF:2F:9E:A7:93:0E:AF:5F:A8:D1:85:C3:13:95:BA:4C:A5`
 * **Certificate `SHA-1`:** `26:CF:58:A0:70:C8:AD:52:54:1D:6F:A1:38:C2:F5:63:5F:8B:08:7C`
 

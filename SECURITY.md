@@ -4,7 +4,7 @@
 
 | Version | Supported |
 | :--- | :--- |
-| `1.0.x` | Yes (Active Release — `v1.0.0`, `versionCode 45`) |
+| `1.0.x` | Yes (Active Release — `v1.0.0`, `versionCode 46`) |
 | `< 1.0.0` | Pre-launch development builds (unsupported) |
 
 ## Official Release Signing Verification
